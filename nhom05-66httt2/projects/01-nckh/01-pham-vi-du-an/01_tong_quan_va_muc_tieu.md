@@ -5,6 +5,7 @@
 - **Tên dự án:** Nghiên cứu và phát triển hệ thống quản lý, tìm kiếm ngữ nghĩa và gợi ý tài liệu học tập thông minh cho sinh viên.
 - **Nhóm thực hiện:** Nhóm 05 – Lớp 66HTTT2.
 - **Nhóm trưởng (Project Manager):** Nguyễn Thanh Huyền.
+- **Người phụ trách tài liệu:** Nguyễn Thanh Huyền.
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
 - **Lĩnh vực:** Công nghệ thông tin, trí tuệ nhân tạo và quản lý dữ liệu.
 - **Đối tượng hướng đến:** Sinh viên Trường Đại học Thủy lợi.
