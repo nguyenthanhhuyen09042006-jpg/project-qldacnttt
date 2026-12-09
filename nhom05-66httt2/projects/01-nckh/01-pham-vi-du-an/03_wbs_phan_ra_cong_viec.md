@@ -170,4 +170,4 @@ Giai đoạn này đảm bảo hệ thống hoạt động ổn định và các
 
 ## 3.6. Kết luận
 
-Cấu trúc phân rã công việc (WBS) đã chia nhỏ dự án thành 6 giai đoạn rõ ràng với trọng tâm là 5 nhóm chức năng cốt lõi gồm: Quản lý người dùng, Quản lý tài liệu, Tìm kiếm ngữ nghĩa, Gợi ý tài liệu thông minh và Quản trị hệ thống. Việc phân rã chi tiết đến từng gói công việc giúp Nhóm 05 – 66HTTT2 kiểm soát tốt phạm vi đề tài, tránh dàn trải và làm cơ sở trực tiếp để xây dựng ma trận trách nhiệm RACI cũng như lập kế hoạch tiến độ triển khai tiếp theo.
+Cấu trúc phân rã công việc (WBS) đã chia nhỏ dự án thành 6 giai đoạn rõ ràng với trọng tâm là 5 nhóm chức năng cốt lõi gồm: Quản lý người dùng, Quản lý tài liệu, Tìm kiếm ngữ nghĩa, Gợi ý tài liệu thông minh và Quản trị hệ thống. Việc phân rã chi tiết đến từng gói công việc giúp Nhóm 05 – 66HTTT2 kiểm soát tốt phạm vi đề tài, tránh dàn trải và làm cơ sở trực tiếp để xây dựng ma trận trách nhiệm RACI cũng như lập kế hoạch tiến độ triển khai tiếp theo .
