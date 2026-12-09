@@ -131,4 +131,4 @@ Mỗi sản phẩm bàn giao chỉ được coi là hoàn thành và đạt yêu
 
 ## 2.8. Nguyên tắc kiểm soát phạm vi
 
-Mọi đề xuất bổ sung, cắt giảm hoặc điều chỉnh chức năng so với tài liệu này đều phải tuân theo quy trình kiểm soát thay đổi phạm vi được mô tả chi tiết trong [04_raci_va_kiem_soat_pham_vi.md](./04_raci_va_kiem_soat_pham_vi.md). Các thay đổi chỉ được áp dụng sau khi đánh giá tác động về tiến độ, nhân lực và được Nhóm trưởng (PM) cùng các thành viên liên quan thống nhất phê duyệt
+Mọi đề xuất bổ sung, cắt giảm hoặc điều chỉnh chức năng so với tài liệu này đều phải tuân theo quy trình kiểm soát thay đổi phạm vi được mô tả chi tiết trong [04_raci_va_kiem_soat_pham_vi.md](./04_raci_va_kiem_soat_pham_vi.md). Các thay đổi chỉ được áp dụng sau khi đánh giá tác động về tiến độ, nhân lực và được Nhóm trưởng (PM) cùng các thành viên liên quan thống nhất phê duyệt   
