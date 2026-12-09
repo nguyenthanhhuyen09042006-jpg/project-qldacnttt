@@ -127,7 +127,7 @@ Mỗi sản phẩm bàn giao chỉ được coi là hoàn thành và đạt yêu
 - **Ràng buộc chi phí & hạ tầng:** Dự án không có ngân sách thương mại; ưu tiên sử dụng các công cụ, thư viện mã nguồn mở và gói miễn phí (ReactJS, Python/FastAPI, PostgreSQL/MySQL, GitHub, Draw.io...). Lưu ý các lựa chọn công nghệ hiện là định hướng ban đầu và sẽ được nhóm đánh giá, chốt chính thức ở giai đoạn thiết kế.
 - **Ràng buộc kỹ thuật & quy chuẩn nộp bài:** Toàn bộ tài liệu và mã nguồn phải tuân thủ đúng cấu trúc thư mục `nhom05-66httt2/`, làm việc trên nhánh riêng `nhom05-66httt2`, không chỉnh sửa tệp gốc của kho lưu trữ và không đẩy tệp rác/tệp dung lượng lớn trái quy định.
 
----
+-------
 
 ## 2.8. Nguyên tắc kiểm soát phạm vi
 
