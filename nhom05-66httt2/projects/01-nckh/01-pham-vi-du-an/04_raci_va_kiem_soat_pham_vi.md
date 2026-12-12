@@ -8,7 +8,7 @@
 - **Nhóm trưởng (Project Manager):** Nguyễn Thanh Huyền.
 - **Người phụ trách tài liệu:** Bùi Đình Quang Khải (MSV: 2251172380).
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
-- **Phiên bản:** 1.0 (đã đối chiếu đồng bộ mã WBS với tệp `03_wbs_phan_ra_cong_viec.md` và danh sách nhóm tại `danhsachnhom.md`).
+- **Phiên bản:** 1.0 (đã đối chiếu đồng bộ với `01_tong_quan_va_muc_tieu.md`, `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md` và `danhsachnhom.md`).
 - **Mục tiêu tài liệu:** Phân công rõ ràng vai trò, trách nhiệm cho từng thành viên đối với mọi gói công việc trong WBS; bảo đảm nguyên tắc không bỏ sót, không chồng chéo và cân đối mức độ đóng góp (25%/thành viên); đồng thời thiết lập quy trình kiểm soát phạm vi (Change Control) nhằm ngăn ngừa tình trạng phình phạm vi (Scope Creep) trong quá trình phát triển phiên bản MVP.
 
 ---
@@ -70,7 +70,7 @@ Các mã WBS và tên gói công việc dưới đây khớp trực tiếp với
 | 4.4.1 | Gợi ý theo môn học | I | C | **A/R** | I |
 | 4.4.2 | Gợi ý theo chủ đề quan tâm | I | C | **A/R** | I |
 | 4.4.3 | Gợi ý dựa trên lịch sử tìm kiếm | I | C | **A/R** | C |
-| 4.5.1 | Quản lý tài khoản (Quản trị hệ thống) | **A/R** | I | C | I |
+| 4.5.1 | Quản lý tài khoản | **A/R** | I | C | I |
 | 4.5.2 | Kiểm duyệt tài liệu | **A/R** | C | C | C |
 | 4.5.3 | Quản lý danh mục tài liệu | **A/R** | C | C | C |
 | **5.0** | **Giai đoạn 5: Dữ liệu thử nghiệm, Kiểm thử và Đánh giá** | | | | |
@@ -181,8 +181,8 @@ Khi có thay đổi phát sinh sau khi chốt baseline, người ghi nhận sử
 
 Trong bối cảnh đề tài nghiên cứu có yếu tố AI/NLP và phát triển phần mềm MVP, nhóm cần cảnh giác các dấu hiệu phình phạm vi sau:
 
-- **Tự ý mở rộng tính năng ngoài MVP:** Đề xuất phát triển thêm các tính năng chưa có trong 5 nhóm chức năng cốt lõi (ví dụ: mạng xã hội bình luận/chat thời gian thực, thanh toán, ứng dụng di động, hoặc mở rộng đa trường đại học).
-- **Chạy theo công nghệ phức tạp vượt mức MVP:** Tự ý huấn luyện lại mô hình ngôn ngữ lớn từ đầu hoặc xây dựng hạ tầng phân tán phức tạp khi bài toán MVP chỉ cần mô hình Embedding phù hợp và Vector Search hiệu quả.
+- **Tự ý mở rộng tính năng ngoài phạm vi (Out-of-Scope tại mục 2.4 của `02_tuyen_bo_pham_vi.md`):** Đề xuất phát triển thêm các hạng mục đã loại trừ khỏi MVP như mở rộng đa trường đại học, tích hợp SSO/bảng điểm nội bộ nhà trường, ứng dụng di động riêng (Native Mobile App), chatbot hỏi – đáp tạo sinh (LLM Chatbot), OCR chuyên sâu cho tài liệu scan/viết tay, hoặc chức năng thương mại hóa/thanh toán.
+- **Chạy theo công nghệ hoặc hạ tầng vượt mức MVP:** Tự ý huấn luyện lại mô hình ngôn ngữ lớn từ đầu hoặc triển khai hạ tầng cloud phân tán chịu tải hàng chục nghìn người dùng khi phiên bản MVP chỉ cần mô hình Embedding phù hợp, Vector Search và môi trường demo ổn định.
 - **Phát sinh công việc không có mã CR:** Xuất hiện các đầu việc hoặc tài liệu mới trong tiến độ nhưng không nằm trong WBS (`03_wbs_phan_ra_cong_viec.md`) và không được ghi nhận ở Nhật ký thay đổi.
 - **Mâu thuẫn giữa các tài liệu phạm vi:** Nội dung mục tiêu (`01`), phạm vi (`02`), WBS (`03`) và RACI (`04`) không khớp nhau về chức năng, sản phẩm bàn giao hoặc người chịu trách nhiệm.
 
@@ -190,7 +190,7 @@ Trong bối cảnh đề tài nghiên cứu có yếu tố AI/NLP và phát tri�
 
 ### 4.4.8. Danh sách kiểm tra phạm vi trước khi bàn giao (Checklist)
 
-- [ ] Toàn bộ sản phẩm bàn giao trong mục 1.8 của `01_tong_quan_va_muc_tieu.md` và `02_tuyen_bo_pham_vi.md` đã hoàn thành đầy đủ.
+- [ ] Toàn bộ sản phẩm bàn giao và tiêu chí nghiệm thu trong mục 1.8 của `01_tong_quan_va_muc_tieu.md` và mục 2.5–2.6 của `02_tuyen_bo_pham_vi.md` đã hoàn thành đầy đủ.
 - [ ] Tất cả 34 gói công việc trong `03_wbs_phan_ra_cong_viec.md` đều có người chịu trách nhiệm cuối (**A**) và người thực hiện (**R**) khớp với ma trận RACI.
 - [ ] Không có hạng mục nào được phát triển tự phát mà thiếu trong WBS hoặc chưa qua phê duyệt CR.
 - [ ] Mọi yêu cầu thay đổi trong Nhật ký thay đổi đều đã có quyết định rõ ràng và được cập nhật đồng bộ vào các tệp liên quan.
