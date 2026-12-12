@@ -53,8 +53,8 @@ Hệ thống hướng đến việc kết hợp các chức năng quản lý tà
 - Xây dựng chức năng tìm kiếm tài liệu theo từ khóa.
 - Nghiên cứu phương pháp phân tích ý nghĩa của câu truy vấn.
 - Thử nghiệm phương pháp biểu diễn văn bản bằng Embedding.
-- Nghiên cứu tìm kiếm dựa trên mức độ tương đồng ngữ nghĩa giữa truy vấn và nội dung tài liệu.
-- Nâng cao khả năng tìm kiếm tài liệu phù hợp ngay cả khi từ khóa truy vấn không trùng khớp hoàn toàn với nội dung tài liệu.
+- Nghiên cứu phương pháp tìm kiếm dựa trên mức độ tương đồng ngữ nghĩa giữa truy vấn và nội dung tài liệu.
+- Đánh giá khả năng tìm kiếm tài liệu phù hợp ngay cả khi từ khóa truy vấn không trùng khớp hoàn toàn với nội dung tài liệu.
 
 ### 1.4.4. Mục tiêu về gợi ý tài liệu thông minh
 
