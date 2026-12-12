@@ -1,3 +1,59 @@
+# 1. CẤU HÌNH GITHUB PROJECT VÀ ISSUE TEMPLATE – NHÓM 05
+
+## 1.1. Thông tin chung
+
+- **Tên dự án:** Nghiên cứu và phát triển hệ thống quản lý, tìm kiếm ngữ nghĩa và gợi ý tài liệu học tập thông minh cho sinh viên.
+- **Nhóm thực hiện:** Nhóm 05 – Lớp 66HTTT2 (`nhom05-66httt2`).
+- **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT).
+- **Nhóm trưởng (Project Manager):** Nguyễn Thanh Huyền.
+- **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
+- **Kho lưu trữ (Fork):** `https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt` (nhánh làm việc: `nhom05-66httt2`).
+- **Tên GitHub Project:** `TH2 - Quan ly du an NCKH - nhom05-66httt2`.
+- **Khung thời gian kế hoạch:** `30/11/2026 – 25/12/2026` (`26 ngày`, đồng bộ với 34 gói WBS từ `#2` đến `#35`).
+
+---
+
+## 1.2. Cấu trúc bảng quản lý (Board Columns) và trường dữ liệu (Custom Fields)
+
+### 1.2.1. Các cột trạng thái trên Board (`Status`)
+
+| Cột trạng thái | Ý nghĩa quản lý | Điều kiện chuyển trạng thái |
+| :--- | :--- | :--- |
+| **Todo** | Nhiệm vụ đã xác định từ WBS, gán người phụ trách và hạn hoàn thành, chờ đến lượt triển khai | Mặc định khi khởi tạo Issue từ cây WBS |
+| **In Progress** | Thành viên đang trực tiếp thực hiện tài liệu, thiết kế, lập trình hoặc kiểm thử | Thành viên bắt đầu xử lý Issue và cập nhật tiến độ |
+| **Done** | Đã hoàn thành đầy đủ sản phẩm đầu ra, đẩy lên nhánh `nhom05-66httt2` và đạt Acceptance Criteria | Có commit tham chiếu `Refs #<số-issue>` và được rà soát chéo |
+
+### 1.2.2. Các trường dữ liệu tùy chỉnh (Project Fields)
+
+| Tên trường | Kiểu dữ liệu | Mục đích sử dụng |
+| :--- | :--- | :--- |
+| `Title` | Text (mặc định) | Tên nhiệm vụ theo chuẩn `[WBS x.y(.z)] <Tên gói công việc>` |
+| `Assignees` | User (GitHub) | Gán trực tiếp tài khoản GitHub cá nhân của thành viên chịu trách nhiệm |
+| `Status` | Single Select | Theo dõi tiến độ thẻ qua 3 trạng thái: `Todo`, `In Progress`, `Done` |
+| `Phụ Trách` | Text / Single Select | Hiển thị rõ họ tên thành viên phụ trách chính theo ma trận RACI & cân bằng tải |
+| `Start Date` | Date | Ngày bắt đầu dự kiến của gói công việc (`30/11/2026 – 24/12/2026`) |
+| `Target Date` | Date | Hạn chót hoàn thành gói công việc (`01/12/2026 – 25/12/2026`) |
+| `Estimate` | Number (giờ) | Giờ công kỳ vọng (`E`) sau ước lượng PERT 3 điểm và cân bằng tải (Task 03) |
+
+---
+
+## 1.3. Các chế độ xem (Views) và ảnh minh họa
+
+GitHub Project được cấu hình **03 chế độ xem** phục vụ theo dõi toàn diện:
+
+1. **Table View (`./images/table_view.png`):** Hiển thị dạng bảng toàn bộ 34 Issues (`#2`–`#35`) kèm `Phụ Trách`, `Status`, `Start Date`, `Target Date`, `Estimate`.
+2. **Board View (`./images/board_view.png`):** Bảng Kanban theo 3 cột `Todo` / `In Progress` / `Done` để theo dõi luồng công việc hằng ngày.
+3. **Roadmap View (`./images/roadmap_view.png`):** Biểu đồ dòng thời gian (`30/11/2026 – 25/12/2026`) giúp phát hiện sớm chồng chéo lịch và điểm nghẽn phụ thuộc.
+
+> **Ghi chú:** Các tệp ảnh trong thư mục `images/` (`table_view.png`, `board_view.png`, `roadmap_view.png`, `issue_review_sample.png`) hiện đang ở dạng tệp giữ chỗ; nhóm sẽ thay thế bằng ảnh chụp màn hình thực tế từ giao diện GitHub Project trước khi nộp tổng kết.
+
+---
+
+## 1.4. ISSUE TEMPLATE – NHÓM 05
+
+Mọi Issue (`#2`–`#35`) thuộc đề tài NCKH đều được khởi tạo theo cấu trúc chuẩn sau:
+
+```markdown
 # ISSUE TEMPLATE – NHÓM 05
 
 ## 1. Mã WBS
@@ -19,3 +75,4 @@ Mô tả chi tiết nội dung công việc cần thực hiện, mục tiêu và
 - [ ] Hoàn thành đầy đủ nội dung công việc theo yêu cầu.
 - [ ] Sản phẩm đầu ra được lưu đúng thư mục trong repository.
 - [ ] Kết quả được kiểm tra và xác nhận bởi người có trách nhiệm.
+```
