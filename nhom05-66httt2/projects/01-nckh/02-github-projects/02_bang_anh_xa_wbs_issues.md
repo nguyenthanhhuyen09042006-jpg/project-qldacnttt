@@ -19,7 +19,7 @@
 | **#5** | `1.4` | `[WBS 1.4] Quản lý rủi ro và tổng hợp báo cáo dự án` | 1.0 | Nguyễn Thanh Huyền | 02/12/2026 | 03/12/2026 | `3,0` | `#3` | `In Progress` |
 | **#6** | `2.1` | `[WBS 2.1] Khảo sát nhu cầu quản lý và tìm kiếm tài liệu của sinh viên` | 2.0 | Vũ Thu Thủy | 03/12/2026 | 04/12/2026 | `6,0` | `#2`, `#3` | `Done` |
 | **#7** | `2.2` | `[WBS 2.2] Nghiên cứu kỹ thuật NLP, Embedding và Semantic Search` | 2.0 | Vũ Thu Thủy *(Hưng hỗ trợ)* | 04/12/2026 | 06/12/2026 | `12,0` | `#6` | `In Progress` |
-| **#8** | `2.3` | `[WBS 2.3] Nghiên cứu phương pháp gợi ý tài liệu học tập thông minh` | 2.0 | Vũ Thu Thủy *(Khải hỗ trợ)* | 06/12/2026 | 07/12/2026 | `8,0` | `#6` | `In Progress` |
+| **#8** | `2.3` | `[WBS 2.3] Nghiên cứu phương pháp gợi ý tài liệu học tập thông minh` | 2.0 | Vũ Thu Thủy *(Khải hỗ trợ)* | 06/12/2026 | 07/12/2026 | `8,0` | `#6` | `Done` |
 | **#9** | `2.4` | `[WBS 2.4] Phân tích, đặc tả yêu cầu chức năng và phi chức năng (MVP)` | 2.0 | Vũ Thu Thủy | 07/12/2026 | 08/12/2026 | `6,0` | `#7`, `#8` | `In Progress` |
 | **#10** | `3.1` | `[WBS 3.1] Thiết kế kiến trúc tổng thể hệ thống` | 3.0 | Trần Viết Hưng | 08/12/2026 | 09/12/2026 | `4,0` | `#9` | `Todo` |
 | **#11** | `3.2` | `[WBS 3.2] Thiết kế cơ sở dữ liệu và cấu trúc lưu trữ ngữ nghĩa` | 3.0 | Trần Viết Hưng *(Khải hỗ trợ)* | 08/12/2026 | 09/12/2026 | `5,0` | `#10` | `Todo` |
