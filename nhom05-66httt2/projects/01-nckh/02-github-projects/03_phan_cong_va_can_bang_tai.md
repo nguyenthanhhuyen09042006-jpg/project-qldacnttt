@@ -44,3 +44,24 @@ Khi đối chiếu khối lượng ước lượng PERT với quỹ giờ khả 
    - Chỉ chuyển thẻ sang `Done` khi sản phẩm đầu ra đã được đẩy lên nhánh `nhom05-66httt2` và thỏa mãn đầy đủ `Acceptance Criteria` trong Issue.
 3. **Kiểm soát phụ thuộc (`Depends on`):** Các Issue thuộc Giai đoạn `3.0` (`#10–#13`) chỉ bắt đầu triển khai đầy đủ sau khi đặc tả `#9` được chốt; các Issue kiểm thử `#30–#32` thực hiện khi các module `#14–#28` và bộ mẫu `#29` hoàn tất.
 4. **Đồng bộ liên tài liệu:** Mọi thay đổi về người phụ trách, hạn `Target Date` hoặc `Estimate` trên GitHub Projects phải được phản ánh đồng thời vào [02_bang_anh_xa_wbs_issues.md](./02_bang_anh_xa_wbs_issues.md) và hồ sơ Task 03 (`03-uoc-luong-nguon-luc/`).
+
+---
+
+## 3.4. Đối chiếu phân công thực tế trên GitHub Projects (`assignee:tviethung786-del`)
+
+Theo ảnh chụp bảng `Table` trên GitHub Projects ngày `13/12/2026` (lọc theo tài khoản `tviethung786-del`), danh sách **10 Issues** mà Trần Viết Hưng đang tham gia phụ trách/phối hợp gồm:
+
+| STT | Issue | Mã WBS | Assignees trên GitHub | Start Date – Target Date | Estimate (web) | Priority | Tài liệu / Trạng thái đồng bộ |
+| :-: | :---: | :---: | :--- | :---: | :---: | :---: | :--- |
+| 1 | **#7** | `2.2` | `tviethung786-del` | `05/12/2026 – 07/12/2026` | `12` | High | Đã tạo & commit `docs/wbs_2.2_nghien_cuu_nlp_embedding_va_semantic_search.md` |
+| 2 | **#10** | `3.1` | `tviethung786-del` | `09/12/2026 – 11/12/2026` | `24` | High | Chưa có tệp tài liệu (`Todo` trên GitHub Project) |
+| 3 | **#13** | `3.4` | `tviethung786-del` | `10/12/2026 – 12/12/2026` | `24` | High | Chưa có tệp tài liệu (`Todo` trên GitHub Project) |
+| 4 | **#14** | `4.1.1` | `tviethung786-del` | `13/12/2026 – 15/12/2026` | `24` | High | Bắt đầu từ `13/12` (hạn `15/12`, chưa đến hạn nộp) |
+| 5 | **#19** | `4.2.3` | `tviethung786-del` | `18/12/2026 – 19/12/2026` | `16` | Medium | Chờ triển khai theo lịch |
+| 6 | **#22** | `4.3.3` | `tviethung786-del` | `20/12/2026 – 21/12/2026` | `16` | Medium | Chờ triển khai theo lịch |
+| 7 | **#32** | `5.4` | `qkhai2512`, `tviethung786-del` | `28/12/2026 – 29/12/2025` *(cần sửa năm `2026`)* | `24` | High | Đang đặt `Done` trên web (cần rà soát lại đúng tiến độ) |
+| 8 | **#33** | `6.1` | `nguyenthanhhuyen09042006-jpg`, `tviethung786-del` | `30/12/2026 – 01/01/2027` | `24` | High | Đồng phụ trách giai đoạn bàn giao |
+| 9 | **#34** | `6.2` | `nguyenthanhhuyen09042006-jpg`, `tviethung786-del` | `30/12/2026 – 02/01/2027` | `32` | High | Đồng phụ trách giai đoạn bàn giao |
+| 10 | **#35** | `6.3` | `nguyenthanhhuyen09042006-jpg`, `tviethung786-del` | `01/01/2027 – 02/01/2027` | `24` | High | Tham gia nghiệm thu toàn nhóm |
+
+> **Lưu ý đồng bộ:** Trên bảng web GitHub Projects, `#7` và `#14` hiện đang gán cho `tviethung786-del` (khác với phân bổ ban đầu cho Thủy trong bảng PERT mục `3.1`), và cột `Estimate` trên web đang nhập theo số giờ khoảng lịch (`12–32`). Nhóm cần thống nhất cập nhật lại trường `Estimate` trên web theo giá trị `E` của Task 03 và điều chỉnh lại `Assignees` nếu giữ nguyên phương án cân bằng tải `80,0%–91,4%`.
