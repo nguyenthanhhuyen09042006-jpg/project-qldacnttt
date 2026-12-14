@@ -1,4 +1,3 @@
-
 # 3. ĐÁNH GIÁ VÀ CÂN BẰNG NGUỒN LỰC DỰ ÁN
 
 ## 3.1. Thông tin chung
@@ -9,8 +8,13 @@
 - **Nhóm trưởng:** Nguyễn Thanh Huyền.
 - **Người phụ trách tài liệu:** Nguyễn Thanh Huyền.
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
-- **Khung thời gian lập kế hoạch:** 30/11/2026 – 25/12/2026.
+- **Thời gian thực hiện dự án:** 30/11/2026 – 02/01/2027.
+- **Thời lượng lập kế hoạch:** 34 ngày theo lịch.
 - **Tổng số thành viên:** 04.
+- **Thời gian khả dụng mỗi thành viên:** 19 giờ/tuần.
+- **Focus Factor:** 0.75.
+- **Quỹ giờ khả dụng mỗi thành viên:** Khoảng 69.21 giờ.
+- **Tổng quỹ giờ khả dụng toàn nhóm:** Khoảng 276.86 giờ.
 
 ### Tài liệu đối chiếu
 
@@ -30,15 +34,17 @@ Việc đánh giá nguồn lực được thực hiện bằng cách so sánh nh
 
 Các thông số được lấy từ tài liệu cơ cấu và năng lực nguồn lực:
 
-- Thời gian lập kế hoạch: khoảng 3,7 tuần.
-- Số giờ rảnh trung bình: 19 giờ/tuần/thành viên.
-- Focus Factor: 0,75.
-- Quỹ giờ khả dụng của mỗi thành viên: 52,5 giờ.
-- Tổng quỹ giờ khả dụng của nhóm: 210 giờ.
+- Thời gian thực hiện dự án: 34 ngày, tương đương khoảng 4.86 tuần.
+- Số giờ khả dụng: 19 giờ/tuần/thành viên.
+- Focus Factor: 0.75.
+- Quỹ giờ khả dụng mỗi thành viên: khoảng 69.21 giờ.
+- Tổng quỹ giờ khả dụng của nhóm: khoảng 276.86 giờ.
 
 **Công thức tính:**
 
 ```text
+Gross Hours = Weekly Available Hours × Project Duration (Weeks)
+
 Available Hours = Gross Hours × Focus Factor
 
 Utilization (%) = (Demand / Available Hours) × 100%
@@ -46,37 +52,53 @@ Utilization (%) = (Demand / Available Hours) × 100%
 
 Trong đó:
 
-- `Available Hours`: Quỹ giờ khả dụng của thành viên.
-- `Demand`: Tổng giờ công kỳ vọng E được phân công.
+- `Gross Hours`: Tổng giờ có thể dành cho dự án trước khi áp dụng Focus Factor.
+- `Available Hours`: Quỹ giờ khả dụng sau khi áp dụng Focus Factor.
+- `Demand`: Tổng giờ công kỳ vọng E được phân bổ cho thành viên.
 - `Utilization (%)`: Tỷ lệ sử dụng nguồn lực.
+
+Quỹ giờ khả dụng:
+
+```text
+Available Hours
+= 19 × (34 / 7) × 0.75
+≈ 69.21 giờ/người
+
+Group Capacity
+= 69.21 × 4
+≈ 276.86 giờ
+```
+
+Trong bảng phân bổ, giờ công của mỗi gói WBS được tính cho người phụ trách chính. Thành viên hỗ trợ được ghi nhận vai trò phối hợp riêng, không cộng trùng toàn bộ giờ ước lượng của gói công việc vào tổng giờ công của người hỗ trợ.
 
 ### 3.2.2. Ngưỡng đánh giá mức độ sử dụng nguồn lực
 
 | Utilization (%) | Trạng thái | Hướng xử lý |
 | :---: | :--- | :--- |
-| Dưới 60% | Dư tải (Under-utilized) | Xem xét nhận thêm công việc hỗ trợ. |
+| Dưới 60% | Dư tải (Under-utilized) | Xem xét nhận thêm công việc hỗ trợ hoặc rà soát phân bổ. |
 | 60% – 85% | Tối ưu / An toàn (Optimal) | Có thể giữ nguyên phân công. |
 | 86% – 100% | Cận biên (High Risk) | Theo dõi sát tiến độ, hạn chế giao thêm việc. |
 | Trên 100% | Quá tải (Over-allocated) | Bắt buộc điều chỉnh nguồn lực hoặc tiến độ. |
 
 ### 3.2.3. Bảng đánh giá Demand trước cân bằng
 
-Số liệu trước cân bằng được lấy từ phương án phân công ở phiên bản PERT trước khi điều chỉnh gói công việc 6.1.
+Số liệu trước cân bằng được lấy từ phương án phân công ban đầu, trước khi điều chỉnh gói công việc 6.1 từ Bùi Đình Quang Khải sang Nguyễn Thanh Huyền.
 
 | Thành viên | Available Hours | Demand trước cân bằng | Utilization trước cân bằng | Trạng thái |
 | :--- | :---: | :---: | :---: | :--- |
-| Nguyễn Thanh Huyền | 52,5 | 42 | 80,00% | Tối ưu |
-| Vũ Thu Thủy | 52,5 | 43 | 81,90% | Tối ưu |
-| Trần Viết Hưng | 52,5 | 48 | 91,43% | Cận biên |
-| Bùi Đình Quang Khải | 52,5 | 47 | 89,52% | Cận biên |
-| **Tổng** | **210** | **180** | **85,71%** | **Trong giới hạn** |
+| Nguyễn Thanh Huyền | 69.21 | 42 | 60.68% | Tối ưu |
+| Vũ Thu Thủy | 69.21 | 43 | 62.13% | Tối ưu |
+| Trần Viết Hưng | 69.21 | 48 | 69.35% | Tối ưu |
+| Bùi Đình Quang Khải | 69.21 | 47 | 67.91% | Tối ưu |
+| **Tổng** | **276.86** | **180** | **65.02%** | **Trong giới hạn** |
 
 **Nhận xét:**
 
-- Trần Viết Hưng có mức sử dụng nguồn lực cao nhất, đạt 91,43%.
-- Bùi Đình Quang Khải có mức sử dụng 89,52%, tương đối cao do phụ trách nhiều công việc liên quan đến dữ liệu, gợi ý và kiểm thử.
-- Nguyễn Thanh Huyền và Vũ Thu Thủy có mức sử dụng thấp hơn.
-- Chưa có thành viên vượt quá 100% công suất, tuy nhiên cần tiếp tục rà soát phân công để bảo đảm công việc phù hợp với vai trò và năng lực.
+- Trần Viết Hưng có mức sử dụng nguồn lực cao nhất, khoảng 69.35%.
+- Nguyễn Thanh Huyền có mức sử dụng khoảng 60.68%.
+- Vũ Thu Thủy và Bùi Đình Quang Khải có mức sử dụng lần lượt khoảng 62.13% và 67.91%.
+- Cả bốn thành viên đều nằm trong ngưỡng sử dụng nguồn lực an toàn.
+- Tuy nhiên, nhóm vẫn xem xét điều chỉnh gói công việc 6.1 để trách nhiệm triển khai MVP phù hợp hơn với vai trò điều phối của nhóm trưởng và sự hỗ trợ kỹ thuật của Hưng.
 
 ---
 
@@ -102,11 +124,11 @@ Việc điều chỉnh không làm thay đổi phạm vi, tiêu chí nghiệm th
 
 | Thành viên | Demand trước | Demand sau | Utilization trước | Utilization sau | Thay đổi |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| Nguyễn Thanh Huyền | 42 | 48 | 80,00% | 91,43% | +6 giờ |
-| Vũ Thu Thủy | 43 | 43 | 81,90% | 81,90% | 0 giờ |
-| Trần Viết Hưng | 48 | 48 | 91,43% | 91,43% | 0 giờ |
-| Bùi Đình Quang Khải | 47 | 41 | 89,52% | 78,10% | -6 giờ |
-| **Tổng** | **180** | **180** | **85,71%** | **85,71%** | **0 giờ** |
+| Nguyễn Thanh Huyền | 42 | 48 | 60.68% | 69.35% | +6 giờ |
+| Vũ Thu Thủy | 43 | 43 | 62.13% | 62.13% | 0 giờ |
+| Trần Viết Hưng | 48 | 48 | 69.35% | 69.35% | 0 giờ |
+| Bùi Đình Quang Khải | 47 | 41 | 67.91% | 59.24% | -6 giờ |
+| **Tổng** | **180** | **180** | **65.02%** | **65.02%** | **0 giờ** |
 
 **Đánh giá sau cân bằng:**
 
@@ -114,21 +136,21 @@ Việc điều chỉnh không làm thay đổi phạm vi, tiêu chí nghiệm th
 - Bùi Đình Quang Khải giảm 6 giờ công, tập trung hơn vào dữ liệu, thuật toán gợi ý và kiểm thử.
 - Vũ Thu Thủy và Trần Viết Hưng giữ nguyên khối lượng công việc cơ bản.
 - Tổng nhu cầu nhân lực không thay đổi, vẫn là 180 giờ.
-- Không có thành viên nào bị quá tải.
+- Không có thành viên nào vượt quá ngưỡng sử dụng nguồn lực 85%.
 
 Chênh lệch tải sau cân bằng:
 
 ```text
-Utilization cao nhất = 91,43%
+Utilization cao nhất = 69.35%
 
-Utilization thấp nhất = 78,10%
+Utilization thấp nhất = 59.24%
 
-Chênh lệch = 91,43% - 78,10%
+Chênh lệch = 69.35% - 59.24%
 
-           = 13,33 điểm phần trăm
+           = 10.11 điểm phần trăm
 ```
 
-Mức chênh lệch 13,33 điểm phần trăm nhỏ hơn ngưỡng khuyến nghị 20 điểm phần trăm.
+Mức chênh lệch 10.11 điểm phần trăm nhỏ hơn ngưỡng khuyến nghị 20 điểm phần trăm. Vì vậy, phương án phân bổ sau cân bằng được đánh giá là tương đối đồng đều và phù hợp với năng lực của các thành viên.
 
 ---
 
@@ -189,11 +211,11 @@ Căn cứ vào Skill Matrix trong tài liệu `01_co_cau_va_nang_luc_nguon_luc.m
 
 | Hạng mục | Nguồn lực hiện có | Đánh giá khả thi | Phương án dự phòng |
 | :--- | :--- | :--- | :--- |
-| Máy tính cá nhân | 04 laptop Windows 10/11, RAM khoảng 8–16 GB | Đáp ứng phát triển và chạy thử MVP ở quy mô nhỏ. | Giảm quy mô dữ liệu hoặc chạy từng module riêng lẻ. |
+| Máy tính cá nhân | 04 máy tính cá nhân của thành viên; cấu hình cụ thể cần xác nhận | Dự kiến đáp ứng phát triển và chạy thử MVP ở quy mô nhỏ sau khi kiểm tra cấu hình thực tế. | Giảm quy mô dữ liệu hoặc chạy từng module riêng lẻ. |
 | GPU và tài nguyên tính toán | Google Colab/Kaggle Free Tier | Có thể sử dụng để thử nghiệm Embedding khi CPU xử lý chậm. | Chạy model nhỏ hơn hoặc sử dụng CPU trên máy cá nhân. |
 | Môi trường phát triển | VS Code, Git, GitHub, Draw.io | Đáp ứng nhu cầu lập trình, quản lý mã nguồn và thiết kế. | Sử dụng công cụ miễn phí tương đương nếu gặp sự cố. |
 
-**Kết luận:** Hạ tầng hiện có đáp ứng yêu cầu phát triển MVP. Nhóm không đặt mục tiêu huấn luyện mô hình AI quy mô lớn nên chưa cần đầu tư GPU chuyên dụng.
+**Kết luận:** Hạ tầng hiện có dự kiến đáp ứng yêu cầu phát triển MVP. Nhóm không đặt mục tiêu huấn luyện mô hình AI quy mô lớn nên chưa cần đầu tư GPU chuyên dụng.
 
 ### 3.5.2. Đánh giá tính khả thi của dữ liệu
 
@@ -229,29 +251,32 @@ Căn cứ vào Skill Matrix trong tài liệu `01_co_cau_va_nang_luc_nguon_luc.m
 
 | Chỉ tiêu | Giá trị |
 | :--- | :---: |
-| Tổng quỹ giờ khả dụng của nhóm | 210 giờ |
+| Tổng quỹ giờ khả dụng của nhóm | 276.86 giờ |
 | Tổng nhu cầu cơ bản (Base Demand) | 180 giờ |
 | Quỹ dự phòng rủi ro 15% | 27 giờ |
 | Tổng nhu cầu gồm dự phòng (Total Demand) | 207 giờ |
-| Năng lực còn lại sau khi tính dự phòng | 3 giờ |
+| Năng lực còn lại sau khi tính dự phòng | 69.86 giờ |
 
 Tổng nhu cầu có dự phòng:
 
 ```text
 Total Demand = 180 + 27 = 207 giờ
 
-Capacity còn lại = 210 - 207 = 3 giờ
+Capacity còn lại = 276.86 - 207
+
+                 = 69.86 giờ
 ```
 
 ### 3.6.2. Đánh giá kết quả
 
-- Tổng nhu cầu cơ bản 180 giờ thấp hơn tổng quỹ giờ khả dụng 210 giờ.
+- Tổng nhu cầu cơ bản 180 giờ thấp hơn tổng quỹ giờ khả dụng 276.86 giờ.
 - Sau khi bổ sung quỹ dự phòng 27 giờ, tổng nhu cầu dự kiến là 207 giờ.
-- Nhóm còn 3 giờ chênh lệch so với tổng năng lực khả dụng.
+- Nhóm còn khoảng 69.86 giờ năng lực khả dụng sau khi tính cả dự phòng.
 - Không có thành viên nào bị phân công vượt quá quỹ giờ khả dụng cá nhân.
-- Chênh lệch Utilization sau cân bằng là 13,33 điểm phần trăm, nằm trong ngưỡng khuyến nghị không quá 20 điểm phần trăm.
+- Mức sử dụng năng lực của nhóm đạt khoảng 65.02% đối với nỗ lực cơ bản và 74.77% khi tính cả dự phòng.
+- Chênh lệch mức sử dụng nguồn lực giữa thành viên cao nhất và thấp nhất sau cân bằng là 10.11 điểm phần trăm.
 
-**Nhận định:** Kế hoạch nguồn lực có thể thực hiện được trong điều kiện các thành viên duy trì quỹ giờ đã thống nhất, chủ động phối hợp và kiểm soát các rủi ro kỹ thuật. Do tổng quỹ dự phòng còn lại ở mức thấp, nhóm cần theo dõi sát tiến độ và hạn chế phát sinh ngoài phạm vi.
+**Nhận định:** Kế hoạch nguồn lực có tính khả thi về mặt năng lực nhân sự. Nhóm có phần năng lực còn lại để xử lý các điều chỉnh và rủi ro phát sinh trong quá trình thực hiện. Tuy nhiên, phần năng lực còn lại không được xem là khối lượng công việc đã cam kết; nhóm cần tiếp tục theo dõi tiến độ và kiểm soát phạm vi để sử dụng nguồn lực hợp lý.
 
 ---
 
@@ -268,7 +293,7 @@ Các nội dung cần cập nhật:
 5. Ghi chú trên Issue khi có thay đổi người phụ trách hoặc kế hoạch thực hiện.
 6. Kiểm tra lại tổng giờ công và mức phân bổ của từng thành viên sau khi cập nhật.
 
-**Lưu ý về thời hạn:** Tài liệu nguồn lực đang sử dụng khung thời gian 30/11/2026 – 25/12/2026. Một số hạn hoàn thành trong GitHub Issues TH2 có thể kéo dài đến 02/01/2027. Nhóm cần rà soát và thống nhất mốc thời gian giữa các tài liệu trước khi chốt kế hoạch.
+**Lưu ý về thời hạn:** Thời gian thực hiện dự án được thống nhất là 30/11/2026 – 02/01/2027. Nhóm cần kiểm tra để các mốc Start Date và Target Date trên GitHub Issues phù hợp với khung thời gian này.
 
 ### Bảng theo dõi cập nhật
 
@@ -286,17 +311,17 @@ Các nội dung cần cập nhật:
 
 Qua quá trình đánh giá và cân bằng nguồn lực, nhóm đã đối chiếu nhu cầu nhân lực với quỹ giờ khả dụng của từng thành viên, xác định các điểm cần điều chỉnh và xây dựng phương án phân công phù hợp.
 
-Sau điều chỉnh, tổng nhu cầu cơ bản của dự án là 180 giờ, trong khi tổng quỹ giờ khả dụng là 210 giờ. Khi tính thêm quỹ dự phòng rủi ro 15%, tổng nhu cầu dự kiến đạt 207 giờ, vẫn nằm trong giới hạn năng lực của nhóm.
+Sau điều chỉnh, tổng nhu cầu cơ bản của dự án là 180 giờ, trong khi tổng quỹ giờ khả dụng của nhóm là khoảng 276.86 giờ. Khi tính thêm quỹ dự phòng rủi ro 15%, tổng nhu cầu dự kiến đạt 207 giờ, vẫn nằm trong giới hạn năng lực của nhóm.
 
 Tỷ lệ sử dụng nguồn lực của các thành viên sau cân bằng lần lượt là:
 
-- Nguyễn Thanh Huyền: 91,43%.
-- Vũ Thu Thủy: 81,90%.
-- Trần Viết Hưng: 91,43%.
-- Bùi Đình Quang Khải: 78,10%.
+- Nguyễn Thanh Huyền: 69.35%.
+- Vũ Thu Thủy: 62.13%.
+- Trần Viết Hưng: 69.35%.
+- Bùi Đình Quang Khải: 59.24%.
 
-Không có thành viên nào bị quá tải và chênh lệch tải giữa các thành viên nằm trong ngưỡng khuyến nghị.
+Không có thành viên nào bị quá tải và chênh lệch tải giữa các thành viên là khoảng 10.11 điểm phần trăm, nằm trong ngưỡng khuyến nghị.
 
 Bên cạnh đó, nhóm đã xác định các khoảng trống kỹ năng và điểm nghẽn đơn điểm, đặc biệt ở Backend FastAPI và NLP/Embedding. Nhóm đưa ra phương án đào tạo chéo, phối hợp theo cặp và bố trí thành viên hỗ trợ để hạn chế phụ thuộc vào một cá nhân.
 
-Nhìn chung, phương án nguồn lực có tính khả thi trong phạm vi MVP, với điều kiện nhóm duy trì tiến độ, kiểm soát phạm vi và cập nhật thường xuyên dữ liệu trên GitHub Projects.
+Nhìn chung, phương án nguồn lực có tính khả thi trong phạm vi MVP. Nhóm cần duy trì tiến độ, kiểm soát phạm vi, theo dõi quỹ dự phòng và cập nhật thường xuyên dữ liệu trên GitHub Projects để bảo đảm kế hoạch được thực hiện hiệu quả.
