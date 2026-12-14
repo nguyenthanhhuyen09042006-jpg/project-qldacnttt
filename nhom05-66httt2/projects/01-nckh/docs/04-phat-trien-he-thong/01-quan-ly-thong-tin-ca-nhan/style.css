@@ -84,3 +84,40 @@ footer {
     color: #64748b;
     font-size: 13px;
 }
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+button + button {
+    margin-left: 8px;
+    background-color: #64748b;
+}
+
+button + button:hover {
+    background-color: #475569;
+}
