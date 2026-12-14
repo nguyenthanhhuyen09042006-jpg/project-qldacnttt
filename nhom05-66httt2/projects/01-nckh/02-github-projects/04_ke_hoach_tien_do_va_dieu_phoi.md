@@ -93,3 +93,37 @@ Khi một nhiệm vụ có nguy cơ không hoàn thành đúng hạn, PM thực 
 ## 9. Kết luận
 
 Việc sử dụng GitHub Projects giúp nhóm quản lý công việc tập trung, theo dõi tiến độ và kiểm soát trách nhiệm của từng thành viên. Nguyễn Thanh Huyền với vai trò Project Manager chịu trách nhiệm lập kế hoạch, theo dõi, điều phối và cập nhật tiến độ trong suốt quá trình thực hiện dự án.
+
+## 10. Kế hoạch tiến độ tổng thể
+
+Dự án được triển khai trong khoảng thời gian từ 30/11/2026 đến 02/01/2027, gồm các giai đoạn:
+
+| Giai đoạn | Thời gian dự kiến | Nội dung |
+|---|---|---|
+| GĐ1 – Khởi tạo và quản lý dự án | 30/11/2026 – 06/12/2026 | Xác định mục tiêu, phạm vi, WBS, RACI, kế hoạch tiến độ và quản lý rủi ro |
+| GĐ2 – Khảo sát và phân tích yêu cầu | 07/12/2026 – 13/12/2026 | Khảo sát nhu cầu, xác định yêu cầu và phân tích nghiệp vụ |
+| GĐ3 – Thiết kế hệ thống | 14/12/2026 – 20/12/2026 | Thiết kế kiến trúc, dữ liệu, chức năng và giao diện |
+| GĐ4 – Phát triển hệ thống | 21/12/2026 – 27/12/2026 | Triển khai và hoàn thiện các chức năng của hệ thống |
+| GĐ5 – Kiểm thử và tổng kết | 28/12/2026 – 02/01/2027 | Kiểm thử, đánh giá, hoàn thiện tài liệu và tổng hợp báo cáo |
+
+Các mốc thời gian chi tiết của từng nhiệm vụ được theo dõi trên GitHub Projects thông qua Milestones và thời hạn của từng Issue.
+
+## 11. Cập nhật và báo cáo tiến độ định kỳ
+
+- Thành viên chủ động cập nhật trạng thái công việc trên GitHub Projects theo tiến độ thực tế.
+- Thành viên báo cáo khó khăn, vướng mắc hoặc nguy cơ chậm thời hạn cho PM.
+- PM kiểm tra tiến độ các nhiệm vụ, đối chiếu với kế hoạch và thời hạn đã xác định.
+- PM tổng hợp tình hình thực hiện, nhắc nhở các nhiệm vụ sắp đến hạn và điều phối nguồn lực khi cần thiết.
+- Khi có thay đổi về kế hoạch, các thành viên trao đổi và thống nhất trước khi cập nhật.
+
+## 12. Tiêu chí nghiệm thu WBS 1.3
+
+WBS 1.3 được xem xét hoàn thành khi đáp ứng các tiêu chí:
+
+- Bảng công việc được thiết lập trên GitHub Projects.
+- Các công việc được phân chia theo đúng WBS.
+- Các mốc thời gian hoàn thành được xác định.
+- Công việc được phân công phù hợp với ma trận RACI.
+- Trạng thái và tiến độ được cập nhật định kỳ.
+- Có hoạt động theo dõi và điều phối tiến độ nhóm.
+- PM kiểm tra và xác nhận kế hoạch.
