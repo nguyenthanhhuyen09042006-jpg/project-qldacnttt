@@ -37,7 +37,7 @@ Trong đó, Focus Factor 0.75 được sử dụng để phản ánh tỷ lệ t
 - `03_wbs_phan_ra_cong_viec.md`: Cấu trúc phân rã công việc WBS.
 - `04_raci_va_kiem_soat_pham_vi.md`: Ma trận trách nhiệm RACI.
 - `02_tuyen_bo_pham_vi.md`: Tuyên bố phạm vi dự án.
-- `TH2_anh_xa_github_projects.md`: Bảng ánh xạ WBS với GitHub Issues.
+- `02-github-projects/02_bang_anh_xa_wbs_issues.md`: Bảng ánh xạ WBS với GitHub Issues (`#2`–`#35`).
 - `01_co_cau_va_nang_luc_nguon_luc.md`: Cơ cấu và năng lực nguồn lực.
 - `03_danh_gia_va_can_bang_nguon_luc.md`: Đánh giá và cân bằng nguồn lực.
 - `04_checklist_kiem_tra_uoc_luong.md`: Checklist kiểm tra ước lượng.
@@ -122,45 +122,45 @@ Không đưa các công việc nằm ngoài phạm vi dự án vào bảng ướ
 
 ### 2.3.1. Bảng ước lượng chi tiết
 
-| Mã WBS | Gói công việc | Người phụ trách | O | M | P | E (giờ) | sigma | Cảnh báo | Cơ sở ước lượng (Basis of Estimates) |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1.1 | Xây dựng tổng quan và mục tiêu dự án | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Xây dựng bối cảnh, mục tiêu SMART, đối tượng sử dụng và 5 nhóm chức năng MVP. |
-| 1.2 | Xác định tuyên bố phạm vi, WBS và ma trận RACI | Huyền (phối hợp 4 TV) | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Hoàn thiện tài liệu phạm vi, 34 gói WBS, ma trận RACI và quy trình kiểm soát thay đổi. |
-| 1.3 | Lập kế hoạch tiến độ, theo dõi và điều phối nhóm | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Thiết lập GitHub Projects, 34 Issues, bảng theo dõi và các mốc tiến độ. |
-| 1.4 | Quản lý rủi ro và tổng hợp báo cáo dự án | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Nhận diện rủi ro kỹ thuật, dữ liệu, tiến độ và tổng hợp hồ sơ dự án. |
-| 2.1 | Khảo sát nhu cầu quản lý và tìm kiếm tài liệu của sinh viên | Thủy | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Khảo sát nhu cầu sinh viên CNTT/HTTT và tổng hợp khó khăn trong quản lý, tìm kiếm tài liệu. |
-| 2.2 | Nghiên cứu kỹ thuật NLP, Embedding và Semantic Search | Thủy (Hưng hỗ trợ) | 8 | 12 | 16 | 12.00 | 1.33 | Cao | Nghiên cứu mô hình Embedding tiếng Việt/đa ngôn ngữ và cơ chế tìm kiếm tương đồng ngữ nghĩa. |
-| 2.3 | Nghiên cứu phương pháp gợi ý tài liệu học tập thông minh | Thủy (Khải hỗ trợ) | 6 | 8 | 10 | 8.00 | 0.67 | Trung bình | Nghiên cứu gợi ý theo môn học, chủ đề quan tâm và lịch sử tìm kiếm. |
-| 2.4 | Phân tích, đặc tả yêu cầu chức năng và phi chức năng (MVP) | Thủy | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Đặc tả 5 nhóm chức năng, phân quyền Sinh viên/Quản trị viên và yêu cầu phi chức năng. |
-| 3.1 | Thiết kế kiến trúc tổng thể hệ thống | Hưng | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Thiết kế sơ đồ kiến trúc ReactJS – FastAPI – CSDL – thành phần xử lý ngữ nghĩa. |
-| 3.2 | Thiết kế cơ sở dữ liệu và cấu trúc lưu trữ ngữ nghĩa | Hưng (Khải hỗ trợ) | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Thiết kế ERD, bảng dữ liệu và cấu trúc lưu trữ vector Embedding. |
-| 3.3 | Thiết kế giao diện người dùng (UI/UX Wireframe) | Thủy | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Thiết kế wireframe các màn hình đăng nhập, tài liệu, tìm kiếm, gợi ý và quản trị. |
-| 3.4 | Thiết kế API và luồng xử lý tìm kiếm, gợi ý | Hưng | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Đặc tả RESTful API và luồng trích xuất nội dung, tạo Embedding, truy vấn và gợi ý. |
-| 4.1.1 | Đăng ký và đăng nhập | Thủy (Hưng hỗ trợ) | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Xây dựng luồng đăng ký, đăng nhập, xác thực phiên và phân quyền cơ bản. |
-| 4.1.2 | Quản lý thông tin cá nhân | Thủy | 1 | 2 | 3 | 2.00 | 0.33 | Thấp | Xây dựng chức năng xem và cập nhật họ tên, lớp, ngành học, chủ đề quan tâm. |
-| 4.1.3 | Quản lý tài khoản sinh viên | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Quản lý hồ sơ sinh viên, trạng thái tài khoản và chức năng đổi mật khẩu. |
-| 4.2.1 | Tải lên tài liệu | Hưng | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Xây dựng chức năng tải PDF/DOCX/PPTX, kiểm tra định dạng và lưu trữ tài liệu. |
-| 4.2.2 | Phân loại theo môn học, chủ đề | Khải | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Gắn nhãn, phân loại tài liệu theo môn học, chủ đề và định dạng. |
-| 4.2.3 | Xem, tải xuống, cập nhật và xóa tài liệu | Hưng | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Xây dựng chức năng xem chi tiết, tải xuống, chỉnh sửa và xóa tài liệu theo quyền sở hữu. |
-| 4.3.1 | Tìm kiếm bằng từ khóa | Hưng | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Tìm kiếm theo tiêu đề, mô tả, môn học và từ khóa trong tài liệu. |
-| 4.3.2 | Tìm kiếm bằng câu hỏi tự nhiên | Hưng | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Xử lý câu hỏi tiếng Việt và chuyển truy vấn thành vector Embedding. |
-| 4.3.3 | Tìm tài liệu theo mức độ liên quan về ngữ nghĩa | Hưng | 6 | 10 | 14 | 10.00 | 1.33 | Cao | Tính độ tương đồng cosine, xếp hạng kết quả và tinh chỉnh mức độ liên quan. |
-| 4.4.1 | Gợi ý theo môn học | Khải | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Lọc và đề xuất tài liệu thuộc môn học người dùng đang theo dõi hoặc xem. |
-| 4.4.2 | Gợi ý theo chủ đề quan tâm | Khải | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Đối chiếu chủ đề quan tâm của người dùng với nhãn chủ đề tài liệu. |
-| 4.4.3 | Gợi ý dựa trên lịch sử tìm kiếm | Khải | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Phân tích lịch sử truy vấn và đề xuất tài liệu có nội dung liên quan. |
-| 4.5.1 | Quản lý tài khoản | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Xây dựng chức năng quản trị xem danh sách, khóa/mở và phân quyền tài khoản. |
-| 4.5.2 | Kiểm duyệt tài liệu | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Xây dựng luồng xem xét, phê duyệt hoặc từ chối tài liệu do sinh viên tải lên. |
-| 4.5.3 | Quản lý danh mục tài liệu | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Xây dựng chức năng thêm, sửa, xóa và chuẩn hóa danh mục môn học, chủ đề. |
-| 5.1 | Thu thập, chuẩn hóa và phân loại bộ tài liệu mẫu | Khải | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Thu thập khoảng 40–60 tài liệu mẫu và chuẩn hóa nội dung, thông tin mô tả. |
-| 5.2 | Kiểm thử chức năng cho 5 nhóm chức năng hệ thống | Khải | 6 | 8 | 10 | 8.00 | 0.67 | Trung bình | Xây dựng khoảng 30–40 Test Case và kiểm tra các luồng Sinh viên/Quản trị viên. |
-| 5.3 | Đánh giá hiệu quả tìm kiếm ngữ nghĩa và gợi ý tài liệu | Khải | 3 | 6 | 9 | 6.00 | 1.00 | Trung bình – Cao | So sánh tìm kiếm từ khóa và tìm kiếm ngữ nghĩa, đánh giá độ phù hợp của kết quả gợi ý. |
-| 5.4 | Khắc phục lỗi và lập báo cáo kiểm thử | Khải (Hưng hỗ trợ sửa lỗi) | 2 | 4 | 6 | 4.00 | 0.67 | Trung bình | Ghi nhận lỗi, phối hợp sửa lỗi và hoàn thiện báo cáo kiểm thử. |
-| 6.1 | Đóng gói và triển khai phiên bản MVP | Huyền (Hưng hỗ trợ) | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Cấu hình môi trường Frontend, Backend, cơ sở dữ liệu và kiểm tra khả năng khởi chạy MVP. |
-| 6.2 | Hoàn thiện tài liệu kỹ thuật và hướng dẫn sử dụng | Huyền (Hưng hỗ trợ) | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Viết hướng dẫn cài đặt, khởi chạy mã nguồn và sử dụng hệ thống. |
-| 6.3 | Chuẩn bị báo cáo tổng kết, slide và demo nghiệm thu | Huyền (cả 4 TV phối hợp) | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Tổng hợp báo cáo, thiết kế slide và chuẩn bị kịch bản demo 5 nhóm chức năng. |
-| HID-01 | Công việc ẩn: Họp nhóm định kỳ và đồng bộ GitHub Projects | Cả 4 thành viên | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Dự kiến 4 buổi rà soát tiến độ, trao đổi và cập nhật trạng thái công việc. |
-| HID-02 | Công việc ẩn: Tích hợp hệ thống và sửa lỗi phát sinh | Cả 4 thành viên | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Dự phòng thời gian kết nối các module và xử lý lỗi phát sinh khi tích hợp. |
-| **TỔNG** | **34 gói WBS cấp 3 + 02 công việc ẩn** | **04 thành viên** | **119** | **180** | **241** | **180.00** | **3.73 (dự án)** | — | **Tổng nỗ lực cơ bản: 180 giờ.** |
+| Mã WBS | Issue | Gói công việc | Người phụ trách | O | M | P | E (giờ) | sigma | Cảnh báo | Cơ sở ước lượng (Basis of Estimates) |
+| :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1.1 | #2 | Xây dựng tổng quan và mục tiêu dự án | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Xây dựng bối cảnh, mục tiêu SMART, đối tượng sử dụng và 5 nhóm chức năng MVP. |
+| 1.2 | #3 | Xác định tuyên bố phạm vi, WBS và ma trận RACI | Huyền (phối hợp 4 TV) | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Hoàn thiện tài liệu phạm vi, 34 gói WBS, ma trận RACI và quy trình kiểm soát thay đổi. |
+| 1.3 | #4 | Lập kế hoạch tiến độ, theo dõi và điều phối nhóm | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Thiết lập GitHub Projects, 34 Issues, bảng theo dõi và các mốc tiến độ. |
+| 1.4 | #5 | Quản lý rủi ro và tổng hợp báo cáo dự án | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Nhận diện rủi ro kỹ thuật, dữ liệu, tiến độ và tổng hợp hồ sơ dự án. |
+| 2.1 | #6 | Khảo sát nhu cầu quản lý và tìm kiếm tài liệu của sinh viên | Thủy | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Khảo sát nhu cầu sinh viên CNTT/HTTT và tổng hợp khó khăn trong quản lý, tìm kiếm tài liệu. |
+| 2.2 | #7 | Nghiên cứu kỹ thuật NLP, Embedding và Semantic Search | Thủy (Hưng hỗ trợ) | 8 | 12 | 16 | 12.00 | 1.33 | Cao | Nghiên cứu mô hình Embedding tiếng Việt/đa ngôn ngữ và cơ chế tìm kiếm tương đồng ngữ nghĩa. |
+| 2.3 | #8 | Nghiên cứu phương pháp gợi ý tài liệu học tập thông minh | Thủy (Khải hỗ trợ) | 6 | 8 | 10 | 8.00 | 0.67 | Trung bình | Nghiên cứu gợi ý theo môn học, chủ đề quan tâm và lịch sử tìm kiếm. |
+| 2.4 | #9 | Phân tích, đặc tả yêu cầu chức năng và phi chức năng (MVP) | Thủy | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Đặc tả 5 nhóm chức năng, phân quyền Sinh viên/Quản trị viên và yêu cầu phi chức năng. |
+| 3.1 | #10 | Thiết kế kiến trúc tổng thể hệ thống | Hưng | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Thiết kế sơ đồ kiến trúc ReactJS – FastAPI – CSDL – thành phần xử lý ngữ nghĩa. |
+| 3.2 | #11 | Thiết kế cơ sở dữ liệu và cấu trúc lưu trữ ngữ nghĩa | Hưng (Khải hỗ trợ) | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Thiết kế ERD, bảng dữ liệu và cấu trúc lưu trữ vector Embedding. |
+| 3.3 | #12 | Thiết kế giao diện người dùng (UI/UX Wireframe) | Thủy | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Thiết kế wireframe các màn hình đăng nhập, tài liệu, tìm kiếm, gợi ý và quản trị. |
+| 3.4 | #13 | Thiết kế API và luồng xử lý tìm kiếm, gợi ý | Hưng | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Đặc tả RESTful API và luồng trích xuất nội dung, tạo Embedding, truy vấn và gợi ý. |
+| 4.1.1 | #14 | Đăng ký và đăng nhập | Thủy (Hưng hỗ trợ) | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Xây dựng luồng đăng ký, đăng nhập, xác thực phiên và phân quyền cơ bản. |
+| 4.1.2 | #15 | Quản lý thông tin cá nhân | Thủy | 1 | 2 | 3 | 2.00 | 0.33 | Thấp | Xây dựng chức năng xem và cập nhật họ tên, lớp, ngành học, chủ đề quan tâm. |
+| 4.1.3 | #16 | Quản lý tài khoản sinh viên | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Quản lý hồ sơ sinh viên, trạng thái tài khoản và chức năng đổi mật khẩu. |
+| 4.2.1 | #17 | Tải lên tài liệu | Hưng | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Xây dựng chức năng tải PDF/DOCX/PPTX, kiểm tra định dạng và lưu trữ tài liệu. |
+| 4.2.2 | #18 | Phân loại theo môn học, chủ đề | Khải | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Gắn nhãn, phân loại tài liệu theo môn học, chủ đề và định dạng. |
+| 4.2.3 | #19 | Xem, tải xuống, cập nhật và xóa tài liệu | Hưng | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Xây dựng chức năng xem chi tiết, tải xuống, chỉnh sửa và xóa tài liệu theo quyền sở hữu. |
+| 4.3.1 | #20 | Tìm kiếm bằng từ khóa | Hưng | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Tìm kiếm theo tiêu đề, mô tả, môn học và từ khóa trong tài liệu. |
+| 4.3.2 | #21 | Tìm kiếm bằng câu hỏi tự nhiên | Hưng | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Xử lý câu hỏi tiếng Việt và chuyển truy vấn thành vector Embedding. |
+| 4.3.3 | #22 | Tìm tài liệu theo mức độ liên quan về ngữ nghĩa | Hưng | 6 | 10 | 14 | 10.00 | 1.33 | Cao | Tính độ tương đồng cosine, xếp hạng kết quả và tinh chỉnh mức độ liên quan. |
+| 4.4.1 | #23 | Gợi ý theo môn học | Khải | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Lọc và đề xuất tài liệu thuộc môn học người dùng đang theo dõi hoặc xem. |
+| 4.4.2 | #24 | Gợi ý theo chủ đề quan tâm | Khải | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Đối chiếu chủ đề quan tâm của người dùng với nhãn chủ đề tài liệu. |
+| 4.4.3 | #25 | Gợi ý dựa trên lịch sử tìm kiếm | Khải | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Phân tích lịch sử truy vấn và đề xuất tài liệu có nội dung liên quan. |
+| 4.5.1 | #26 | Quản lý tài khoản | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Xây dựng chức năng quản trị xem danh sách, khóa/mở và phân quyền tài khoản. |
+| 4.5.2 | #27 | Kiểm duyệt tài liệu | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Xây dựng luồng xem xét, phê duyệt hoặc từ chối tài liệu do sinh viên tải lên. |
+| 4.5.3 | #28 | Quản lý danh mục tài liệu | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Xây dựng chức năng thêm, sửa, xóa và chuẩn hóa danh mục môn học, chủ đề. |
+| 5.1 | #29 | Thu thập, chuẩn hóa và phân loại bộ tài liệu mẫu | Khải | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Thu thập khoảng 40–60 tài liệu mẫu và chuẩn hóa nội dung, thông tin mô tả. |
+| 5.2 | #30 | Kiểm thử chức năng cho 5 nhóm chức năng hệ thống | Khải | 6 | 8 | 10 | 8.00 | 0.67 | Trung bình | Xây dựng khoảng 30–40 Test Case và kiểm tra các luồng Sinh viên/Quản trị viên. |
+| 5.3 | #31 | Đánh giá hiệu quả tìm kiếm ngữ nghĩa và gợi ý tài liệu | Khải | 3 | 6 | 9 | 6.00 | 1.00 | Trung bình – Cao | So sánh tìm kiếm từ khóa và tìm kiếm ngữ nghĩa, đánh giá độ phù hợp của kết quả gợi ý. |
+| 5.4 | #32 | Khắc phục lỗi và lập báo cáo kiểm thử | Khải (Hưng hỗ trợ sửa lỗi) | 2 | 4 | 6 | 4.00 | 0.67 | Trung bình | Ghi nhận lỗi, phối hợp sửa lỗi và hoàn thiện báo cáo kiểm thử. |
+| 6.1 | #33 | Đóng gói và triển khai phiên bản MVP | Huyền (Hưng hỗ trợ) | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Cấu hình môi trường Frontend, Backend, cơ sở dữ liệu và kiểm tra khả năng khởi chạy MVP. |
+| 6.2 | #34 | Hoàn thiện tài liệu kỹ thuật và hướng dẫn sử dụng | Huyền (Hưng hỗ trợ) | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Viết hướng dẫn cài đặt, khởi chạy mã nguồn và sử dụng hệ thống. |
+| 6.3 | #35 | Chuẩn bị báo cáo tổng kết, slide và demo nghiệm thu | Huyền (cả 4 TV phối hợp) | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Tổng hợp báo cáo, thiết kế slide và chuẩn bị kịch bản demo 5 nhóm chức năng. |
+| HID-01 | — | Công việc ẩn: Họp nhóm định kỳ và đồng bộ GitHub Projects | Cả 4 thành viên | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Dự kiến 4 buổi rà soát tiến độ, trao đổi và cập nhật trạng thái công việc. |
+| HID-02 | — | Công việc ẩn: Tích hợp hệ thống và sửa lỗi phát sinh | Cả 4 thành viên | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Dự phòng thời gian kết nối các module và xử lý lỗi phát sinh khi tích hợp. |
+| **TỔNG** | **#2–#35** | **34 gói WBS cấp 3 + 02 công việc ẩn** | **04 thành viên** | **119** | **180** | **241** | **180.00** | **3.73 (dự án)** | — | **Tổng nỗ lực cơ bản: 180 giờ.** |
 
 ### 2.3.2. Phân bổ công việc ẩn
 
@@ -184,16 +184,18 @@ Như vậy, tổng giờ công của hai công việc ẩn là 10 giờ, đượ
 
 ## 2.4. Tổng hợp ước lượng Bottom-Up theo giai đoạn WBS cấp 2
 
-| Giai đoạn | Số gói công việc | Giờ công kỳ vọng E | Tỷ trọng (%) |
-| :--- | :---: | :---: | :---: |
-| 1.0 Khởi tạo và Quản lý dự án | 4 | 16.00 | 8.89% |
-| 2.0 Nghiên cứu và Phân tích yêu cầu | 4 | 32.00 | 17.78% |
-| 3.0 Thiết kế hệ thống và Dữ liệu | 4 | 17.00 | 9.44% |
-| 4.0 Phát triển hệ thống | 15 | 66.00 | 36.67% |
-| 5.0 Dữ liệu thử nghiệm, Kiểm thử và Đánh giá | 4 | 24.00 | 13.33% |
-| 6.0 Triển khai MVP và Bàn giao | 3 | 15.00 | 8.33% |
-| Công việc ẩn HID-01 và HID-02 | 2 | 10.00 | 5.56% |
-| **TỔNG NỖ LỰC CƠ BẢN (Base Demand)** | **36** | **180.00** | **100%** |
+| Giai đoạn | Số gói công việc | Giờ công kỳ vọng E | Tổng sigma (`SQRT(SUM(sigma^2))`) | Tỷ trọng (%) | Nhận xét rủi ro |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| 1.0 Khởi tạo và Quản lý dự án | 4 | 16.00 | 0.88 | 8.89% | Rủi ro thấp; đã hoàn tất bộ hồ sơ phạm vi. |
+| 2.0 Nghiên cứu và Phân tích yêu cầu | 4 | 32.00 | 1.76 | 17.78% | Bất định tập trung ở `WBS 2.2` (`sigma = 1.33` – nghiên cứu NLP/Embedding). |
+| 3.0 Thiết kế hệ thống và Dữ liệu | 4 | 17.00 | 1.05 | 9.44% | Rủi ro vừa; cần chốt sớm thiết kế lưu trữ vector (`WBS 3.2`). |
+| 4.0 Phát triển hệ thống | 15 | 66.00 | 2.16 | 36.67% | Bất định cao nhất ở `WBS 4.3.3` (`sigma = 1.33` – xếp hạng ngữ nghĩa). |
+| 5.0 Dữ liệu thử nghiệm, Kiểm thử và Đánh giá | 4 | 24.00 | 1.53 | 13.33% | Lưu ý `WBS 5.3` (`sigma = 1.00`) khi đánh giá chất lượng tìm kiếm & gợi ý. |
+| 6.0 Triển khai MVP và Bàn giao | 3 | 15.00 | 1.00 | 8.33% | Rủi ro vừa; phụ thuộc tiến độ tích hợp từ Giai đoạn 4 và 5. |
+| Công việc ẩn HID-01 và HID-02 | 2 | 10.00 | 0.94 | 5.56% | Dự phòng họp điều phối tuần và xử lý lỗi tích hợp liên module. |
+| **TỔNG NỖ LỰC CƠ BẢN (Base Demand)** | **36** | **180.00** | **3.73** | **100%** | **Tính theo giả định độc lập rủi ro giữa các gói công việc.** |
+
+*Ghi chú công thức tổng hợp:* Giá trị `Tổng sigma` cho từng giai đoạn và toàn dự án áp dụng thống nhất công thức `SQRT(SUM(sigma_i^2))` dựa trên giả định các rủi ro kỹ thuật/tiến độ giữa các gói công việc là độc lập với nhau.
 
 ### 2.4.1. Quỹ dự phòng rủi ro
 
