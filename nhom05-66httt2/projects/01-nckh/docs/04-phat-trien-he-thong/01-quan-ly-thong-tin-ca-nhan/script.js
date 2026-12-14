@@ -54,3 +54,8 @@ function saveProfile(event) {
 
 // Hiển thị hồ sơ khi mở trang
 displayProfile();
+
+function cancelEdit() {
+    document.getElementById("editForm").style.display = "none";
+}
+
