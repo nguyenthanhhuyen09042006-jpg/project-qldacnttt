@@ -3,12 +3,11 @@
 ## 1. Thông tin chung
 
 - **Mã WBS:** `3.1` (Giai đoạn `3.0 – Thiết kế hệ thống`)
-- **GitHub Issue:** `#10`
-- **Đề tài:** Nghiên cứu và phát triển hệ thống quản lý, tìm kiếm ngữ nghĩa và gợi ý tài liệu học tập thông minh cho sinh viên.
+- **GitHub Issue liên kết:** `#10` (`[WBS 3.1] Thiết kế kiến trúc tổng thể hệ thống`)
+- **Đề tài NCKH:** Nghiên cứu và phát triển hệ thống quản lý, tìm kiếm ngữ nghĩa và gợi ý tài liệu học tập thông minh cho sinh viên.
 - **Nhóm thực hiện:** Nhóm 05 – 66HTTT2 (`nhom05-66httt2`)
-- **Người thực hiện:** Trần Viết Hưng (`tviethung786-del`)
-- **Tài liệu đầu vào:** `WBS 2.1`, `2.2`, `2.3`, `2.4`, `3.3`
-- **Tài liệu dùng kết quả này:** `WBS 3.2` (CSDL), `WBS 3.4` (API), `WBS 4.x` (lập trình)
+- **Người thực hiện thiết kế:** Trần Viết Hưng (`tviethung786-del`)
+- **Tài liệu đầu vào & kế thừa:** [02_tuyen_bo_pham_vi.md](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md), kết quả khảo sát ([WBS 2.1](./wbs_2.1_khao_sat_nhu_cau_quan_ly_va_tim_kiem_tai_lieu_cua_sinh_vien.md)), nghiên cứu NLP ([WBS 2.2](./wbs_2.2_nghien_cuu_nlp_embedding_va_semantic_search.md)) và phương pháp gợi ý ([WBS 2.3](./wbs_2.3_nghien_cuu_phuong_phap_goi_y.md)), đặc tả yêu cầu (`WBS 2.4` / `#9`), wireframe ([WBS 3.3](./wbs_3.3_ui_ux_wireframe.md)); làm cơ sở cho thiết kế CSDL (`WBS 3.2` / `#11`), thiết kế API (`WBS 3.4` / `#13`) và lập trình các module (`WBS 4.x`).
 
 ## 2. Mục tiêu và nguyên tắc thiết kế
 
