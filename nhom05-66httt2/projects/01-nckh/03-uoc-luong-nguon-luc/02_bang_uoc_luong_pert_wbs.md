@@ -1,4 +1,3 @@
-
 # 2. BẢNG ƯỚC LƯỢNG NGUỒN LỰC PERT THEO WBS CẤP 3 VÀ DỰ TOÁN
 
 ## 2.1. Thông tin chung
@@ -9,10 +8,29 @@
 - **Nhóm trưởng:** Nguyễn Thanh Huyền.
 - **Người phụ trách tài liệu:** Bùi Đình Quang Khải.
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
-- **Khung thời gian lập kế hoạch:** 30/11/2026 – 25/12/2026.
+- **Thời gian thực hiện dự án:** 30/11/2026 – 02/01/2027.
+- **Thời lượng lập kế hoạch:** 34 ngày theo lịch.
 - **Số lượng thành viên:** 04.
-- **Tổng quỹ giờ khả dụng toàn nhóm:** 210 giờ.
+- **Thời gian khả dụng của mỗi thành viên:** 19 giờ/tuần.
 - **Focus Factor:** 0.75.
+- **Quỹ giờ khả dụng mỗi thành viên:** Khoảng 69.21 giờ.
+- **Tổng quỹ giờ khả dụng toàn nhóm:** Khoảng 276.86 giờ.
+
+### Cơ sở xác định quỹ giờ khả dụng
+
+Mỗi thành viên đã xác nhận có thể dành khoảng 19 giờ mỗi tuần cho dự án. Quỹ giờ khả dụng được tính theo công thức:
+
+```text
+Quỹ giờ khả dụng mỗi thành viên
+= 19 × (34 / 7) × 0.75
+≈ 69.21 giờ
+
+Tổng quỹ giờ khả dụng toàn nhóm
+= 69.21 × 4
+≈ 276.86 giờ
+```
+
+Trong đó, Focus Factor 0.75 được sử dụng để phản ánh tỷ lệ thời gian thực tế có thể tập trung cho công việc dự án sau khi đã tính đến các hoạt động học tập, trao đổi, sinh hoạt và những gián đoạn khác.
 
 ### Tài liệu đối chiếu
 
@@ -207,6 +225,62 @@ Total Demand = Base Demand + Contingency Reserve
 
 Quỹ dự phòng được quản lý riêng, không phân bổ trước vào giờ công cơ bản của từng thành viên. Việc sử dụng quỹ cần được nhóm trưởng theo dõi và ghi nhận khi có rủi ro thực tế.
 
+### 2.4.2. Đối chiếu nỗ lực ước lượng với quỹ giờ khả dụng
+
+Căn cứ vào thời gian khả dụng đã được các thành viên xác nhận, nhóm tiến hành đối chiếu tổng nỗ lực công việc với năng lực thực hiện trong thời gian dự án.
+
+Quỹ giờ khả dụng được xác định như sau:
+
+```text
+Quỹ giờ khả dụng mỗi thành viên
+= 19 × (34 / 7) × 0.75
+≈ 69.21 giờ
+
+Tổng quỹ giờ khả dụng toàn nhóm
+= 69.21 × 4
+≈ 276.86 giờ
+```
+
+Bảng phân bổ nỗ lực cơ bản theo thành viên:
+
+| Thành viên | Vai trò | Nỗ lực cơ bản (giờ) | Quỹ giờ khả dụng (giờ) | Mức sử dụng năng lực |
+| :--- | :--- | :---: | :---: | :---: |
+| Nguyễn Thanh Huyền | PM / Admin Dev | 48 | 69.21 | 69.35% |
+| Vũ Thu Thủy | BA / UI Wireframe | 43 | 69.21 | 62.13% |
+| Trần Viết Hưng | Technical Developer | 48 | 69.21 | 69.35% |
+| Bùi Đình Quang Khải | Data & Testing | 41 | 69.21 | 59.24% |
+| **Tổng** | **04 thành viên** | **180** | **276.86** | **65.02%** |
+
+Công thức xác định mức sử dụng năng lực:
+
+```text
+Mức sử dụng năng lực
+= Nỗ lực cơ bản / Quỹ giờ khả dụng × 100%
+```
+
+Đối với toàn dự án:
+
+```text
+Mức sử dụng theo nỗ lực cơ bản
+= 180 / 276.86 × 100%
+≈ 65.02%
+
+Mức sử dụng khi tính cả dự phòng
+= 207 / 276.86 × 100%
+≈ 74.77%
+```
+
+**Đánh giá:**
+
+- Tổng nỗ lực cơ bản 180 giờ thấp hơn tổng quỹ giờ khả dụng khoảng 276.86 giờ.
+- Khi tính cả 27 giờ dự phòng, tổng nhu cầu là 207 giờ, vẫn nằm trong năng lực khả dụng của nhóm.
+- Không thành viên nào có khối lượng công việc cơ bản vượt quá quỹ giờ khả dụng đã xác nhận.
+- Huyền và Hưng có khối lượng công việc cơ bản cao nhất, cùng 48 giờ; cần theo dõi tiến độ để tránh tập trung quá nhiều công việc vào hai thành viên này.
+- Khải có 41 giờ công cơ bản, trong đó cần cân đối thời gian cho các công việc dữ liệu, kiểm thử và hỗ trợ tích hợp.
+- Phần năng lực chưa sử dụng không được xem là giờ công đã cam kết. Nhóm có thể sử dụng khi cần điều chỉnh tiến độ hoặc xử lý rủi ro phát sinh.
+
+Như vậy, xét trên tổng quỹ giờ và mức phân bổ hiện tại, kế hoạch có tính khả thi về nguồn lực nhân sự.
+
 ---
 
 ## 2.5. Ước lượng tài nguyên phi nhân sự và dự toán ngân sách
@@ -260,8 +334,12 @@ Quỹ dự phòng được quản lý riêng, không phân bổ trước vào gi
 
 Bảng ước lượng nguồn lực PERT đã bao phủ đầy đủ 34 gói công việc WBS cấp 3 và 02 công việc ẩn, bảo đảm các hạng mục cần thiết của dự án đều được xem xét trong quá trình lập kế hoạch.
 
-Tổng nỗ lực cơ bản của dự án là **180 giờ công**. Sau khi bổ sung quỹ dự phòng rủi ro 15% tương đương 27 giờ, tổng nỗ lực dự kiến là **207 giờ**.
+Tổng nỗ lực cơ bản của dự án là **180 giờ công**. Sau khi bổ sung quỹ dự phòng rủi ro 15%, tương đương 27 giờ, tổng nỗ lực dự kiến là **207 giờ**.
 
-So với quỹ giờ khả dụng toàn nhóm là **210 giờ**, dự án còn 3 giờ chênh lệch dự phòng về năng lực. Vì vậy, kế hoạch có thể đáp ứng về mặt tổng quỹ giờ nếu các thành viên duy trì tiến độ và không phát sinh khối lượng công việc lớn ngoài phạm vi.
+Với thời gian thực hiện từ ngày 30/11/2026 đến ngày 02/01/2027, mỗi thành viên có khoảng 19 giờ/tuần và Focus Factor 0.75, quỹ giờ khả dụng ước tính của mỗi thành viên là **69.21 giờ**, tương ứng tổng năng lực toàn nhóm khoảng **276.86 giờ**.
 
-Kết quả ước lượng PERT là căn cứ đầu vào cho tài liệu `03_danh_gia_va_can_bang_nguon_luc.md`, đồng thời được sử dụng để cập nhật trường Estimate và theo dõi tải công việc trên GitHub Projects.
+Mức sử dụng năng lực của nhóm đạt khoảng **65.02%** đối với nỗ lực cơ bản và **74.77%** khi tính cả quỹ dự phòng. Các thành viên đều có quỹ giờ khả dụng lớn hơn khối lượng công việc cơ bản được phân bổ.
+
+Do đó, kế hoạch ước lượng được đánh giá là **khả thi về mặt năng lực nguồn lực nhân sự**. Tuy nhiên, nhóm vẫn cần theo dõi tiến độ thực tế, đặc biệt đối với các công việc có độ bất định cao như nghiên cứu NLP, Embedding, tìm kiếm ngữ nghĩa và tích hợp hệ thống.
+
+Kết quả ước lượng PERT là căn cứ đầu vào cho tài liệu `03_danh_gia_va_can_bang_nguon_luc.md`, đồng thời được sử dụng để cập nhật trường Estimate, thời hạn và theo dõi tải công việc trên GitHub Projects.
