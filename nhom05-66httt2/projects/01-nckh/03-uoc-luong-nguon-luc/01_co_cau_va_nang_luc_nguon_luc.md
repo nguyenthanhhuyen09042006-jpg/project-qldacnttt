@@ -8,72 +8,90 @@
 - **Nhóm trưởng (Project Manager):** Nguyễn Thanh Huyền.
 - **Người phụ trách tài liệu:** Vũ Thu Thủy (MSV: `2451160836` – Business Analyst).
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
-- **Khung thời gian thực hiện:** `30/11/2026 – 25/12/2026` (`26 ngày` ≈ `3,7 tuần`).
-- **Tài liệu đối chiếu:** [danhsachnhom.md](../../../danhsachnhom.md), [02_tuyen_bo_pham_vi.md](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md), [03_wbs_phan_ra_cong_viec.md](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md), [04_raci_va_kiem_soat_pham_vi.md](../01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md), [TH2_anh_xa_github_projects.md](../TH2_anh_xa_github_projects.md), [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md) và [04_checklist_kiem_tra_uoc_luong.md](./04_checklist_kiem_tra_uoc_luong.md).
+- **Khung thời gian thực hiện:** `30/11/2026 – 02/01/2027` (`34 ngày`, tương đương khoảng `4,86 tuần`).
+- **Tài liệu đối chiếu:** [danhsachnhom.md](../../../danhsachnhom.md), [02_tuyen_bo_pham_vi.md](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md), [03_wbs_phan_ra_cong_viec.md](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md), [04_raci_va_kiem_soat_pham_vi.md](../01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md), [TH2_anh_xa_github_projects.md](../TH2_anh_xa_github_projects.md), [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md), [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md) và [04_checklist_kiem_tra_uoc_luong.md](./04_checklist_kiem_tra_uoc_luong.md).
 
 ---
 
 ## 1.1. Cấu trúc phân rã nguồn lực (RBS — Resource Breakdown Structure)
 
-Để đảm bảo thống nhất đơn vị đo lường khi ước lượng PERT và đánh giá khả thi ở các tài liệu tiếp theo, toàn bộ nguồn lực phục vụ đề tài NCKH được phân loại thành **04 nhóm theo chuẩn RBS**:
+Để đảm bảo thống nhất đơn vị đo lường khi ước lượng PERT và đánh giá tính khả thi, toàn bộ nguồn lực phục vụ đề tài NCKH được phân loại thành **04 nhóm theo cấu trúc RBS**:
 
 ```text
 RBS 0.0: NGUỒN LỰC DỰ ÁN NCKH (NHÓM 05 – 66HTTT2)
-├── 1.0 Nhân lực (Human Resources)                         [Đơn vị: person-hours]
-│   ├── 1.1 Quản lý dự án & Quản trị hệ thống (PM / Admin Dev) – Nguyễn Thanh Huyền
-│   ├── 1.2 Phân tích nghiệp vụ & UI Wireframe (BA)            – Vũ Thu Thủy
-│   ├── 1.3 Kiến trúc, Backend/Frontend & NLP (Technical Dev)  – Trần Viết Hưng
-│   └── 1.4 Dữ liệu, Gợi ý & Kiểm thử chất lượng (Data & QA)   – Bùi Đình Quang Khải
+├── 1.0 Nhân lực (Human Resources)
+│   [Đơn vị: person-hours]
+│   ├── 1.1 Quản lý dự án & Quản trị hệ thống (PM / Admin Dev)
+│   │   – Nguyễn Thanh Huyền
+│   ├── 1.2 Phân tích nghiệp vụ & UI Wireframe (BA)
+│   │   – Vũ Thu Thủy
+│   ├── 1.3 Kiến trúc, Backend/Frontend & NLP (Technical Dev)
+│   │   – Trần Viết Hưng
+│   └── 1.4 Dữ liệu, Gợi ý & Kiểm thử chất lượng (Data & QA)
+│       – Bùi Đình Quang Khải
 │
-├── 2.0 Hạ tầng tính toán & Thiết bị (Hardware / Compute)  [Đơn vị: cấu hình / giờ / GB RAM]
-│   ├── 2.1 Máy trạm cá nhân (04 laptop Windows 10/11 phát triển & demo cục bộ)
-│   └── 2.2 Tài nguyên Cloud miễn phí dự phòng (Google Colab / Kaggle Free Tier)
+├── 2.0 Hạ tầng tính toán & Thiết bị (Hardware / Compute)
+│   [Đơn vị: cấu hình / giờ / GB RAM]
+│   ├── 2.1 Máy tính cá nhân của 04 thành viên
+│   └── 2.2 Tài nguyên Cloud miễn phí dự phòng
+│       (Google Colab / Kaggle Free Tier)
 │
-├── 3.0 Phần mềm, Công cụ & Dữ liệu (Software, APIs & Data)[Đơn vị: tài khoản / bộ mẫu / GB]
-│   ├── 3.1 Công cụ quản trị & soạn thảo (GitHub, GitHub Projects, VS Code, Draw.io)
-│   ├── 3.2 Nền tảng phần mềm & mô hình mã nguồn mở (ReactJS, FastAPI, PostgreSQL/MySQL, Embedding)
-│   └── 3.3 Bộ dữ liệu tài liệu học tập mẫu (40–60 tệp PDF/DOCX/PPTX sạch văn bản)
+├── 3.0 Phần mềm, Công cụ & Dữ liệu (Software, APIs & Data)
+│   [Đơn vị: tài khoản / bộ mẫu / GB]
+│   ├── 3.1 Công cụ quản trị & soạn thảo
+│   │   (GitHub, GitHub Projects, VS Code, Draw.io)
+│   ├── 3.2 Nền tảng phần mềm & mô hình mã nguồn mở
+│   │   (ReactJS, FastAPI, PostgreSQL/MySQL, Embedding)
+│   └── 3.3 Bộ dữ liệu tài liệu học tập mẫu
+│       (40–60 tệp PDF/DOCX/PPTX dự kiến)
 │
-└── 4.0 Ngân sách & Dự phòng (Budget & Contingency)        [Đơn vị: VNĐ]
-    ├── 4.1 Chi phí trực tiếp hạ tầng, phần mềm & API (0 VNĐ – dùng gói miễn phí/mã nguồn mở)
-    ├── 4.2 Chi phí nhân công quy đổi giả định (tham chiếu lập dự toán ở tệp 02)
-    └── 4.3 Quỹ dự phòng rủi ro (Contingency Reserve: 15% tổng giờ công cơ bản)     
+└── 4.0 Ngân sách & Dự phòng (Budget & Contingency)
+    [Đơn vị: VNĐ / person-hours]
+    ├── 4.1 Chi phí trực tiếp hạ tầng, phần mềm & API
+    │   (dự kiến 0 VNĐ – sử dụng gói miễn phí/mã nguồn mở)
+    ├── 4.2 Chi phí nhân công quy đổi giả định
+    │   (tham chiếu lập dự toán ở tệp 02)
+    └── 4.3 Quỹ dự phòng rủi ro
+        (15% tổng giờ công cơ bản)
 ```
 
 **Bảng tổng hợp chi tiết 04 nhóm nguồn lực RBS và đơn vị đo chuẩn hóa:**
 
 | Nhóm RBS | Thành phần nguồn lực | Số lượng / Quy mô | Đơn vị đo chuẩn | Vai trò trong dự án |
 | :--- | :--- | :--- | :---: | :--- |
-| **1. Nhân lực** | 04 thành viên kiêm nhiệm (`PM`, `BA`, `Dev`, `Data/QA`) | `210,0` giờ khả dụng toàn nhóm | `person-hours` | Thực hiện 100% gói công việc WBS (`1.0–6.0`) và các công việc ẩn |
-| **2. Hạ tầng tính toán** | 04 laptop cá nhân + Google Colab/Kaggle Free Tier (dự phòng) | 4 máy (`8–16 GB RAM`) + GPU miễn phí | `cấu hình / giờ / GB RAM` | Phát triển Backend/Frontend, chạy mô hình Embedding và demo MVP |
-| **3. Phần mềm & Dữ liệu** | Công cụ quản lý, framework mã nguồn mở, model Embedding & 40–60 tài liệu mẫu | 4 tài khoản GitHub + 1 bộ mẫu (`< 1 GB`) | `tài khoản / bộ mẫu / GB` | Thiết kế, lập trình 5 nhóm chức năng và kiểm thử tìm kiếm ngữ nghĩa, gợi ý |
-| **4. Ngân sách & Dự phòng** | Ngân sách trực tiếp (`0 VNĐ`) + Quỹ dự phòng rủi ro ước lượng (`15%`) | `0 VNĐ` trực tiếp / `27,0 giờ` dự phòng | `VNĐ` / `person-hours` | Đảm bảo khả thi tài chính sinh viên và bù đắp rủi ro kỹ thuật/tiến độ |
+| **1. Nhân lực** | 04 thành viên kiêm nhiệm (`PM`, `BA`, `Dev`, `Data/QA`) | `276,9` giờ khả dụng toàn nhóm | `person-hours` | Thực hiện các gói công việc WBS (`1.0–6.0`) và công việc hỗ trợ |
+| **2. Hạ tầng tính toán** | Máy tính cá nhân của 04 thành viên và tài nguyên Cloud miễn phí dự phòng | 04 máy tính cá nhân; cấu hình chi tiết theo thiết bị thực tế | `cấu hình / giờ / GB RAM` | Phát triển Backend/Frontend, chạy mô hình Embedding và demo MVP |
+| **3. Phần mềm & Dữ liệu** | Công cụ quản lý, framework mã nguồn mở, mô hình Embedding và bộ tài liệu mẫu | 04 thành viên tham gia; bộ dữ liệu mục tiêu 40–60 tệp, dưới 1 GB | `tài khoản / bộ mẫu / GB` | Thiết kế, lập trình các nhóm chức năng và kiểm thử tìm kiếm ngữ nghĩa, gợi ý |
+| **4. Ngân sách & Dự phòng** | Ngân sách trực tiếp dự kiến `0 VNĐ` và quỹ dự phòng `15%` | `0 VNĐ` trực tiếp / `27,0 giờ` dự phòng | `VNĐ` / `person-hours` | Đảm bảo tính khả thi tài chính và bù đắp rủi ro kỹ thuật, tiến độ |
 
 ---
 
 ## 1.2. Ma trận kỹ năng nhân sự (Skill Matrix — Thang điểm 1–5)
 
-Năng lực kỹ thuật thực tế của từng thành viên được đánh giá theo **thang điểm 1–5**:
-- **`1`** — Mới tiếp cận (chưa có kinh nghiệm thực hành, cần hướng dẫn chi tiết).
-- **`2`** — Cơ bản (nắm được khái niệm, làm được tác vụ đơn giản khi có mẫu).
-- **`3`** — Khá (tự triển khai được các tác vụ tiêu chuẩn ở mức độ MVP).
-- **`4`** — Thành thạo (chủ động thiết kế, xử lý lỗi tốt và hỗ trợ được thành viên khác).
-- **`5`** — Chuyên sâu / Nòng cốt (làm chủ kỹ thuật, chịu trách nhiệm chính trong nhóm).
+Năng lực của từng thành viên được đánh giá theo thang điểm 1–5. Các điểm số dưới đây là đánh giá năng lực phục vụ lập kế hoạch phân công và cần được các thành viên rà soát, xác nhận.
+
+- **`1` — Mới tiếp cận:** Chưa có nhiều kinh nghiệm thực hành, cần hướng dẫn chi tiết.
+- **`2` — Cơ bản:** Nắm được khái niệm, thực hiện được tác vụ đơn giản khi có hướng dẫn hoặc mẫu.
+- **`3` — Khá:** Có thể tự triển khai các tác vụ tiêu chuẩn ở mức MVP.
+- **`4` — Thành thạo:** Chủ động thiết kế, xử lý lỗi và hỗ trợ thành viên khác.
+- **`5` — Chuyên sâu / Nòng cốt:** Có khả năng làm chủ kỹ thuật và chịu trách nhiệm chính trong nhóm.
 
 | STT | Nhóm kỹ năng / Năng lực | Nguyễn Thanh Huyền (PM) | Vũ Thu Thủy (BA) | Trần Viết Hưng (Dev) | Bùi Đình Quang Khải (Data/QA) | Yêu cầu tối thiểu (MVP) | Ghi chú năng lực |
 | :-: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | 1 | Quản lý dự án & GitHub Projects | **5** | 4 | 3 | 3 | 3 | Huyền điều phối chính, Thủy hỗ trợ dự phòng |
 | 2 | Phân tích nghiệp vụ & Đặc tả MVP | 4 | **5** | 3 | 3 | 3 | Thủy phụ trách chính đặc tả 5 nhóm chức năng |
-| 3 | Thiết kế UI/UX Wireframe & ReactJS | 2 | **4** | **4** | 2 | 3 | Thủy mạnh thiết kế Wireframe, Hưng mạnh code ReactJS |
-| 4 | Backend API (Python / FastAPI) | 2 | 1 | **5** | 2 | 3 | Cần đào tạo chéo để giảm phụ thuộc duy nhất vào Hưng |
-| 5 | Thiết kế CSDL & Lưu trữ vector | 2 | 2 | **4** | **4** | 3 | Hưng và Khải cùng đáp ứng tốt |
-| 6 | NLP, Embedding & Tìm kiếm ngữ nghĩa | 1 | 2 | **4** | 2 | 3 | Trọng tâm rủi ro kỹ thuật, cần phối hợp nghiên cứu từ `WBS 2.2` |
-| 7 | Thuật toán gợi ý & Chuẩn hóa dữ liệu | 2 | 2 | 3 | **4** | 3 | Khải chủ lực chuẩn hóa dữ liệu và quy tắc gợi ý |
-| 8 | Kiểm thử & Đánh giá chất lượng | 3 | 3 | 2 | **5** | 3 | Khải phụ trách chính Test Case và đo chất lượng tìm kiếm |
+| 3 | Thiết kế UI/UX Wireframe & ReactJS | 2 | **4** | **4** | 2 | 3 | Thủy phụ trách Wireframe, Hưng hỗ trợ triển khai ReactJS |
+| 4 | Backend API (Python / FastAPI) | 2 | 1 | **5** | 2 | 3 | Cần đào tạo chéo để giảm phụ thuộc vào Hưng |
+| 5 | Thiết kế CSDL & Lưu trữ vector | 2 | 2 | **4** | **4** | 3 | Hưng và Khải phối hợp thiết kế, xử lý dữ liệu |
+| 6 | NLP, Embedding & Tìm kiếm ngữ nghĩa | 1 | 2 | **4** | 2 | 3 | Trọng tâm rủi ro kỹ thuật, cần phối hợp nghiên cứu từ WBS 2.2 |
+| 7 | Thuật toán gợi ý & Chuẩn hóa dữ liệu | 2 | 2 | 3 | **4** | 3 | Khải phụ trách chính chuẩn hóa dữ liệu và quy tắc gợi ý |
+| 8 | Kiểm thử & Đánh giá chất lượng | 3 | 3 | 2 | **5** | 3 | Khải phụ trách chính Test Case và đánh giá chất lượng tìm kiếm |
 
-**Tóm tắt phân tích nhanh từ Skill Matrix:**
-- **Điểm mạnh chung:** Nhóm cân đối rõ ràng theo từng khâu: quản lý (`Huyền`), phân tích nghiệp vụ & giao diện (`Thủy`), lập trình Backend/Frontend/NLP (`Hưng`) và dữ liệu/kiểm thử (`Khải`).
-- **Điểm cần lưu ý (chuyển sang phân tích sâu ở `03_danh_gia_va_can_bang_nguon_luc.md`):** Hai nhóm kỹ năng **Backend FastAPI** và **NLP/Embedding/Semantic Search** đang tập trung chủ yếu ở Trần Viết Hưng, do đó cần bổ sung giờ nghiên cứu dự phòng (`PERT`) và kế hoạch đào tạo chéo/hỗ trợ từ đầu Giai đoạn `3.0`.
+**Tóm tắt phân tích từ Skill Matrix:**
+
+- **Điểm mạnh chung:** Nhóm có sự phân công theo thế mạnh: Huyền phụ trách quản lý dự án; Thủy phụ trách phân tích nghiệp vụ và giao diện; Hưng phụ trách kỹ thuật; Khải phụ trách dữ liệu và kiểm thử.
+- **Điểm cần lưu ý:** Hai nhóm kỹ năng Backend FastAPI và NLP/Embedding/Semantic Search tập trung chủ yếu ở Trần Viết Hưng. Vì vậy, nhóm cần bố trí thời gian nghiên cứu dự phòng và đào tạo chéo, đồng thời có sự hỗ trợ từ Khải trong phần dữ liệu và kiểm thử.
+- **Biện pháp:** Thực hiện trao đổi kỹ thuật, lưu trữ tài liệu hướng dẫn và chia sẻ kiến thức trong quá trình triển khai để hạn chế rủi ro phụ thuộc vào một thành viên.
 
 ---
 
@@ -81,57 +99,94 @@ Năng lực kỹ thuật thực tế của từng thành viên được đánh g
 
 ### 1.3.1. Công thức và tham số tính toán
 
-- **Khung thời gian thực hiện:** `30/11/2026 – 02/01/2027` (`34 ngày` ≈ `4,9 tuần`), theo lịch các GitHub Issues đã thiết lập tại TH2.
-- **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng thống nhất **`0.75`** (nằm trong ngưỡng chuẩn `0.70–0.80`), phản ánh phần thời gian hao hụt do chuyển đổi giữa các môn học, họp trao đổi nhanh, thiết lập môi trường và xử lý gián đoạn.
+- **Khung thời gian thực hiện:** `30/11/2026 – 02/01/2027`, tương đương `34 ngày` nếu tính cả ngày bắt đầu và ngày kết thúc, khoảng `4,86 tuần`.
+- **Số giờ rảnh mỗi tuần:** Cả 04 thành viên đã xác nhận có khả năng dành khoảng `19 giờ/tuần` cho dự án, sau khi cân đối lịch học và các công việc cá nhân.
+- **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng thống nhất `0,75`, phản ánh thời gian hao hụt do chuyển đổi giữa các môn học, họp trao đổi, thiết lập môi trường và xử lý gián đoạn.
 - **Công thức tính quỹ giờ khả dụng:**
 
 ```text
-Tổng giờ thô (Gross Hours)      = Số tuần thực hiện (≈ 3,7 tuần) × Số giờ rảnh/tuần (đã trừ lịch học/thi)
-Quỹ giờ khả dụng (Available)    = Gross Hours × Focus Factor (0.75)
+Số tuần thực hiện = 34 / 7 ≈ 4,86 tuần
+
+Tổng giờ thô (Gross Hours)
+    = Số tuần thực hiện × Số giờ rảnh/tuần
+
+Quỹ giờ khả dụng (Available Hours)
+    = Gross Hours × Focus Factor (0,75)
 ```
 
 ### 1.3.2. Bảng quỹ giờ khả dụng của từng thành viên
 
-| STT | Thành viên | Vai trò chính | Số giờ rảnh/tuần (đã trừ lịch học/thi) | Tổng giờ thô (`Gross Hours`) | `Focus Factor` | Quỹ giờ khả dụng (`Available Hours`) | Ghi chú lịch bận / thi cử (30/11 – 25/12/2026) |
+Căn cứ xác nhận của cả 04 thành viên, mỗi người có khoảng 19 giờ rảnh mỗi tuần. Quỹ giờ được tính theo thời gian thực hiện 34 ngày và hệ số hiệu suất 0,75.
+
+| STT | Thành viên | Vai trò chính | Số giờ rảnh/tuần | Tổng giờ thô (`Gross Hours`) | `Focus Factor` | Quỹ giờ khả dụng (`Available Hours`) | Ghi chú lịch bận |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | **Nguyễn Thanh Huyền** | PM / Admin Dev | `~19,0 giờ/tuần` | `70,0 giờ` | `0.75` | **`52,5 giờ`** | Đã trừ 20 tiết học chính khóa/tuần và lịch ôn kiểm tra giữa/cuối học phần tháng 12 |
-| 2 | **Vũ Thu Thủy** | BA / UI Wireframe | `~19,0 giờ/tuần` | `70,0 giờ` | `0.75` | **`52,5 giờ`** | Đã trừ lịch học trên lớp, bài tập lớn các môn khác và 2 buổi ôn thi cuối tuần |
-| 3 | **Trần Viết Hưng** | Technical Dev | `~19,0 giờ/tuần` | `70,0 giờ` | `0.75` | **`52,5 giờ`** | Đã trừ lịch học chính khóa và lịch thi kết thúc học phần đợt giữa tháng 12 |
-| 4 | **Bùi Đình Quang Khải** | Data & QA | `~19,0 giờ/tuần` | `70,0 giờ` | `0.75` | **`52,5 giờ`** | Đã trừ lịch học lớp `64KTPM5`, lịch làm đồ án/thi cuối kỳ và thời gian di chuyển |
-| | **Tổng toàn nhóm** | **04 thành viên** | **`~76,0 giờ/tuần`** | **`280,0 giờ`** | **`0.75`** | **`210,0 giờ`** | **Đảm bảo nguyên tắc không giả định hiệu suất 100%** |
+| 1 | **Nguyễn Thanh Huyền** | PM / Admin Dev | `19,0 giờ` | `92,3 giờ` | `0,75` | **`69,2 giờ`** | Đã cân đối lịch học chính khóa và lịch kiểm tra, thi học phần |
+| 2 | **Vũ Thu Thủy** | BA / UI Wireframe | `19,0 giờ` | `92,3 giờ` | `0,75` | **`69,2 giờ`** | Đã cân đối lịch học, bài tập lớn và lịch ôn thi |
+| 3 | **Trần Viết Hưng** | Technical Dev | `19,0 giờ` | `92,3 giờ` | `0,75` | **`69,2 giờ`** | Đã cân đối lịch học chính khóa và lịch thi học phần |
+| 4 | **Bùi Đình Quang Khải** | Data & QA | `19,0 giờ` | `92,3 giờ` | `0,75` | **`69,2 giờ`** | Đã cân đối lịch học lớp `64KTPM5`, lịch làm đồ án/thi cuối kỳ và thời gian di chuyển |
+| | **Tổng toàn nhóm** | **04 thành viên** | **`76,0 giờ/tuần`** | **`369,1 giờ`** | **`0,75`** | **`276,9 giờ`** | **Số giờ rảnh đã được các thành viên xác nhận** |
+
+*Lưu ý: Các giá trị được làm tròn đến một chữ số thập phân. Tổng nhóm được tính từ số liệu chưa làm tròn.*
+
+**Nhận xét:**
+
+- Tổng quỹ giờ khả dụng của nhóm là khoảng `276,9 person-hours`.
+- Quỹ giờ đã áp dụng Focus Factor 0,75, không giả định các thành viên sử dụng 100% thời gian rảnh để làm dự án.
+- Đây là năng lực nguồn lực dự kiến theo lịch đã xác nhận; trong quá trình triển khai, nhóm vẫn cần theo dõi giờ thực tế để điều chỉnh nếu có thay đổi.
+- Quỹ giờ khả dụng là căn cứ để đánh giá mức độ phù hợp của khối lượng công việc trong File 02 và File 03.
 
 ---
 
-## 1.4. Hiện trạng hạ tầng, phần mềm, công cụ và nguồn dữ liệu hiện có
+## 1.4. Hiện trạng hạ tầng, phần mềm, công cụ và nguồn dữ liệu
 
 ### 1.4.1. Phần cứng và môi trường phát triển cá nhân
 
-| Thành viên | Thiết bị hiện có | Cấu hình tối thiểu | Hệ điều hành | Khả năng đáp ứng cho dự án |
-| :--- | :--- | :--- | :--- | :--- |
-| Nguyễn Thanh Huyền | Laptop cá nhân | CPU Intel Core i5 / RAM 8–16 GB / SSD 256+ GB | Windows 10/11 | Đáp ứng tốt soạn thảo tài liệu, GitHub Projects, chạy thử Backend/Frontend |
-| Vũ Thu Thủy | Laptop cá nhân | CPU Intel Core i5/Ryzen 5 / RAM 8–16 GB / SSD 256+ GB | Windows 10/11 | Đáp ứng tốt phân tích tài liệu, Draw.io, UI Wireframe, kiểm thử luồng MVP |
-| Trần Viết Hưng | Laptop cá nhân | CPU Intel Core i5/Ryzen 5 / RAM 16 GB / SSD 512 GB | Windows 10/11 | Đáp ứng tốt lập trình ReactJS, FastAPI, DB local và chạy model Embedding nhẹ |
-| Bùi Đình Quang Khải | Laptop cá nhân | CPU Intel Core i5/Ryzen 5 / RAM 8–16 GB / SSD 256+ GB | Windows 10/11 | Đáp ứng tốt chuẩn hóa dữ liệu mẫu, chạy script gợi ý và thực hiện Test Case |
+Nhóm sử dụng máy tính cá nhân của các thành viên để thực hiện công việc. Cấu hình chi tiết được ghi nhận theo thiết bị thực tế của từng người.
 
-- **Tài nguyên tính toán dự phòng (Cloud Free Tier):** Sử dụng **Google Colab** hoặc **Kaggle Notebooks (gói miễn phí)** trong trường hợp cần tính toán trước vector Embedding cho tập tài liệu lớn hơn dự kiến mà CPU laptop xử lý chậm.
+| Thành viên | Thiết bị | Cấu hình | Hệ điều hành | Khả năng đáp ứng |
+| :--- | :--- | :--- | :--- | :--- |
+| Nguyễn Thanh Huyền | Máy tính cá nhân | CPU, RAM và dung lượng SSD theo thiết bị thực tế | Windows 10/11 | Soạn thảo tài liệu, quản lý GitHub Projects, kiểm tra và chạy thử MVP |
+| Vũ Thu Thủy | Máy tính cá nhân | CPU, RAM và dung lượng SSD theo thiết bị thực tế | Windows 10/11 | Phân tích tài liệu, thiết kế sơ đồ, UI Wireframe và kiểm thử luồng MVP |
+| Trần Viết Hưng | Máy tính cá nhân | CPU, RAM và dung lượng SSD theo thiết bị thực tế | Windows 10/11 | Lập trình Frontend, Backend, cơ sở dữ liệu và thử nghiệm mô hình Embedding |
+| Bùi Đình Quang Khải | Máy tính cá nhân | CPU, RAM và dung lượng SSD theo thiết bị thực tế | Windows 10/11 | Chuẩn hóa dữ liệu, chạy thử thuật toán gợi ý và thực hiện Test Case |
+
+- **Tài nguyên tính toán dự phòng (Cloud Free Tier):** Nhóm có thể sử dụng Google Colab hoặc Kaggle Notebooks phiên bản miễn phí khi cần thử nghiệm mô hình Embedding hoặc xử lý dữ liệu vượt quá khả năng tính toán của máy cá nhân.
+- **Giới hạn:** Việc sử dụng tài nguyên miễn phí phụ thuộc vào chính sách và hạn mức của từng nền tảng tại thời điểm triển khai.
 
 ### 1.4.2. Phần mềm, thư viện mã nguồn mở và công cụ quản trị
 
-| Hạng mục | Công cụ / Công nghệ hiện có | Chi phí bản quyền | Mục đích sử dụng trong dự án | Phương án dự phòng (nếu gặp trở ngại) |
+Các công cụ và công nghệ dưới đây là nền tảng dự kiến sử dụng trong quá trình phát triển MVP. Việc lựa chọn cuối cùng cần thống nhất với thiết kế kỹ thuật và khả năng triển khai thực tế.
+
+| Hạng mục | Công cụ / Công nghệ dự kiến | Chi phí bản quyền dự kiến | Mục đích sử dụng | Phương án dự phòng |
 | :--- | :--- | :---: | :--- | :--- |
-| **Quản lý mã nguồn & Tiến độ** | Git, GitHub, GitHub Issues & GitHub Projects (`TH2 - Quan ly du an NCKH - nhom05-66httt2`) | `0 VNĐ` | Lưu trữ tài liệu/mã nguồn nhánh `nhom05-66httt2`, theo dõi Board/Table/Roadmap | Không phát sinh chi phí |
-| **Soạn thảo & Thiết kế** | Visual Studio Code / Antigravity, Draw.io, Markdown (`.md`) | `0 VNĐ` | Soạn hồ sơ dự án, vẽ sơ đồ kiến trúc, lược đồ CSDL và UI Wireframe | Sử dụng trình soạn thảo web GitHub khi cần sửa nhanh |
-| **Frontend (MVP)** | ReactJS, Node.js, HTML/CSS | `0 VNĐ` | Giao diện 5 nhóm chức năng cho Sinh viên và Quản trị viên | Dùng giao diện đơn giản tối ưu tốc độ hoàn thành MVP |
-| **Backend & NLP (MVP)** | Python (`>= 3.10`), FastAPI, Sentence-Transformers (`paraphrase-multilingual-MiniLM-L12-v2` / `vietnamese-bi-encoder`) | `0 VNĐ` | API nghiệp vụ, trích xuất văn bản và tạo vector ngữ nghĩa tiếng Việt | Chạy model nhỏ hơn hoặc tiền xử lý vector trước trên Colab |
-| **CSDL & Vector Search** | PostgreSQL hoặc MySQL kết hợp FAISS / `pgvector` | `0 VNĐ` | Lưu tài khoản, danh mục, metadata tài liệu, lịch sử tìm kiếm và chỉ mục vector | Dùng **SQLite + NumPy cosine similarity** cho tập mẫu MVP |
+| **Quản lý mã nguồn & Tiến độ** | Git, GitHub, GitHub Issues, GitHub Projects | `0 VNĐ` với gói miễn phí phù hợp | Lưu trữ tài liệu, mã nguồn nhánh `nhom05-66httt2`, theo dõi tiến độ Board/Table/Roadmap | Sử dụng công cụ quản lý và soạn thảo hiện có |
+| **Soạn thảo & Thiết kế** | Visual Studio Code, Antigravity, Draw.io, Markdown (`.md`) | `0 VNĐ` với công cụ miễn phí | Soạn hồ sơ dự án, thiết kế sơ đồ kiến trúc, cơ sở dữ liệu và UI Wireframe | Sử dụng trình soạn thảo web GitHub khi cần |
+| **Frontend (MVP)** | ReactJS, Node.js, HTML/CSS | `0 VNĐ` với công nghệ mã nguồn mở | Xây dựng giao diện cho sinh viên và quản trị viên | Tối giản giao diện để đảm bảo tiến độ MVP |
+| **Backend & NLP (MVP)** | Python (`>= 3.10`), FastAPI, Sentence-Transformers | `0 VNĐ` với thư viện mã nguồn mở | Xây dựng API nghiệp vụ, trích xuất văn bản và tạo vector ngữ nghĩa | Sử dụng mô hình nhẹ hơn hoặc tiền xử lý trên Colab |
+| **CSDL & Vector Search** | PostgreSQL hoặc MySQL kết hợp FAISS/`pgvector` | `0 VNĐ` với phiên bản mã nguồn mở | Lưu tài khoản, danh mục, metadata tài liệu, lịch sử tìm kiếm và chỉ mục vector | Sử dụng SQLite kết hợp NumPy cosine similarity cho tập mẫu MVP |
 
-### 1.4.3. Nguồn dữ liệu học tập NCKH hiện có
+**Một số định hướng kỹ thuật:**
 
-- **Nguồn dữ liệu:** Tập tài liệu học tập thực tế của sinh viên Trường Đại học Thủy lợi (giáo trình điện tử, slide bài giảng, đề cương, tài liệu tham khảo môn học thuộc ngành CNTT/HTTT như *Cơ sở dữ liệu*, *Nhập môn Trí tuệ nhân tạo*, *Phân tích thiết kế hệ thống*, *Quản lý dự án CNTT*).
-- **Quy mô tập mẫu thử nghiệm (MVP):** `40–60` tệp tài liệu ở định dạng trích xuất được văn bản (`PDF`, `DOCX`, `PPTX`), tổng dung lượng dưới `1 GB`, được gắn nhãn đầy đủ theo môn học và chủ đề.
-- **Ràng buộc chất lượng đầu vào:** Chỉ sử dụng các tài liệu có lớp văn bản rõ ràng và nguồn chia sẻ học tập hợp lệ; **loại bỏ hoàn toàn** các tệp ảnh scan hoặc chữ viết tay không có lớp text (nằm ngoài phạm vi MVP theo [02_tuyen_bo_pham_vi.md](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md)).
+- Mô hình Embedding cần được lựa chọn sau khi nhóm thử nghiệm khả năng xử lý tiếng Việt và chất lượng kết quả tìm kiếm.
+- Có thể khảo sát `paraphrase-multilingual-MiniLM-L12-v2` và các mô hình hỗ trợ tiếng Việt phù hợp.
+- Không bắt buộc sử dụng đồng thời PostgreSQL và MySQL; nhóm cần chọn một hệ quản trị cơ sở dữ liệu chính phù hợp với kiến trúc MVP.
+- Việc lựa chọn FAISS hoặc `pgvector` cần căn cứ vào phương án lưu trữ và tìm kiếm vector cuối cùng.
+
+### 1.4.3. Nguồn dữ liệu học tập phục vụ NCKH
+
+- **Nguồn dữ liệu dự kiến:** Tài liệu học tập được chia sẻ hợp lệ của sinh viên Trường Đại học Thủy lợi, gồm giáo trình điện tử, slide bài giảng, đề cương và tài liệu tham khảo các môn học thuộc ngành CNTT/HTTT.
+- **Nhóm chủ đề dự kiến:** Cơ sở dữ liệu, Nhập môn Trí tuệ nhân tạo, Phân tích thiết kế hệ thống, Quản lý dự án CNTT và các môn học liên quan.
+- **Quy mô tập mẫu thử nghiệm MVP:** Mục tiêu thu thập và chuẩn hóa khoảng `40–60` tệp PDF/DOCX/PPTX có thể trích xuất văn bản, tổng dung lượng dự kiến dưới `1 GB`.
+- **Yêu cầu chất lượng:** Tài liệu cần có nội dung văn bản rõ ràng, nguồn chia sẻ hợp lệ và được gắn nhãn theo môn học, chủ đề để phục vụ tìm kiếm và gợi ý.
+- **Giới hạn dữ liệu:** Không đưa các tệp ảnh scan hoặc chữ viết tay không có lớp văn bản vào phạm vi xử lý chính của MVP, trừ khi nhóm bổ sung được công cụ OCR và có đủ thời gian kiểm thử.
+
+*Lưu ý: Quy mô 40–60 tệp là mục tiêu dữ liệu của MVP, không được hiểu là số lượng tài liệu đã thu thập hoàn tất nếu nhóm chưa kiểm kê thực tế.*
 
 ### 1.4.4. Tổng hợp hiện trạng ngân sách
 
-- **Tổng ngân sách tiền mặt trực tiếp:** **`0 VNĐ`** (tận dụng 100% thiết bị cá nhân, phần mềm/mô hình mã nguồn mở và gói miễn phí của GitHub, Google Colab/Kaggle).
-- **Chi phí nhân công quy đổi giả định & Quỹ dự phòng (`15%`):** Được tính toán chi tiết theo từng gói WBS Cấp 3 tại [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md) và đối chiếu cân bằng tải tại [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md).
+- **Tổng ngân sách tiền mặt trực tiếp dự kiến:** `0 VNĐ`, dựa trên phương án tận dụng thiết bị cá nhân, phần mềm mã nguồn mở và các gói miễn phí phù hợp.
+- **Chi phí nhân công quy đổi giả định:** Được tính toán riêng theo từng gói WBS cấp 3 tại [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md). Đây là giá trị quy đổi phục vụ lập dự toán, không phải khoản tiền nhóm thực tế phải chi trả.
+- **Quỹ dự phòng:** Áp dụng tỷ lệ `15%` trên tổng giờ công cơ bản. Theo bảng ước lượng PERT hiện tại, nếu tổng giờ công cơ bản là `180 giờ`, quỹ dự phòng tương ứng là `27 giờ`.
+- **Theo dõi ngân sách:** Nhóm cần cập nhật chi phí phát sinh nếu có sử dụng dịch vụ trả phí, tài nguyên Cloud vượt hạn mức miễn phí hoặc phát sinh chi phí khác trong quá trình triển khai.
+
+**Kết luận:** Với 04 thành viên đã xác nhận khả năng đóng góp khoảng 19 giờ/tuần/người, quỹ giờ khả dụng dự kiến của nhóm trong thời gian từ 30/11/2026 đến 02/01/2027 là khoảng `276,9 person-hours`. Đây là cơ sở để đối chiếu với tổng khối lượng công việc, quỹ dự phòng và phương án cân bằng nguồn lực trong các tài liệu tiếp theo.
