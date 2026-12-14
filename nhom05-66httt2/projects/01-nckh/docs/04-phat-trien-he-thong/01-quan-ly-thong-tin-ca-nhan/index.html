@@ -21,12 +21,38 @@
         <section>
             <h3>Hồ sơ sinh viên</h3>
 
-            <p><strong>Họ và tên:</strong> Nguyễn Văn A</p>
-            <p><strong>Lớp:</strong> 66HTTT2</p>
-            <p><strong>Ngành học:</strong> Hệ thống thông tin</p>
-            <p><strong>Môn học quan tâm:</strong> Cơ sở dữ liệu, Lập trình web</p>
+            <p><strong>Họ và tên:</strong> <span id="fullName"></span></p>
+            <p><strong>Lớp:</strong> <span id="className"></span></p>
+            <p><strong>Ngành học:</strong> <span id="major"></span></p>
+            <p><strong>Môn học quan tâm:</strong> <span id="interests"></span></p>
 
-            <button type="button">Chỉnh sửa thông tin</button>
+            <button type="button" onclick="editProfile()">
+                Chỉnh sửa thông tin
+            </button>
+        </section>
+
+        <section id="editForm" style="display: none; margin-top: 25px;">
+            <h3>Cập nhật hồ sơ cá nhân</h3>
+
+            <form onsubmit="saveProfile(event)">
+                <label for="inputName">Họ và tên:</label>
+                <input type="text" id="inputName" required>
+
+                <label for="inputClass">Lớp:</label>
+                <input type="text" id="inputClass" required>
+
+                <label for="inputMajor">Ngành học:</label>
+                <input type="text" id="inputMajor" required>
+
+                <label for="inputInterests">Môn học quan tâm:</label>
+                <textarea id="inputInterests" required></textarea>
+
+                <button type="submit">Lưu thay đổi</button>
+
+                <button type="button" onclick="cancelEdit()">
+                    Hủy
+                </button>
+            </form>
         </section>
     </main>
 
@@ -34,5 +60,6 @@
         <p>© 2026 Smart Study - Nhóm 05</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
