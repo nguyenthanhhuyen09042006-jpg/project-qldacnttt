@@ -81,7 +81,7 @@ Năng lực kỹ thuật thực tế của từng thành viên được đánh g
 
 ### 1.3.1. Công thức và tham số tính toán
 
-- **Khung thời gian dự án:** Từ **30/11/2026 đến 25/12/2026** (`26 ngày` ≈ `3,7 tuần`).
+- **Khung thời gian thực hiện:** `30/11/2026 – 02/01/2027` (`34 ngày` ≈ `4,9 tuần`), theo lịch các GitHub Issues đã thiết lập tại TH2.
 - **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng thống nhất **`0.75`** (nằm trong ngưỡng chuẩn `0.70–0.80`), phản ánh phần thời gian hao hụt do chuyển đổi giữa các môn học, họp trao đổi nhanh, thiết lập môi trường và xử lý gián đoạn.
 - **Công thức tính quỹ giờ khả dụng:**
 
