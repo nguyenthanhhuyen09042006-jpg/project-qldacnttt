@@ -188,4 +188,4 @@ Các công cụ quản trị/thiết kế (`Git`, `GitHub`, `VS Code`, `Draw.io`
 - **Quỹ dự phòng:** Áp dụng tỷ lệ `15%` trên tổng giờ công cơ bản. Theo bảng ước lượng PERT hiện tại, nếu tổng giờ công cơ bản là `180 giờ`, quỹ dự phòng tương ứng là `27 giờ`.
 - **Theo dõi ngân sách:** Nhóm cần cập nhật chi phí phát sinh nếu có sử dụng dịch vụ trả phí, tài nguyên Cloud vượt hạn mức miễn phí hoặc phát sinh chi phí khác trong quá trình triển khai.
 
-**Kết luận:** Với 04 thành viên đã xác nhận khả năng đóng góp khoảng 19 giờ/tuần/người, quỹ giờ khả dụng dự kiến của nhóm trong thời gian từ 30/11/2026 đến 02/01/2027 là khoảng `276.86 person-hours`. Đây là cơ sở để đối chiếu với tổng khối lượng công việc, quỹ dự phòng và phương án cân bằng nguồn lực trong các tài liệu tiếp theo.
+**Kết luận:** Với 04 thành viên đã xác nhận khả năng đóng góp khoảng 19 giờ/tuần/người, quỹ giờ khả dụng dự kiến của nhóm trong thời gian từ 30/11/2026 đến 02/01/2027 là khoảng `276.86 person-hours`. Đây là cơ sở để đối chiếu với tổng khối lượng công việc, quỹ dự phòng và phương án cân bằng nguồn lực trong các tài liệu tiếp theo . 
