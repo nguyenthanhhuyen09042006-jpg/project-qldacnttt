@@ -135,7 +135,7 @@ Việc điều chỉnh không làm thay đổi phạm vi, tiêu chí nghiệm th
 - Nguyễn Thanh Huyền tiếp nhận thêm 6 giờ công để phụ trách chính công việc triển khai MVP.
 - Bùi Đình Quang Khải giảm 6 giờ công, tập trung hơn vào dữ liệu, thuật toán gợi ý và kiểm thử.
 - Vũ Thu Thủy và Trần Viết Hưng giữ nguyên khối lượng công việc cơ bản.
-- Tổng nhu cầu nhân lực không thay đổi, vẫn là 180 giờ.
+- Tổng nhu cầu nhân lực không thay đổi vẫn là 180 giờ.
 - Không có thành viên nào vượt quá ngưỡng sử dụng nguồn lực 85%.
 
 Chênh lệch tải sau cân bằng:
