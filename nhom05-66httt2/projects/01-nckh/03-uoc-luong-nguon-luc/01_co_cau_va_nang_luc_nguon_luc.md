@@ -59,7 +59,7 @@ RBS 0.0: NGUỒN LỰC DỰ ÁN NCKH (NHÓM 05 – 66HTTT2)
 
 | Nhóm RBS | Thành phần nguồn lực | Số lượng / Quy mô | Đơn vị đo chuẩn | Vai trò trong dự án |
 | :--- | :--- | :--- | :---: | :--- |
-| **1. Nhân lực** | 04 thành viên kiêm nhiệm (`PM`, `BA`, `Dev`, `Data/QA`) | `276,9` giờ khả dụng toàn nhóm | `person-hours` | Thực hiện các gói công việc WBS (`1.0–6.0`) và công việc hỗ trợ |
+| **1. Nhân lực** | 04 thành viên kiêm nhiệm (`PM`, `BA`, `Dev`, `Data/QA`) | `276.86` giờ khả dụng toàn nhóm | `person-hours` | Thực hiện các gói công việc WBS (`1.0–6.0`) và công việc hỗ trợ |
 | **2. Hạ tầng tính toán** | Máy tính cá nhân của 04 thành viên và tài nguyên Cloud miễn phí dự phòng | 04 máy tính cá nhân; cấu hình chi tiết theo thiết bị thực tế | `cấu hình / giờ / GB RAM` | Phát triển Backend/Frontend, chạy mô hình Embedding và demo MVP |
 | **3. Phần mềm & Dữ liệu** | Công cụ quản lý, framework mã nguồn mở, mô hình Embedding và bộ tài liệu mẫu | 04 thành viên tham gia; bộ dữ liệu mục tiêu 40–60 tệp, dưới 1 GB | `tài khoản / bộ mẫu / GB` | Thiết kế, lập trình các nhóm chức năng và kiểm thử tìm kiếm ngữ nghĩa, gợi ý |
 | **4. Ngân sách & Dự phòng** | Ngân sách trực tiếp dự kiến `0 VNĐ` và quỹ dự phòng `15%` | `0 VNĐ` trực tiếp / `27,0 giờ` dự phòng | `VNĐ` / `person-hours` | Đảm bảo tính khả thi tài chính và bù đắp rủi ro kỹ thuật, tiến độ |
@@ -120,17 +120,17 @@ Căn cứ xác nhận của cả 04 thành viên, mỗi người có khoảng 19
 
 | STT | Thành viên | Vai trò chính | Số giờ rảnh/tuần | Tổng giờ thô (`Gross Hours`) | `Focus Factor` | Quỹ giờ khả dụng (`Available Hours`) | Ghi chú lịch bận |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | **Nguyễn Thanh Huyền** | PM / Admin Dev | `19,0 giờ` | `92,3 giờ` | `0,75` | **`69,2 giờ`** | Đã cân đối lịch học chính khóa và lịch kiểm tra, thi học phần |
-| 2 | **Vũ Thu Thủy** | BA / UI Wireframe | `19,0 giờ` | `92,3 giờ` | `0,75` | **`69,2 giờ`** | Đã cân đối lịch học, bài tập lớn và lịch ôn thi |
-| 3 | **Trần Viết Hưng** | Technical Dev | `19,0 giờ` | `92,3 giờ` | `0,75` | **`69,2 giờ`** | Đã cân đối lịch học chính khóa và lịch thi học phần |
-| 4 | **Bùi Đình Quang Khải** | Data & QA | `19,0 giờ` | `92,3 giờ` | `0,75` | **`69,2 giờ`** | Đã cân đối lịch học lớp `64KTPM5`, lịch làm đồ án/thi cuối kỳ và thời gian di chuyển |
-| | **Tổng toàn nhóm** | **04 thành viên** | **`76,0 giờ/tuần`** | **`369,1 giờ`** | **`0,75`** | **`276,9 giờ`** | **Số giờ rảnh đã được các thành viên xác nhận** |
+| 1 | **Nguyễn Thanh Huyền** | PM / Admin Dev | `19,0 giờ` | `92.29 giờ` | `0,75` | **`69.21 giờ`** | Đã cân đối lịch học chính khóa và lịch kiểm tra, thi học phần |
+| 2 | **Vũ Thu Thủy** | BA / UI Wireframe | `19,0 giờ` | `92.29 giờ` | `0,75` | **`69.21 giờ`** | Đã cân đối lịch học, bài tập lớn và lịch ôn thi |
+| 3 | **Trần Viết Hưng** | Technical Dev | `19,0 giờ` | `92.29 giờ` | `0,75` | **`69.21 giờ`** | Đã cân đối lịch học chính khóa và lịch thi học phần |
+| 4 | **Bùi Đình Quang Khải** | Data & QA | `19,0 giờ` | `92.29 giờ` | `0,75` | **`69.21 giờ`** | Đã cân đối lịch học lớp `64KTPM5`, lịch làm đồ án/thi cuối kỳ và thời gian di chuyển |
+| | **Tổng toàn nhóm** | **04 thành viên** | **`76,0 giờ/tuần`** | **`369.14 giờ`** | **`0,75`** | **`276.86 giờ`** | **Số giờ rảnh đã được các thành viên xác nhận** |
 
-*Lưu ý: Các giá trị được làm tròn đến một chữ số thập phân. Tổng nhóm được tính từ số liệu chưa làm tròn.*
+*Lưu ý: Các giá trị được làm tròn đến hai chữ số thập phân. Tổng nhóm được tính từ số liệu chưa làm tròn nên có thể chênh lệch nhỏ so với tổng các giá trị đã làm tròn của từng thành viên.*
 
 **Nhận xét:**
 
-- Tổng quỹ giờ khả dụng của nhóm là khoảng `276,9 person-hours`.
+- Tổng quỹ giờ khả dụng của nhóm là khoảng `276.86 person-hours`.
 - Quỹ giờ đã áp dụng Focus Factor 0,75, không giả định các thành viên sử dụng 100% thời gian rảnh để làm dự án.
 - Đây là năng lực nguồn lực dự kiến theo lịch đã xác nhận; trong quá trình triển khai, nhóm vẫn cần theo dõi giờ thực tế để điều chỉnh nếu có thay đổi.
 - Quỹ giờ khả dụng là căn cứ để đánh giá mức độ phù hợp của khối lượng công việc trong File 02 và File 03.
@@ -188,4 +188,4 @@ Các công cụ quản trị/thiết kế (`Git`, `GitHub`, `VS Code`, `Draw.io`
 - **Quỹ dự phòng:** Áp dụng tỷ lệ `15%` trên tổng giờ công cơ bản. Theo bảng ước lượng PERT hiện tại, nếu tổng giờ công cơ bản là `180 giờ`, quỹ dự phòng tương ứng là `27 giờ`.
 - **Theo dõi ngân sách:** Nhóm cần cập nhật chi phí phát sinh nếu có sử dụng dịch vụ trả phí, tài nguyên Cloud vượt hạn mức miễn phí hoặc phát sinh chi phí khác trong quá trình triển khai.
 
-**Kết luận:** Với 04 thành viên đã xác nhận khả năng đóng góp khoảng 19 giờ/tuần/người, quỹ giờ khả dụng dự kiến của nhóm trong thời gian từ 30/11/2026 đến 02/01/2027 là khoảng `276,9 person-hours`. Đây là cơ sở để đối chiếu với tổng khối lượng công việc, quỹ dự phòng và phương án cân bằng nguồn lực trong các tài liệu tiếp theo.
+**Kết luận:** Với 04 thành viên đã xác nhận khả năng đóng góp khoảng 19 giờ/tuần/người, quỹ giờ khả dụng dự kiến của nhóm trong thời gian từ 30/11/2026 đến 02/01/2027 là khoảng `276.86 person-hours`. Đây là cơ sở để đối chiếu với tổng khối lượng công việc, quỹ dự phòng và phương án cân bằng nguồn lực trong các tài liệu tiếp theo.
