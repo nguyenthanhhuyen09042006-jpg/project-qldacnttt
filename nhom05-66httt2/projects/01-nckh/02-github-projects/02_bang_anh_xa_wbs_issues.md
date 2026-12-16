@@ -5,7 +5,7 @@
 - **GitHub Project:** `TH2 - Quan ly du an NCKH - nhom05-66httt2`
 - **Kho lưu trữ Issues:** `https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues`
 - **Phạm vi ánh xạ:** 34 gói công việc chi tiết (`WBS 1.1` – `6.3`) ánh xạ **1-1** với 34 GitHub Issues thực tế từ **`#2` đến `#35`** *(lưu ý: `#1` trên repo là Pull Request khởi tạo nhánh nhóm)*.
-- **Cập nhật sau cân bằng tải (Task 03):** Giá trị `Estimate` (giờ công kỳ vọng `E` theo PERT), `Phụ Trách` (sau điều chuyển `WBS 3.3`, `4.1.3`, `4.2.2`) và mốc `Start Date` / `Target Date` (`30/11/2026 – 25/12/2026`) được đồng bộ trực tiếp với [02_bang_uoc_luong_pert_wbs.md](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md) và [03_danh_gia_va_can_bang_nguon_luc.md](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md).
+- **Cập nhật sau cân bằng tải (Task 03):** Giá trị `Estimate` (giờ công kỳ vọng `E` theo PERT), `Phụ Trách` (sau điều chuyển `WBS 3.3`, `4.1.3`, `4.2.2`) và mốc `Start Date` / `Target Date` (`30/11/2026 – 02/01/2027`) được đồng bộ trực tiếp với [02_bang_uoc_luong_pert_wbs.md](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md) và [03_danh_gia_va_can_bang_nguon_luc.md](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md).
 
 ---
 
@@ -38,14 +38,14 @@
 | **#24** | `4.4.2` | `[WBS 4.4.2] Gợi ý theo chủ đề quan tâm` | 4.0 | Bùi Đình Quang Khải | 16/12/2026 | 17/12/2026 | `3,0` | `#8`, `#15`, `#18` | `Todo` |
 | **#25** | `4.4.3` | `[WBS 4.4.3] Gợi ý dựa trên lịch sử tìm kiếm` | 4.0 | Bùi Đình Quang Khải | 17/12/2026 | 18/12/2026 | `6,0` | `#20`, `#22` | `Todo` |
 | **#26** | `4.5.1` | `[WBS 4.5.1] Phát triển chức năng quản lý tài khoản` | 4.0 | Nguyễn Thanh Huyền | 18/12/2026 | 19/12/2026 | `3,0` | `#16` | `Todo` |
-| **#27** | `4.5.2` | `[WBS 4.5.2] Phát triển chức năng quản lý vai trò và quyền truy cập` | 4.0 | Nguyễn Thanh Huyền | 18/12/2026 | 19/12/2026 | `3,0` | `#14`, `#26` | `Todo` |
+| **#27** | `4.5.2` | `[WBS 4.5.2] Kiểm duyệt tài liệu` | 4.0 | Nguyễn Thanh Huyền | 18/12/2026 | 19/12/2026 | `3,0` | `#14`, `#26` | `Todo` |
 | **#28** | `4.5.3` | `[WBS 4.5.3] Phát triển chức năng quản lý danh mục tài liệu` | 4.0 | Nguyễn Thanh Huyền | 19/12/2026 | 20/12/2026 | `4,0` | `#18`, `#27` | `Todo` |
 | **#29** | `5.1` | `[WBS 5.1] Thu thập, chuẩn hóa và phân loại bộ tài liệu mẫu` | 5.0 | Bùi Đình Quang Khải | 20/12/2026 | 21/12/2026 | `6,0` | `#18`, `#28` | `Todo` |
 | **#30** | `5.2` | `[WBS 5.2] Kiểm thử chức năng cho 5 nhóm chức năng hệ thống` | 5.0 | Bùi Đình Quang Khải | 21/12/2026 | 22/12/2026 | `8,0` | `#19`, `#22`, `#25`, `#28`, `#29` | `Todo` |
 | **#31** | `5.3` | `[WBS 5.3] Đánh giá hiệu quả tìm kiếm ngữ nghĩa và gợi ý tài liệu` | 5.0 | Bùi Đình Quang Khải | 22/12/2026 | 23/12/2026 | `6,0` | `#22`, `#25`, `#29` | `Todo` |
 | **#32** | `5.4` | `[WBS 5.4] Khắc phục lỗi và lập báo cáo kiểm thử` | 5.0 | Bùi Đình Quang Khải & Trần Viết Hưng | 28/12/2026 | 29/12/2026 | `4,0` | `#30`, `#31` | `Todo` |
-| **#33** | `6.1` | `[WBS 6.1] Hoàn thiện tài liệu và hướng dẫn sử dụng hệ thống` | 6.0 | Nguyễn Thanh Huyền & Trần Viết Hưng | 30/12/2026 | 01/01/2027 | `6,0` | `#32` | `Todo` |
-| **#34** | `6.2` | `[WBS 6.2] Triển khai, kiểm tra và hoàn thiện sản phẩm bàn giao` | 6.0 | Nguyễn Thanh Huyền & Trần Viết Hưng | 30/12/2026 | 02/01/2027 | `4,0` | `#33` | `Todo` |
+| **#33** | `6.1` | `[WBS 6.1] Đóng gói và triển khai phiên bản MVP` | 6.0 | Nguyễn Thanh Huyền & Trần Viết Hưng | 30/12/2026 | 01/01/2027 | `6,0` | `#32` | `Todo` |
+| **#34** | `6.2` | `[WBS 6.2] Hoàn thiện tài liệu kỹ thuật và hướng dẫn sử dụng` | 6.0 | Nguyễn Thanh Huyền, Vũ Thu Thủy & Trần Viết Hưng | 30/12/2026 | 02/01/2027 | `4,0` | `#33` | `Todo` |
 | **#35** | `6.3` | `[WBS 6.3] Nghiệm thu và tổng kết dự án` | 6.0 | Nguyễn Thanh Huyền & Trần Viết Hưng *(cả 4 TV)* | 01/01/2027 | 02/01/2027 | `5,0` | `#34` | `Todo` |
 
 > **Ghi chú đồng bộ tổng giờ công & giao diện GitHub Projects thực tế:**
@@ -54,4 +54,4 @@
 >   - Trên web GitHub Projects, các ngày thực hiện được giãn tới **`02/01/2027`** (khớp hạn hoàn thành tại [04_ke_hoach_tien_do_va_dieu_phoi.md](./04_ke_hoach_tien_do_va_dieu_phoi.md)), và trường `Estimate` trên giao diện web đang tạm nhập theo thời lượng lịch (`12`, `16`, `24`, `32`) thay vì giá trị PERT (`E`) — cần chuẩn hóa lại trên web theo bảng PERT ở trên khi rà soát `C13`.
 >   - `#10` (`WBS 3.1`) đã làm xong tài liệu `wbs_3.1_thiet_ke_kien_truc_tong_the_he_thong.md`; cần đẩy lên nhánh `nhom05-66httt2` và chuyển thẻ trên web từ `In Progress` sang `Done`.
 >   - Theo ảnh chụp ngày `13/12/2026`: `#7` đã là `Done`, `#13` đang `In Progress`, `#32` là `Todo` và năm của `Target Date` đã sửa thành `2026`.
->   - Lưu ý nhỏ về tiêu đề trên GitHub: ở `#27` tiêu đề Issue ghi `[WBS 4.5.2] Phát triển chức năng quản lý vai trò và quyền truy cập` (gắn với kiểm duyệt & phân quyền quản trị ở mục `4.5.2` của WBS), còn `#33` và `#34` đang đặt tên hoán đổi nhẹ giữa đóng gói triển khai và tài liệu hướng dẫn so với văn bản WBS; nhóm giữ nguyên số hiệu `#2`–`#35` để liên kết `Refs #<số-issue>` chính xác trên GitHub.
+>   - Tiêu đề và nội dung các Issue `#27` (`WBS 4.5.2`), `#33` (`WBS 6.1`) và `#34` (`WBS 6.2`) đã được chuẩn hóa đồng bộ với cây WBS trong `03_wbs_phan_ra_cong_viec.md`, giữ nguyên số hiệu `#2`–`#35` để liên kết `Refs #<số-issue>` chính xác trên GitHub.

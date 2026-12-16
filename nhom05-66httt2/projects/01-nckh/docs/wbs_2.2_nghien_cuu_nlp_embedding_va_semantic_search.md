@@ -13,7 +13,7 @@
 
 ## 2. Giới hạn bài toán Tìm kiếm từ khóa truyền thống và vai trò của Semantic Search
 
-Trong hệ thống lưu trữ tài liệu học tập của sinh viên, tìm kiếm truyền thống dựa trên **khớp từ khóa chính xác** (`LIKE`, `Full-Text Search` / `BM25`) gặp các hạn chế phổ biến:
+Trong hệ thống lưu trữ tài liệu học tập của sinh viên, tìm kiếm truyền thống dựa trên **khớp từ khóa chính xác** (`LIKE`, `Full-Text Search` cơ bản) gặp các hạn chế phổ biến:
 
 1. **Từ đồng nghĩa / cách diễn đạt khác nhau:** Sinh viên gõ *"cách chuẩn hóa bảng tránh dư thừa dữ liệu"*, trong khi tiêu đề tài liệu ghi *"Các dạng chuẩn 1NF, 2NF, 3NF trong Cơ sở dữ liệu"* -> không trùng từ khóa nên dễ bị bỏ sót.
 2. **Câu hỏi tự nhiên (Natural Language Query):** Sinh viên thường đặt câu hỏi mô tả ý nghĩa thay vì nhớ chính xác tên giáo trình hoặc thuật ngữ chuyên ngành.
@@ -34,7 +34,7 @@ Bám sát phạm vi MVP (loại trừ OCR ảnh viết tay / PDF scan không có
    - `DOCX`: sử dụng `python-docx`.
    - `PPTX`: sử dụng `python-pptx`.
 2. **Làm sạch văn bản:** Chuẩn hóa Unicode tiếng Việt (UTF-8 / NFC), loại bỏ ký tự điều khiển, khoảng trắng thừa, số trang hoặc header/footer lặp lại.
-3. **Phân đoạn văn bản (Chunking):** Với tài liệu dài (giáo trình, slide nhiều trang), chia thành các đoạn nhỏ (`chunk_size` khoảng `300–500` từ, `overlap` khoảng `50` từ) kết hợp trường **tiêu đề + mô tả + tên môn học** để giữ ngữ cảnh khi tạo vector.
+3. **Phân đoạn văn bản (Chunking):** Với tài liệu dài (giáo trình, slide nhiều trang), chia thành các đoạn nhỏ thử nghiệm theo **token** (`chunk_size` khoảng **`80–100` token**, `overlap` khoảng **`10–20` token**) kết hợp trường **tiêu đề + mô tả + tên môn học** để giữ ngữ cảnh khi tạo vector. Cần **kiểm tra giới hạn tokenizer đầu vào của model Embedding** (mặc định `128 token` trên `paraphrase-multilingual-MiniLM-L12-v2`) trước khi xác nhận thông số cuối cùng.
 4. **Phát hiện tệp không trích xuất được văn bản:** Nếu tổng số ký tự trích xuất quá thấp so với số trang (nghi ngờ file scan ảnh), hệ thống cảnh báo người tải lên hoặc gắn cờ để Quản trị viên kiểm duyệt (`WBS 4.5.2`).
 
 ### 3.2. So sánh và lựa chọn mô hình Embedding cho phiên bản MVP (`0 VNĐ`)
@@ -65,19 +65,21 @@ Với tài liệu gồm nhiều đoạn (chunks), điểm ngữ nghĩa của tà
 
 | Giải pháp | Ưu điểm | Hạn chế | Mức độ phù hợp MVP |
 | :--- | :--- | :--- | :---: |
-| **FAISS (IndexFlatIP) cục bộ** | Tốc độ tìm kiếm rất nhanh, hỗ trợ trực tiếp tích vô hướng/Cosine, cài đặt đơn giản trong Python | Chỉ số nằm trên RAM/tệp riêng, cần đồng bộ ID với CSDL quan hệ | **Khuyến nghị chính** |
-| **PostgreSQL + `pgvector`** | Lưu cả dữ liệu quan hệ và vector trong 1 CSDL, dễ lọc theo môn học/trạng thái duyệt | Cài đặt extension `pgvector` trên Windows đôi khi phức tạp | Phù hợp nếu triển khai trên Linux/Docker |
-| **SQLite/MySQL + NumPy** | Cài đặt bằng `0` cấu hình phụ, chạy ngay trên mọi máy | Chỉ phù hợp tập nhỏ (`< 5.000` đoạn) | **Phương án dự phòng nhanh khi demo** |
+| **PostgreSQL + FAISS (`IndexFlatIP`)** | Tốc độ tìm kiếm vector rất nhanh, hỗ trợ trực tiếp tích vô hướng/Cosine, kết hợp lưu dữ liệu quan hệ & Full-Text Search trên `PostgreSQL` | Chỉ số `FAISS` nằm trên RAM/tệp riêng, cần đồng bộ ID với bảng `document_chunks` trong `PostgreSQL` | **Lựa chọn kiến trúc chính (`wbs_3.1`)** |
+| **PostgreSQL + `pgvector`** | Lưu cả dữ liệu quan hệ và vector trong 1 CSDL, dễ lọc theo môn học/trạng thái duyệt | Cài đặt extension `pgvector` trên Windows đôi khi phức tạp | Phương án tham khảo nếu triển khai Linux/Docker |
+| **SQLite + NumPy** | Cài đặt bằng `0` cấu hình phụ, chạy ngay trên mọi máy | Chỉ phù hợp tập nhỏ (`< 5.000` đoạn) | **Phương án dự phòng khi demo** |
+
+> *(Lưu ý trạng thái: Các lựa chọn trên là định hướng nghiên cứu/thiết kế cho phiên bản MVP, hiện chưa có mã nguồn triển khai thực tế trong repository).*
 
 ### 4.3. Kiến trúc tìm kiếm kết hợp (Keyword + Semantic Search) cho `WBS 4.3`
 
 Để đáp ứng đầy đủ cả 3 chức năng con của nhóm `4.3` (`4.3.1` Từ khóa, `4.3.2` Câu hỏi tự nhiên, `4.3.3` Xếp hạng theo mức độ liên quan ngữ nghĩa):
 
-1. **Chế độ Tìm kiếm từ khóa (`4.3.1`):** Lọc và tính điểm khớp từ khóa trên tiêu đề, mô tả, môn học, chủ đề (SQL `ILIKE`/Full-Text hoặc `BM25`).
-2. **Chế độ Tìm kiếm ngữ nghĩa (`4.3.2` & `4.3.3`):** Sinh vector $\vec{q}$ cho câu hỏi tự nhiên, lọc các tài liệu đã kiểm duyệt (`status = approved`), truy vấn Top-K bằng Cosine Similarity và trả về kèm điểm tương đồng (`similarity_score`), loại bỏ kết quả dưới ngưỡng tối thiểu (ví dụ `< 0.25`).
+1. **Chế độ Tìm kiếm từ khóa (`4.3.1`):** Lọc và tính điểm khớp từ khóa trên tiêu đề, mô tả, môn học, nội dung đã trích xuất bằng **`PostgreSQL Full-Text Search + unaccent`** (**không sử dụng `rank-bm25`** trong phạm vi MVP hiện tại).
+2. **Chế độ Tìm kiếm ngữ nghĩa (`4.3.2` & `4.3.3`):** Sinh vector $\vec{q}$ cho câu hỏi tự nhiên, lọc các tài liệu đã kiểm duyệt (`status = approved`), truy vấn Top-K trên **`FAISS` (`IndexFlatIP`)** bằng Cosine Similarity và trả về kèm điểm tương đồng (`similarity_score`), loại bỏ kết quả dưới ngưỡng tối thiểu (ví dụ `< 0.25`).
 3. **Kết hợp xếp hạng (Hybrid tùy chọn):**
    $$\text{FinalScore}(q, d) = \alpha \cdot S_{\text{semantic}}(q, d) + (1 - \alpha) \cdot S_{\text{keyword}}(q, d), \quad \alpha = 0.7$$
-   Giúp câu truy vấn vừa hiểu đúng ngữ nghĩa, vừa ưu tiên tài liệu có chứa chính xác mã môn hoặc thuật ngữ đặc biệt.
+   (trong đó $S_{\text{keyword}}$ lấy từ điểm `PostgreSQL Full-Text Search + unaccent` đã chuẩn hóa về `[0, 1]`), giúp câu truy vấn vừa hiểu đúng ngữ nghĩa, vừa ưu tiên tài liệu có chứa chính xác mã môn hoặc thuật ngữ đặc biệt.
 
 ---
 

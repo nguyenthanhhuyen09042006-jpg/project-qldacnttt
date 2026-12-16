@@ -9,7 +9,7 @@
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
 - **Kho lưu trữ (Fork):** `https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt` (nhánh làm việc: `nhom05-66httt2`).
 - **Tên GitHub Project:** `TH2 - Quan ly du an NCKH - nhom05-66httt2`.
-- **Khung thời gian kế hoạch:** `30/11/2026 – 25/12/2026` (`26 ngày`, đồng bộ với 34 gói WBS từ `#2` đến `#35`).
+- **Khung thời gian kế hoạch:** `30/11/2026 – 02/01/2027` (`34 ngày`, ≈ `4,86 tuần`, đồng bộ với 34 gói WBS từ `#2` đến `#35`, quỹ giờ khả dụng `69,21 giờ/thành viên`, tổng nhóm `276,86 giờ`). *(Thay thế baseline sơ bộ ban đầu `30/11/2026 – 25/12/2026` / `26 ngày` / `52,5 giờ` sau khi gia hạn lịch hoàn thành các mốc cuối sang `02/01/2027` theo [04_ke_hoach_tien_do_va_dieu_phoi.md](./04_ke_hoach_tien_do_va_dieu_phoi.md) và bộ tài liệu `03-uoc-luong-nguon-luc/`)*.
 
 ---
 
@@ -31,9 +31,9 @@
 | `Assignees` | User (GitHub) | Gán trực tiếp tài khoản GitHub cá nhân của thành viên chịu trách nhiệm |
 | `Status` | Single Select | Theo dõi tiến độ thẻ qua 3 trạng thái: `Todo`, `In Progress`, `Done` |
 | `Phụ Trách` | Text / Single Select | Hiển thị rõ họ tên thành viên phụ trách chính theo ma trận RACI & cân bằng tải |
-| `Start Date` | Date | Ngày bắt đầu dự kiến của gói công việc (`30/11/2026 – 24/12/2026`) |
-| `Target Date` | Date | Hạn chót hoàn thành gói công việc (`01/12/2026 – 25/12/2026`) |
-| `Estimate` | Number (giờ) | Giờ công kỳ vọng (`E`) sau ước lượng PERT 3 điểm và cân bằng tải (Task 03) |
+| `Start Date` | Date | Ngày bắt đầu dự kiến của gói công việc (`30/11/2026 – 01/01/2027`) |
+| `Target Date` | Date | Hạn chót hoàn thành gói công việc (`01/12/2026 – 02/01/2027`) |
+| `Estimate` | Number (giờ) | Giờ công kỳ vọng (`E`) sau ước lượng PERT 3 điểm và cân bằng tải (Task 03: tổng `180,0 giờ` cơ sở / `207,0 giờ` gồm 15% dự phòng) |
 
 ---
 
@@ -43,7 +43,7 @@ GitHub Project được cấu hình **03 chế độ xem** phục vụ theo dõi
 
 1. **Table View (`./images/table_view.png`):** Hiển thị dạng bảng toàn bộ 34 Issues (`#2`–`#35`) kèm `Phụ Trách`, `Status`, `Start Date`, `Target Date`, `Estimate`.
 2. **Board View (`./images/board_view.png`):** Bảng Kanban theo 3 cột `Todo` / `In Progress` / `Done` để theo dõi luồng công việc hằng ngày.
-3. **Roadmap View (`./images/roadmap_view.png`):** Biểu đồ dòng thời gian (`30/11/2026 – 25/12/2026`) giúp phát hiện sớm chồng chéo lịch và điểm nghẽn phụ thuộc.
+3. **Roadmap View (`./images/roadmap_view.png`):** Biểu đồ dòng thời gian (`30/11/2026 – 02/01/2027`) giúp phát hiện sớm chồng chéo lịch và điểm nghẽn phụ thuộc.
 
 > **Ghi chú:** Các tệp ảnh trong thư mục `images/` (`table_view.png`, `board_view.png`, `roadmap_view.png`, `issue_review_sample.png`) hiện đang ở dạng tệp giữ chỗ; nhóm sẽ thay thế bằng ảnh chụp màn hình thực tế từ giao diện GitHub Project trước khi nộp tổng kết.
 

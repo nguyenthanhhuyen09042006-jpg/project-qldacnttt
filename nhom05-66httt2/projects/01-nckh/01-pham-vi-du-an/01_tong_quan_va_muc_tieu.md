@@ -135,19 +135,20 @@ Ngoài việc phát triển các nhóm chức năng trên, dự án còn tập t
 
 Ở giai đoạn đầu, nhóm chưa cố định công nghệ triển khai mà sẽ tiến hành nghiên cứu, so sánh và lựa chọn dựa trên yêu cầu chức năng, khả năng tích hợp, mức độ phù hợp và năng lực thực hiện của các thành viên.
 
-Các công nghệ và công cụ dự kiến nghiên cứu:
+Các công nghệ và công cụ định hướng cho phiên bản MVP (được cụ thể hóa dần từ giai đoạn khởi tạo đến thiết kế tại `docs/wbs_2.2`, `docs/wbs_3.1` và `03_wbs_phan_ra_cong_viec.md`):
 
-| Thành phần | Công nghệ/công cụ dự kiến | Mục đích sử dụng |
+| Thành phần | Công nghệ / công cụ định hướng | Mục đích sử dụng |
 |---|---|---|
-| Frontend | ReactJS | Xây dựng giao diện người dùng. |
-| Backend | Python, FastAPI | Xây dựng API và xử lý nghiệp vụ hệ thống. |
-| Cơ sở dữ liệu | PostgreSQL hoặc MySQL | Lưu trữ thông tin người dùng, tài liệu và danh mục. |
-| Xử lý ngôn ngữ | Embedding, NLP | Biểu diễn và xử lý nội dung văn bản. |
-| Tìm kiếm ngữ nghĩa | Vector Search | Tìm kiếm tài liệu dựa trên mức độ tương đồng ngữ nghĩa. |
-| Quản lý mã nguồn | GitHub | Lưu trữ mã nguồn và phối hợp làm việc nhóm. |
-| Thiết kế hệ thống | Draw.io | Xây dựng sơ đồ kiến trúc và mô hình hệ thống. |
+| Frontend | `ReactJS + Vite`, `react-router-dom`, `fetch`, `Bootstrap`, `iframe` | Xây dựng giao diện người dùng và xem trước PDF. |
+| Backend | `Python (>= 3.10)`, `FastAPI`, `SQLAlchemy 2.x`, `Pydantic v2`, `PyJWT`, `bcrypt` | Xây dựng API, xác thực và xử lý nghiệp vụ hệ thống. |
+| Cơ sở dữ liệu & Tìm từ khóa | `PostgreSQL` (`psycopg2-binary`), `PostgreSQL Full-Text Search + unaccent` | Lưu trữ thông tin người dùng, tài liệu, danh mục và tìm kiếm từ khóa (không dùng `rank-bm25` trong MVP). |
+| Xử lý ngôn ngữ & Embedding | `Python`, `Sentence-BERT` (`paraphrase-multilingual-MiniLM-L12-v2`) | Trích xuất văn bản (`80–100 token`, `overlap 10–20 token` theo giới hạn tokenizer) và tạo vector ngữ nghĩa. |
+| Tìm kiếm ngữ nghĩa | `FAISS` + Cosine Similarity | Tìm kiếm tài liệu dựa trên mức độ tương đồng ngữ nghĩa. |
+| Kiểm thử | `pytest` và `Postman` | Kiểm thử API, chức năng và đánh giá chất lượng. |
+| Quản lý mã nguồn | `GitHub` | Lưu trữ mã nguồn và phối hợp làm việc nhóm. |
+| Thiết kế hệ thống | `Draw.io` | Xây dựng sơ đồ kiến trúc và mô hình hệ thống. |
 
-Các công nghệ trên mới là định hướng nghiên cứu ban đầu, chưa phải quyết định triển khai chính thức. Nhóm sẽ đánh giá và thống nhất lựa chọn trong quá trình phân tích, thiết kế hệ thống.
+*Lưu ý: Ngoài các công cụ quản lý/thiết kế (`GitHub`, `Draw.io`), các công nghệ lập trình nêu trên là **định hướng thiết kế thống nhất cho MVP**, hiện chưa phải sản phẩm đã triển khai mã nguồn thực tế trong repository.*
 
 ## 1.8. Kết quả và sản phẩm dự kiến
 

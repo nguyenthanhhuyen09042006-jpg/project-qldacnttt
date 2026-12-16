@@ -73,20 +73,22 @@ flowchart TB
     ADMIN --> DB
 ```
 
-## 5. Công nghệ lựa chọn
+## 5. Công nghệ định hướng / lựa chọn thiết kế cho MVP
 
-| Thành phần | Công nghệ | Lý do chọn |
+> **Lưu ý trạng thái:** Các công nghệ dưới đây là phương án thiết kế và định hướng thống nhất cho phiên bản MVP (`0 VNĐ`), hiện **chưa phải công nghệ đã triển khai mã nguồn thực tế** trong repository.
+
+| Thành phần | Công nghệ định hướng thiết kế | Lý do chọn |
 | :--- | :--- | :--- |
-| Giao diện | ReactJS | Chia được thành nhiều phần nhỏ, dễ dùng lại |
-| Backend | Python (từ 3.10), FastAPI | Dùng chung được với thư viện NLP, tự tạo trang tài liệu API |
-| CSDL | PostgreSQL | Miễn phí, lưu dữ liệu có quan hệ tốt |
-| Tìm vector | FAISS (`IndexFlatIP`) | Nhanh, cài đơn giản |
-| Mô hình Embedding | `paraphrase-multilingual-MiniLM-L12-v2` (384 chiều) | Nhẹ, hiểu cả tiếng Việt và tiếng Anh |
-| Đọc file | PyMuPDF, python-docx, python-pptx | Đọc được PDF, DOCX, PPTX |
-| Lưu file | Thư mục trên máy chủ | Đủ cho 40–60 tài liệu |
-| Đăng nhập | JWT, mật khẩu băm bằng bcrypt | An toàn, dễ làm |
+| Giao diện | `ReactJS + Vite`, `react-router-dom`, `fetch`, `Bootstrap`, `iframe` (xem PDF) | Chia được thành nhiều phần nhỏ, nhẹ và dễ triển khai ở mức MVP |
+| Backend | `Python (>= 3.10)`, `FastAPI`, `SQLAlchemy 2.x`, `Pydantic v2` | Dùng chung môi trường Python với NLP, kiểm tra schema và tự tạo tài liệu OpenAPI |
+| CSDL & Tìm từ khóa | `PostgreSQL` (driver `psycopg2-binary`), `PostgreSQL Full-Text Search + unaccent` | Miễn phí, lưu dữ liệu quan hệ tốt và hỗ trợ tìm kiếm từ khóa tiếng Việt không cần `rank-bm25` |
+| Tìm vector | `FAISS` (`IndexFlatIP`) + Cosine Similarity | Nhanh, cài đặt đơn giản trong Python |
+| Mô hình Embedding | `Sentence-BERT` (`paraphrase-multilingual-MiniLM-L12-v2`, 384 chiều) | Nhẹ, hiểu cả tiếng Việt và tiếng Anh |
+| Đọc file | `PyMuPDF`, `python-docx`, `python-pptx` | Đọc được lớp văn bản của PDF, DOCX, PPTX |
+| Lưu file | Thư mục trên máy chủ (`backend/storage/`) | Đủ cho 40–60 tài liệu mẫu MVP |
+| Đăng nhập | `PyJWT`, mật khẩu băm bằng `bcrypt` | Xác thực stateless và bảo vệ mật khẩu tiêu chuẩn |
 
-**Phương án dự phòng:** nếu cài PostgreSQL hoặc FAISS gặp lỗi, dùng **SQLite + NumPy**.
+**Phương án dự phòng:** nếu cài `PostgreSQL` hoặc `FAISS` gặp lỗi môi trường trên máy demo, dùng **`SQLite + NumPy`**.
 
 ## 6. Nhiệm vụ của từng module
 
@@ -126,7 +128,7 @@ sequenceDiagram
 - Khi xóa hoặc gỡ tài liệu, phải xóa luôn vector của nó.
 - File không lấy được chữ (file scan) thì báo lỗi cho người tải.
 
-**Lưu ý về chia đoạn:** mô hình MiniLM mặc định chỉ đọc **128 token** đầu của mỗi đoạn, phần sau bị cắt. Vì vậy chia đoạn khoảng **80 từ, gối nhau 20 từ**, và kiểm tra lại số token khi lập trình.
+**Lưu ý về chia đoạn (Chunking):** Mô hình `paraphrase-multilingual-MiniLM-L12-v2` mặc định giới hạn **`128 token`** đầu vào cho mỗi đoạn, phần vượt quá sẽ bị cắt. Vì vậy, thiết kế áp dụng chia đoạn thử nghiệm khoảng **`80–100 token`**, **`overlap 10–20 token`**, và phải **kiểm tra trực tiếp giới hạn tokenizer của model Embedding** trước khi xác nhận thông số cuối cùng khi lập trình.
 
 ### 7.2. Tìm kiếm ngữ nghĩa
 
@@ -140,7 +142,7 @@ flowchart LR
 ```
 
 - Ngưỡng điểm tối thiểu ban đầu: `0.25` (chỉnh lại khi kiểm thử).
-- Có thể kết hợp với từ khóa: `Điểm = 0.7 × ngữ nghĩa + 0.3 × từ khóa` (hai điểm cùng thang 0–1).
+- Tìm kiếm từ khóa (`4.3.1`) dùng **`PostgreSQL Full-Text Search + unaccent`** (không dùng `rank-bm25` trong MVP). Có thể kết hợp hai kết quả: `Điểm = 0.7 × ngữ nghĩa + 0.3 × từ khóa` (hai điểm cùng chuẩn hóa về thang `0–1`).
 
 ### 7.3. Gợi ý tài liệu
 

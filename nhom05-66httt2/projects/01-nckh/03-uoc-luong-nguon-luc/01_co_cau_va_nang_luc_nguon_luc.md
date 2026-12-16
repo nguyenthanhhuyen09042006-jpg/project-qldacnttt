@@ -40,8 +40,8 @@ RBS 0.0: NGUỒN LỰC DỰ ÁN NCKH (NHÓM 05 – 66HTTT2)
 │   [Đơn vị: tài khoản / bộ mẫu / GB]
 │   ├── 3.1 Công cụ quản trị & soạn thảo
 │   │   (GitHub, GitHub Projects, VS Code, Draw.io)
-│   ├── 3.2 Nền tảng phần mềm & mô hình mã nguồn mở
-│   │   (ReactJS, FastAPI, PostgreSQL/MySQL, Embedding)
+│   ├── 3.2 Nền tảng phần mềm & mô hình định hướng MVP
+│   │   (ReactJS + Vite, FastAPI, PostgreSQL, FAISS, Sentence-BERT)
 │   └── 3.3 Bộ dữ liệu tài liệu học tập mẫu
 │       (40–60 tệp PDF/DOCX/PPTX dự kiến)
 │
@@ -155,22 +155,21 @@ Nhóm sử dụng máy tính cá nhân của các thành viên để thực hi�
 
 ### 1.4.2. Phần mềm, thư viện mã nguồn mở và công cụ quản trị
 
-Các công cụ và công nghệ dưới đây là nền tảng dự kiến sử dụng trong quá trình phát triển MVP. Việc lựa chọn cuối cùng cần thống nhất với thiết kế kỹ thuật và khả năng triển khai thực tế.
+Các công cụ quản trị/thiết kế (`Git`, `GitHub`, `VS Code`, `Draw.io`) đang được nhóm sử dụng trực tiếp; riêng nhóm công nghệ lập trình hệ thống dưới đây là **định hướng thiết kế thống nhất cho phiên bản MVP** (chưa có mã nguồn triển khai thực tế trong repository).
 
-| Hạng mục | Công cụ / Công nghệ dự kiến | Chi phí bản quyền dự kiến | Mục đích sử dụng | Phương án dự phòng |
+| Hạng mục | Công cụ / Công nghệ định hướng MVP | Chi phí bản quyền dự kiến | Mục đích sử dụng | Phương án dự phòng |
 | :--- | :--- | :---: | :--- | :--- |
-| **Quản lý mã nguồn & Tiến độ** | Git, GitHub, GitHub Issues, GitHub Projects | `0 VNĐ` với gói miễn phí phù hợp | Lưu trữ tài liệu, mã nguồn nhánh `nhom05-66httt2`, theo dõi tiến độ Board/Table/Roadmap | Sử dụng công cụ quản lý và soạn thảo hiện có |
-| **Soạn thảo & Thiết kế** | Visual Studio Code, Antigravity, Draw.io, Markdown (`.md`) | `0 VNĐ` với công cụ miễn phí | Soạn hồ sơ dự án, thiết kế sơ đồ kiến trúc, cơ sở dữ liệu và UI Wireframe | Sử dụng trình soạn thảo web GitHub khi cần |
-| **Frontend (MVP)** | ReactJS, Node.js, HTML/CSS | `0 VNĐ` với công nghệ mã nguồn mở | Xây dựng giao diện cho sinh viên và quản trị viên | Tối giản giao diện để đảm bảo tiến độ MVP |
-| **Backend & NLP (MVP)** | Python (`>= 3.10`), FastAPI, Sentence-Transformers | `0 VNĐ` với thư viện mã nguồn mở | Xây dựng API nghiệp vụ, trích xuất văn bản và tạo vector ngữ nghĩa | Sử dụng mô hình nhẹ hơn hoặc tiền xử lý trên Colab |
-| **CSDL & Vector Search** | PostgreSQL hoặc MySQL kết hợp FAISS/`pgvector` | `0 VNĐ` với phiên bản mã nguồn mở | Lưu tài khoản, danh mục, metadata tài liệu, lịch sử tìm kiếm và chỉ mục vector | Sử dụng SQLite kết hợp NumPy cosine similarity cho tập mẫu MVP |
+| **Quản lý mã nguồn & Tiến độ** | `Git`, `GitHub`, `GitHub Issues`, `GitHub Projects` *(đang dùng)* | `0 VNĐ` với gói miễn phí phù hợp | Lưu trữ tài liệu, mã nguồn nhánh `nhom05-66httt2`, theo dõi tiến độ Board/Table/Roadmap | Sử dụng công cụ quản lý và soạn thảo hiện có |
+| **Soạn thảo & Thiết kế** | `Visual Studio Code`, `Antigravity`, `Draw.io`, `Markdown (.md)` *(đang dùng)* | `0 VNĐ` với công cụ miễn phí | Soạn hồ sơ dự án, thiết kế sơ đồ kiến trúc, cơ sở dữ liệu và UI Wireframe | Sử dụng trình soạn thảo web GitHub khi cần |
+| **Frontend (định hướng MVP)** | `ReactJS + Vite`, `react-router-dom`, `fetch`, `Bootstrap`, `iframe` (xem PDF) | `0 VNĐ` với công nghệ mã nguồn mở | Xây dựng giao diện cho sinh viên, quản trị viên và xem trước tài liệu | Tối giản giao diện để đảm bảo tiến độ MVP |
+| **Backend & NLP (định hướng MVP)** | `Python (>= 3.10)`, `FastAPI`, `SQLAlchemy 2.x`, `Pydantic v2`, `PyJWT`, `bcrypt`, `Sentence-BERT` (`paraphrase-multilingual-MiniLM-L12-v2`) | `0 VNĐ` với thư viện mã nguồn mở | Xây dựng API nghiệp vụ, xác thực, trích xuất văn bản, chunking thử nghiệm (`80–100 token`, `overlap 10–20 token`) và tạo vector ngữ nghĩa | Sử dụng mô hình nhẹ hơn hoặc tiền xử lý trên Colab |
+| **CSDL, Từ khóa & Vector Search (định hướng MVP)** | `PostgreSQL` (driver `psycopg2-binary`), `PostgreSQL Full-Text Search + unaccent`, `FAISS` + Cosine Similarity | `0 VNĐ` với phiên bản mã nguồn mở | Lưu tài khoản, danh mục, metadata, lịch sử tìm kiếm; tìm từ khóa (không dùng `rank-bm25`) và truy vấn vector | Sử dụng `SQLite` kết hợp `NumPy` cosine similarity cho tập mẫu MVP |
+| **Kiểm thử (định hướng MVP)** | `pytest`, `Postman` | `0 VNĐ` với công cụ miễn phí | Kiểm thử API, luồng nghiệp vụ và hỗ trợ đánh giá chất lượng | Kiểm thử thủ công qua Swagger UI (`/docs`) |
 
-**Một số định hướng kỹ thuật:**
+**Một số định hướng kỹ thuật đã thống nhất từ giai đoạn thiết kế (`wbs_2.2`, `wbs_3.1`):**
 
-- Mô hình Embedding cần được lựa chọn sau khi nhóm thử nghiệm khả năng xử lý tiếng Việt và chất lượng kết quả tìm kiếm.
-- Có thể khảo sát `paraphrase-multilingual-MiniLM-L12-v2` và các mô hình hỗ trợ tiếng Việt phù hợp.
-- Không bắt buộc sử dụng đồng thời PostgreSQL và MySQL; nhóm cần chọn một hệ quản trị cơ sở dữ liệu chính phù hợp với kiến trúc MVP.
-- Việc lựa chọn FAISS hoặc `pgvector` cần căn cứ vào phương án lưu trữ và tìm kiếm vector cuối cùng.
+- Mô hình Embedding ưu tiên thử nghiệm là `paraphrase-multilingual-MiniLM-L12-v2` (và có thể đối chiếu `vietnamese-bi-encoder` ở `WBS 5.3`); trước khi chốt thông số chunking cuối cùng (`80–100 token`, `overlap 10–20 token`), cần **kiểm tra giới hạn tokenizer đầu vào của model** (`128 token` trên `MiniLM`).
+- Hệ quản trị cơ sở dữ liệu chính định hướng cho MVP là **`PostgreSQL`** (kèm `PostgreSQL Full-Text Search + unaccent` cho tìm kiếm từ khóa; không dùng `rank-bm25` và bỏ nhánh `MySQL`), kết hợp chỉ mục vector **`FAISS` (`IndexFlatIP`)** (dự phòng `SQLite + NumPy`).
 
 ### 1.4.3. Nguồn dữ liệu học tập phục vụ NCKH
 
