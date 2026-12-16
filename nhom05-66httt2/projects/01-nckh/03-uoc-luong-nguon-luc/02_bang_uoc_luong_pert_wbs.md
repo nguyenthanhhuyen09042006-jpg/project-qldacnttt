@@ -4,40 +4,38 @@
 
 - **Tên dự án:** Nghiên cứu và phát triển hệ thống quản lý, tìm kiếm ngữ nghĩa và gợi ý tài liệu học tập thông minh cho sinh viên.
 - **Nhóm thực hiện:** Nhóm 05 – 66HTTT2 (`nhom05-66httt2`).
-- **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT).
+- **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin.
 - **Nhóm trưởng:** Nguyễn Thanh Huyền.
 - **Người phụ trách tài liệu:** Bùi Đình Quang Khải.
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
-- **Thời gian thực hiện dự án:** 30/11/2026 – 02/01/2027.
+- **Thời gian thực hiện:** 30/11/2026 – 02/01/2027.
 - **Thời lượng lập kế hoạch:** 34 ngày theo lịch.
 - **Số lượng thành viên:** 04.
-- **Thời gian khả dụng của mỗi thành viên:** 19 giờ/tuần.
+- **Thời gian khả dụng mỗi thành viên:** 19 giờ/tuần.
 - **Focus Factor:** 0.75.
 - **Quỹ giờ khả dụng mỗi thành viên:** Khoảng 69.21 giờ.
 - **Tổng quỹ giờ khả dụng toàn nhóm:** Khoảng 276.86 giờ.
 
 ### Cơ sở xác định quỹ giờ khả dụng
 
-Mỗi thành viên đã xác nhận có thể dành khoảng 19 giờ mỗi tuần cho dự án. Quỹ giờ khả dụng được tính theo công thức:
-
 ```text
-Quỹ giờ khả dụng mỗi thành viên
+Available Hours mỗi thành viên
 = 19 × (34 / 7) × 0.75
 ≈ 69.21 giờ
 
-Tổng quỹ giờ khả dụng toàn nhóm
+Group Capacity
 = 69.21 × 4
 ≈ 276.86 giờ
 ```
 
-Trong đó, Focus Factor 0.75 được sử dụng để phản ánh tỷ lệ thời gian thực tế có thể tập trung cho công việc dự án sau khi đã tính đến các hoạt động học tập, trao đổi, sinh hoạt và những gián đoạn khác.
+Focus Factor 0.75 phản ánh tỷ lệ thời gian thực tế có thể tập trung cho công việc dự án sau khi tính đến hoạt động học tập, trao đổi và các gián đoạn khác.
 
 ### Tài liệu đối chiếu
 
 - `03_wbs_phan_ra_cong_viec.md`: Cấu trúc phân rã công việc WBS.
 - `04_raci_va_kiem_soat_pham_vi.md`: Ma trận trách nhiệm RACI.
 - `02_tuyen_bo_pham_vi.md`: Tuyên bố phạm vi dự án.
-- `02-github-projects/02_bang_anh_xa_wbs_issues.md`: Bảng ánh xạ WBS với GitHub Issues (`#2`–`#35`).
+- `02-github-projects/02_bang_anh_xa_wbs_issues.md`: Bảng ánh xạ WBS với GitHub Issues #2–#35.
 - `01_co_cau_va_nang_luc_nguon_luc.md`: Cơ cấu và năng lực nguồn lực.
 - `03_danh_gia_va_can_bang_nguon_luc.md`: Đánh giá và cân bằng nguồn lực.
 - `04_checklist_kiem_tra_uoc_luong.md`: Checklist kiểm tra ước lượng.
@@ -48,300 +46,374 @@ Trong đó, Focus Factor 0.75 được sử dụng để phản ánh tỷ lệ t
 
 ### 2.2.1. Phương pháp áp dụng
 
-Nhóm sử dụng phương pháp ước lượng Bottom-Up kết hợp PERT 3 điểm để xác định nỗ lực cần thiết cho từng gói công việc WBS cấp 3.
+Nhóm sử dụng phương pháp Bottom-Up kết hợp PERT 3 điểm để ước lượng nỗ lực cho từng gói công việc.
 
-Mỗi gói công việc được ước lượng theo ba mức:
+Đơn vị tính: giờ công lao động (person-hours).
 
-- **O (Optimistic):** Ước lượng trong điều kiện thuận lợi.
-- **M (Most Likely):** Ước lượng có khả năng xảy ra cao nhất.
-- **P (Pessimistic):** Ước lượng trong điều kiện phát sinh khó khăn.
-
-Đơn vị tính là giờ công lao động (person-hours).
+- **O (Optimistic):** Thời gian thực hiện trong điều kiện thuận lợi.
+- **M (Most Likely):** Thời gian có khả năng xảy ra cao nhất.
+- **P (Pessimistic):** Thời gian khi xuất hiện khó khăn hoặc phải điều chỉnh.
 
 ### 2.2.2. Công thức tính toán
 
 Giờ công kỳ vọng:
 
 ```text
-E = (O + 4 × M + P) / 6
+E_i = (O_i + 4 × M_i + P_i) / 6
 ```
 
 Độ lệch chuẩn:
 
 ```text
-sigma = (P - O) / 6
+sigma_i = (P_i - O_i) / 6
 ```
 
-Phương sai của toàn dự án:
+Phương sai từng gói công việc:
 
 ```text
-Var = Tổng(sigma_i²)
+V_i = sigma_i²
+    = ((P_i - O_i) / 6)²
 ```
 
-Độ lệch chuẩn của toàn dự án:
+Tổng giờ công kỳ vọng:
 
 ```text
-sigma_dự_án = sqrt(Var)
+E_total = SUM(E_i)
 ```
 
-Các giá trị E và sigma được tính trực tiếp từ O, M, P. Kết quả được trình bày với tối thiểu hai chữ số thập phân khi cần thiết.
+Tổng phương sai:
 
-### 2.2.3. Phạm vi ước lượng
+```text
+V_total = SUM(V_i)
+```
 
-Phạm vi ước lượng bao gồm:
+Độ lệch chuẩn tổng hợp:
 
-- 34 gói công việc WBS cấp 3, từ mã 1.1 đến 6.3.
-- 02 hạng mục công việc ẩn gồm HID-01 và HID-02.
+```text
+sigma_total = SQRT(SUM(V_i))
+```
 
-Tổng cộng có 36 hạng mục được đưa vào bảng ước lượng.
+Nhóm giả định rủi ro giữa các gói công việc độc lập để tính độ lệch chuẩn tổng hợp. Vì vậy, không cộng tuyến tính độ lệch chuẩn của từng gói.
 
-Các gói công việc phải giữ đúng mã WBS, tên và nội dung theo tài liệu WBS gốc. Việc phân công được đối chiếu với bảng ánh xạ WBS – GitHub Issues trong TH2.
+### 2.2.3. Quy tắc kiểm tra và làm tròn
 
-Không đưa các công việc nằm ngoài phạm vi dự án vào bảng ước lượng.
+Mỗi gói công việc phải thỏa mãn:
 
-### 2.2.4. Quy ước đánh giá mức độ bất định
+```text
+0 < O <= M <= P
+```
 
-| Độ lệch chuẩn sigma | Mức cảnh báo | Ý nghĩa |
-| :--- | :--- | :--- |
-| sigma <= 0.33 | Thấp | Công việc tương đối rõ ràng, ít biến động |
-| 0.34 <= sigma <= 0.67 | Trung bình | Có thể phát sinh một số điều chỉnh |
-| 0.68 <= sigma <= 1.00 | Trung bình – Cao | Cần theo dõi tiến độ và chất lượng |
-| sigma > 1.00 | Cao | Cần theo dõi sát và có phương án dự phòng |
+- E, sigma và V được trình bày tối thiểu 2 chữ số thập phân.
+- Tính tổng bằng giá trị chưa làm tròn để hạn chế sai số tích lũy.
+- Trường Estimate trên GitHub Projects được đối chiếu với E và làm tròn theo giờ khi công cụ chỉ hỗ trợ số nguyên.
+- Không tự ý thay đổi O, M, P, E hoặc người phụ trách đã thống nhất nếu chưa có phê duyệt của nhóm trưởng.
 
-### 2.2.5. Nguyên tắc phân bổ nguồn lực
+### 2.2.4. Phạm vi ước lượng
 
-- Phân công căn cứ vào vai trò, năng lực và bảng ánh xạ WBS – GitHub Issues trong TH2.
-- Mỗi gói công việc có một người phụ trách chính; thành viên hỗ trợ được ghi chú riêng.
-- Khi điều chỉnh phân công để cân bằng tải, phải cập nhật thống nhất ở bảng PERT, bảng đánh giá nguồn lực và GitHub Projects.
-- Tổng giờ công phân bổ cho mỗi thành viên không được vượt quỹ giờ khả dụng.
-- Công việc ẩn được ước lượng và phân bổ riêng, không bỏ sót trong tổng nỗ lực dự án.
+Bảng ước lượng bao gồm:
+
+- 34 gói công việc WBS chi tiết, ánh xạ một-một với GitHub Issues #2–#35.
+- 06 nhóm công việc ẩn cần thiết để hoàn thành dự án.
+
+Tổng cộng: **40 dòng ước lượng**.
+
+Sáu nhóm công việc ẩn được tách riêng để thể hiện đầy đủ hoạt động hỗ trợ dự án. Những phần việc đã nằm trong nội dung và tiêu chí nghiệm thu của 34 Issues không được cộng giờ lần thứ hai.
+
+### 2.2.5. Ngưỡng cảnh báo rủi ro
+
+| Độ lệch chuẩn sigma | Mức cảnh báo | Hướng xử lý |
+|---|---|---|
+| sigma ≤ 0.33 | Thấp | Theo dõi theo kế hoạch |
+| 0.33 < sigma ≤ 0.67 | Trung bình | Kiểm tra tiến độ định kỳ |
+| 0.67 < sigma ≤ 1.00 | Trung bình – Cao | Theo dõi sát, kiểm tra kết quả trung gian |
+| sigma > 1.00 | Cao | Có phương án dự phòng và giám sát thường xuyên |
+
+Ngoài ngưỡng sigma, nhóm xem xét thêm khoảng biến động P − O. Các gói có P − O ≥ 12 giờ được đưa vào diện xem xét rủi ro cao.
+
+### 2.2.6. Nguyên tắc phân công
+
+- Mỗi gói công việc có một người phụ trách chính.
+- Thành viên hỗ trợ được ghi chú riêng, không cộng trùng toàn bộ E của gói vào tải của người hỗ trợ.
+- Phân công sau cân bằng được đối chiếu với bảng ánh xạ WBS – GitHub Issues.
+- Tổng giờ công cơ bản theo thành viên giữ nguyên: Huyền 48 giờ, Thủy 43 giờ, Hưng 48 giờ, Khải 41 giờ.
+- Công việc ẩn được phân bổ trong tổng 10 giờ và không làm thay đổi Baseline 180 giờ.
 
 ---
 
-## 2.3. Bảng ước lượng PERT 3 điểm cho các gói công việc WBS cấp 3
+## 2.3. Bảng ước lượng PERT 3 điểm chi tiết
 
-### 2.3.1. Bảng ước lượng chi tiết
+### 2.3.1. Bảng ước lượng 34 gói công việc WBS
 
-| Mã WBS | Issue | Gói công việc | Người phụ trách | O | M | P | E (giờ) | sigma | Cảnh báo | Cơ sở ước lượng (Basis of Estimates) |
-| :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| 1.1 | #2 | Xây dựng tổng quan và mục tiêu dự án | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Xây dựng bối cảnh, mục tiêu SMART, đối tượng sử dụng và 5 nhóm chức năng MVP. |
-| 1.2 | #3 | Xác định tuyên bố phạm vi, WBS và ma trận RACI | Huyền (phối hợp 4 TV) | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Hoàn thiện tài liệu phạm vi, 34 gói WBS, ma trận RACI và quy trình kiểm soát thay đổi. |
-| 1.3 | #4 | Lập kế hoạch tiến độ, theo dõi và điều phối nhóm | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Thiết lập GitHub Projects, 34 Issues, bảng theo dõi và các mốc tiến độ. |
-| 1.4 | #5 | Quản lý rủi ro và tổng hợp báo cáo dự án | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Nhận diện rủi ro kỹ thuật, dữ liệu, tiến độ và tổng hợp hồ sơ dự án. |
-| 2.1 | #6 | Khảo sát nhu cầu quản lý và tìm kiếm tài liệu của sinh viên | Thủy | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Khảo sát nhu cầu sinh viên CNTT/HTTT và tổng hợp khó khăn trong quản lý, tìm kiếm tài liệu. |
-| 2.2 | #7 | Nghiên cứu kỹ thuật NLP, Embedding và Semantic Search | Thủy (Hưng hỗ trợ) | 8 | 12 | 16 | 12.00 | 1.33 | Cao | Nghiên cứu mô hình Embedding tiếng Việt/đa ngôn ngữ và cơ chế tìm kiếm tương đồng ngữ nghĩa. |
-| 2.3 | #8 | Nghiên cứu phương pháp gợi ý tài liệu học tập thông minh | Thủy (Khải hỗ trợ) | 6 | 8 | 10 | 8.00 | 0.67 | Trung bình | Nghiên cứu gợi ý theo môn học, chủ đề quan tâm và lịch sử tìm kiếm. |
-| 2.4 | #9 | Phân tích, đặc tả yêu cầu chức năng và phi chức năng (MVP) | Thủy | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Đặc tả 5 nhóm chức năng, phân quyền Sinh viên/Quản trị viên và yêu cầu phi chức năng. |
-| 3.1 | #10 | Thiết kế kiến trúc tổng thể hệ thống | Hưng | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Thiết kế sơ đồ kiến trúc ReactJS – FastAPI – CSDL – thành phần xử lý ngữ nghĩa. |
-| 3.2 | #11 | Thiết kế cơ sở dữ liệu và cấu trúc lưu trữ ngữ nghĩa | Hưng (Khải hỗ trợ) | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Thiết kế ERD, bảng dữ liệu và cấu trúc lưu trữ vector Embedding. |
-| 3.3 | #12 | Thiết kế giao diện người dùng (UI/UX Wireframe) | Thủy | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Thiết kế wireframe các màn hình đăng nhập, tài liệu, tìm kiếm, gợi ý và quản trị. |
-| 3.4 | #13 | Thiết kế API và luồng xử lý tìm kiếm, gợi ý | Hưng | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Đặc tả RESTful API và luồng trích xuất nội dung, tạo Embedding, truy vấn và gợi ý. |
-| 4.1.1 | #14 | Đăng ký và đăng nhập | Thủy (Hưng hỗ trợ) | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Xây dựng luồng đăng ký, đăng nhập, xác thực phiên và phân quyền cơ bản. |
-| 4.1.2 | #15 | Quản lý thông tin cá nhân | Thủy | 1 | 2 | 3 | 2.00 | 0.33 | Thấp | Xây dựng chức năng xem và cập nhật họ tên, lớp, ngành học, chủ đề quan tâm. |
-| 4.1.3 | #16 | Quản lý tài khoản sinh viên | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Quản lý hồ sơ sinh viên, trạng thái tài khoản và chức năng đổi mật khẩu. |
-| 4.2.1 | #17 | Tải lên tài liệu | Hưng | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Xây dựng chức năng tải PDF/DOCX/PPTX, kiểm tra định dạng và lưu trữ tài liệu. |
-| 4.2.2 | #18 | Phân loại theo môn học, chủ đề | Khải | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Gắn nhãn, phân loại tài liệu theo môn học, chủ đề và định dạng. |
-| 4.2.3 | #19 | Xem, tải xuống, cập nhật và xóa tài liệu | Hưng | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Xây dựng chức năng xem chi tiết, tải xuống, chỉnh sửa và xóa tài liệu theo quyền sở hữu. |
-| 4.3.1 | #20 | Tìm kiếm bằng từ khóa | Hưng | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Tìm kiếm theo tiêu đề, mô tả, môn học và từ khóa trong tài liệu. |
-| 4.3.2 | #21 | Tìm kiếm bằng câu hỏi tự nhiên | Hưng | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Xử lý câu hỏi tiếng Việt và chuyển truy vấn thành vector Embedding. |
-| 4.3.3 | #22 | Tìm tài liệu theo mức độ liên quan về ngữ nghĩa | Hưng | 6 | 10 | 14 | 10.00 | 1.33 | Cao | Tính độ tương đồng cosine, xếp hạng kết quả và tinh chỉnh mức độ liên quan. |
-| 4.4.1 | #23 | Gợi ý theo môn học | Khải | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Lọc và đề xuất tài liệu thuộc môn học người dùng đang theo dõi hoặc xem. |
-| 4.4.2 | #24 | Gợi ý theo chủ đề quan tâm | Khải | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Đối chiếu chủ đề quan tâm của người dùng với nhãn chủ đề tài liệu. |
-| 4.4.3 | #25 | Gợi ý dựa trên lịch sử tìm kiếm | Khải | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Phân tích lịch sử truy vấn và đề xuất tài liệu có nội dung liên quan. |
-| 4.5.1 | #26 | Quản lý tài khoản | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Xây dựng chức năng quản trị xem danh sách, khóa/mở và phân quyền tài khoản. |
-| 4.5.2 | #27 | Kiểm duyệt tài liệu | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | Thấp | Xây dựng luồng xem xét, phê duyệt hoặc từ chối tài liệu do sinh viên tải lên. |
-| 4.5.3 | #28 | Quản lý danh mục tài liệu | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Xây dựng chức năng thêm, sửa, xóa và chuẩn hóa danh mục môn học, chủ đề. |
-| 5.1 | #29 | Thu thập, chuẩn hóa và phân loại bộ tài liệu mẫu | Khải | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Thu thập khoảng 40–60 tài liệu mẫu và chuẩn hóa nội dung, thông tin mô tả. |
-| 5.2 | #30 | Kiểm thử chức năng cho 5 nhóm chức năng hệ thống | Khải | 6 | 8 | 10 | 8.00 | 0.67 | Trung bình | Xây dựng khoảng 30–40 Test Case và kiểm tra các luồng Sinh viên/Quản trị viên. |
-| 5.3 | #31 | Đánh giá hiệu quả tìm kiếm ngữ nghĩa và gợi ý tài liệu | Khải | 3 | 6 | 9 | 6.00 | 1.00 | Trung bình – Cao | So sánh tìm kiếm từ khóa và tìm kiếm ngữ nghĩa, đánh giá độ phù hợp của kết quả gợi ý. |
-| 5.4 | #32 | Khắc phục lỗi và lập báo cáo kiểm thử | Khải (Hưng hỗ trợ sửa lỗi) | 2 | 4 | 6 | 4.00 | 0.67 | Trung bình | Ghi nhận lỗi, phối hợp sửa lỗi và hoàn thiện báo cáo kiểm thử. |
-| 6.1 | #33 | Đóng gói và triển khai phiên bản MVP | Huyền (Hưng hỗ trợ) | 4 | 6 | 8 | 6.00 | 0.67 | Trung bình | Cấu hình môi trường Frontend, Backend, cơ sở dữ liệu và kiểm tra khả năng khởi chạy MVP. |
-| 6.2 | #34 | Hoàn thiện tài liệu kỹ thuật và hướng dẫn sử dụng | Huyền (Hưng hỗ trợ) | 3 | 4 | 5 | 4.00 | 0.33 | Thấp | Viết hướng dẫn cài đặt, khởi chạy mã nguồn và sử dụng hệ thống. |
-| 6.3 | #35 | Chuẩn bị báo cáo tổng kết, slide và demo nghiệm thu | Huyền (cả 4 TV phối hợp) | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Tổng hợp báo cáo, thiết kế slide và chuẩn bị kịch bản demo 5 nhóm chức năng. |
-| HID-01 | — | Công việc ẩn: Họp nhóm định kỳ và đồng bộ GitHub Projects | Cả 4 thành viên | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Dự kiến 4 buổi rà soát tiến độ, trao đổi và cập nhật trạng thái công việc. |
-| HID-02 | — | Công việc ẩn: Tích hợp hệ thống và sửa lỗi phát sinh | Cả 4 thành viên | 3 | 5 | 7 | 5.00 | 0.67 | Trung bình | Dự phòng thời gian kết nối các module và xử lý lỗi phát sinh khi tích hợp. |
-| **TỔNG** | **#2–#35** | **34 gói WBS cấp 3 + 02 công việc ẩn** | **04 thành viên** | **119** | **180** | **241** | **180.00** | **3.73 (dự án)** | — | **Tổng nỗ lực cơ bản: 180 giờ.** |
+| WBS | Issue | Gói công việc | Người phụ trách chính | O | M | P | E (giờ) | Sigma | V (giờ²) | Cảnh báo | Basis of Estimates |
+|---|---:|---|---|---:|---:|---:|---:|---:|---:|---|---|
+| 1.1 | #2 | Xây dựng tổng quan và mục tiêu dự án | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | 0.11 | Thấp | 5 nhóm chức năng MVP, 2 vai trò người dùng, 3 lớp kiến trúc chính. |
+| 1.2 | #3 | Xác định tuyên bố phạm vi, WBS và ma trận RACI | Huyền (phối hợp 4 TV) | 4 | 6 | 8 | 6.00 | 0.67 | 0.44 | Trung bình | 34 gói WBS, 34 dòng RACI, 6 bước kiểm soát thay đổi. |
+| 1.3 | #4 | Lập kế hoạch tiến độ, theo dõi và điều phối nhóm | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | 0.11 | Thấp | 34 Issues, các trường quản lý tiến độ, Estimate, người phụ trách và các chế độ xem Board/Table/Roadmap. |
+| 1.4 | #5 | Quản lý rủi ro và tổng hợp báo cáo dự án | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | 0.11 | Thấp | 3 nhóm rủi ro chính: kỹ thuật, dữ liệu và tiến độ; 24 tiêu chí checklist. |
+| 2.1 | #6 | Khảo sát nhu cầu quản lý và tìm kiếm tài liệu của sinh viên | Thủy | 4 | 6 | 8 | 6.00 | 0.67 | 0.44 | Trung bình | 6 nhóm câu hỏi khảo sát nhu cầu và khó khăn trong quản lý, tìm kiếm tài liệu. |
+| 2.2 | #7 | Nghiên cứu kỹ thuật NLP, Embedding và Semantic Search | Thủy (Hưng hỗ trợ) | 8 | 12 | 16 | 12.00 | 1.33 | 1.78 | Cao | 2 mô hình Embedding, 2 phương án lưu trữ vector, tham số chunk 80–100 token và overlap 10–20 token. |
+| 2.3 | #8 | Nghiên cứu phương pháp gợi ý tài liệu học tập thông minh | Thủy (Khải hỗ trợ) | 6 | 8 | 10 | 8.00 | 0.67 | 0.44 | Trung bình | 3 luồng gợi ý: môn học, chủ đề và lịch sử tìm kiếm; 3 thành phần điểm đánh giá. |
+| 2.4 | #9 | Phân tích, đặc tả yêu cầu chức năng và phi chức năng (MVP) | Thủy | 4 | 6 | 8 | 6.00 | 0.67 | 0.44 | Trung bình | 5 nhóm chức năng, 2 vai trò người dùng, 15 gói chức năng được đặc tả. |
+| 3.1 | #10 | Thiết kế kiến trúc tổng thể hệ thống | Hưng | 3 | 4 | 5 | 4.00 | 0.33 | 0.11 | Thấp | 3 tầng kiến trúc, 6 module chính, 3 luồng xử lý tuần tự. |
+| 3.2 | #11 | Thiết kế cơ sở dữ liệu và cấu trúc lưu trữ ngữ nghĩa | Hưng (Khải hỗ trợ) | 3 | 5 | 7 | 5.00 | 0.67 | 0.44 | Trung bình | 8 bảng dữ liệu chính, 2 thành phần lưu trữ PostgreSQL và FAISS. |
+| 3.3 | #12 | Thiết kế giao diện người dùng (UI/UX Wireframe) | Thủy | 2 | 3 | 4 | 3.00 | 0.33 | 0.11 | Thấp | 5 wireframe sinh viên và 1 wireframe quản trị viên. |
+| 3.4 | #13 | Thiết kế API và luồng xử lý tìm kiếm, gợi ý | Hưng | 3 | 5 | 7 | 5.00 | 0.67 | 0.44 | Trung bình | 6 nhóm API: auth, users, documents, search, recommendations và admin. |
+| 4.1.1 | #14 | Đăng ký và đăng nhập | Thủy (Hưng hỗ trợ) | 3 | 4 | 5 | 4.00 | 0.33 | 0.11 | Thấp | 2 vai trò, cơ chế JWT và bcrypt. |
+| 4.1.2 | #15 | Quản lý thông tin cá nhân | Thủy | 1 | 2 | 3 | 2.00 | 0.33 | 0.11 | Thấp | Các trường hồ sơ cá nhân và 2 nhóm thông tin quan tâm. |
+| 4.1.3 | #16 | Quản lý tài khoản sinh viên | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | 0.11 | Thấp | 2 trạng thái tài khoản chính: hoạt động và khóa. |
+| 4.2.1 | #17 | Tải lên tài liệu | Hưng | 3 | 5 | 7 | 5.00 | 0.67 | 0.44 | Trung bình | 3 định dạng PDF, DOCX, PPTX và quy trình trích xuất nội dung. |
+| 4.2.2 | #18 | Phân loại theo môn học, chủ đề | Khải | 2 | 3 | 4 | 3.00 | 0.33 | 0.11 | Thấp | 3 trường lọc chính: course_id, topic_id và file_type. |
+| 4.2.3 | #19 | Xem, tải xuống, cập nhật và xóa tài liệu | Hưng | 4 | 6 | 8 | 6.00 | 0.67 | 0.44 | Trung bình | 4 thao tác chính: xem, tải xuống, cập nhật và xóa. |
+| 4.3.1 | #20 | Tìm kiếm bằng từ khóa | Hưng | 3 | 4 | 5 | 4.00 | 0.33 | 0.11 | Thấp | 2 phương thức truy vấn PostgreSQL FTS được xác định trong thiết kế. |
+| 4.3.2 | #21 | Tìm kiếm bằng câu hỏi tự nhiên | Hưng | 4 | 6 | 8 | 6.00 | 0.67 | 0.44 | Trung bình | Vector Embedding 384 chiều và chức năng lưu lịch sử tìm kiếm. |
+| 4.3.3 | #22 | Tìm tài liệu theo mức độ liên quan về ngữ nghĩa | Hưng | 6 | 10 | 14 | 10.00 | 1.33 | 1.78 | Cao | Top-K kết quả, ngưỡng tương đồng 0.25 và kết hợp điểm 0.7/0.3. |
+| 4.4.1 | #23 | Gợi ý theo môn học | Khải | 2 | 3 | 4 | 3.00 | 0.33 | 0.11 | Thấp | 1 tiêu chí chính: mức phù hợp giữa môn học và tài liệu. |
+| 4.4.2 | #24 | Gợi ý theo chủ đề quan tâm | Khải | 2 | 3 | 4 | 3.00 | 0.33 | 0.11 | Thấp | Đối chiếu chủ đề quan tâm với nhãn chủ đề của tài liệu. |
+| 4.4.3 | #25 | Gợi ý dựa trên lịch sử tìm kiếm | Khải | 4 | 6 | 8 | 6.00 | 0.67 | 0.44 | Trung bình | Lịch sử truy vấn trong 14 ngày và danh sách kết quả gợi ý Top-K. |
+| 4.5.1 | #26 | Quản lý tài khoản | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | 0.11 | Thấp | Các thao tác quản trị tài khoản và 2 trạng thái hoạt động. |
+| 4.5.2 | #27 | Kiểm duyệt tài liệu | Huyền | 2 | 3 | 4 | 3.00 | 0.33 | 0.11 | Thấp | 2 kết quả kiểm duyệt: phê duyệt hoặc từ chối. |
+| 4.5.3 | #28 | Quản lý danh mục tài liệu | Huyền | 3 | 4 | 5 | 4.00 | 0.33 | 0.11 | Thấp | 2 nhóm danh mục chính: môn học và chủ đề. |
+| 5.1 | #29 | Thu thập, chuẩn hóa và phân loại bộ tài liệu mẫu | Khải | 4 | 6 | 8 | 6.00 | 0.67 | 0.44 | Trung bình | 40–60 tài liệu, 4–5 môn học, dung lượng dưới 1 GB. |
+| 5.2 | #30 | Kiểm thử chức năng cho 5 nhóm chức năng hệ thống | Khải | 6 | 8 | 10 | 8.00 | 0.67 | 0.44 | Trung bình | 30–40 Test Case, 2 vai trò người dùng và 5 nhóm chức năng. |
+| 5.3 | #31 | Đánh giá hiệu quả tìm kiếm ngữ nghĩa và gợi ý tài liệu | Khải | 3 | 6 | 9 | 6.00 | 1.00 | 1.00 | Trung bình – Cao | 3 cấu hình tìm kiếm, 15–20 truy vấn, 2 mô hình Embedding và 4 chỉ số đánh giá. |
+| 5.4 | #32 | Khắc phục lỗi và lập báo cáo kiểm thử | Khải (Hưng hỗ trợ sửa lỗi) | 2 | 4 | 6 | 4.00 | 0.67 | 0.44 | Trung bình | 3 mức độ lỗi: Critical, Major, Minor và 5 trạng thái xử lý lỗi. |
+| 6.1 | #33 | Đóng gói và triển khai phiên bản MVP | Huyền (Hưng hỗ trợ) | 4 | 6 | 8 | 6.00 | 0.67 | 0.44 | Trung bình | 3 thành phần triển khai: Frontend, Backend và cơ sở dữ liệu. |
+| 6.2 | #34 | Hoàn thiện tài liệu kỹ thuật và hướng dẫn sử dụng | Huyền (Hưng hỗ trợ) | 3 | 4 | 5 | 4.00 | 0.33 | 0.11 | Thấp | 2 nhóm tài liệu: hướng dẫn kỹ thuật và hướng dẫn người dùng cho 2 vai trò. |
+| 6.3 | #35 | Chuẩn bị báo cáo tổng kết, slide và demo nghiệm thu | Huyền (cả 4 TV phối hợp) | 3 | 5 | 7 | 5.00 | 0.67 | 0.44 | Trung bình | 1 báo cáo tổng kết, 1 bộ slide và 1 kịch bản demo MVP. |
 
-### 2.3.2. Phân bổ công việc ẩn
+### 2.3.2. Sáu nhóm công việc ẩn
 
-Hai công việc ẩn được đưa vào để phản ánh các hoạt động cần thiết nhưng không được thể hiện thành gói WBS cấp 3 riêng.
+Các công việc ẩn được tách để nhận diện đầy đủ hoạt động cần thiết nhưng không tạo thêm Issue độc lập ngoài 34 Issues đã thống nhất.
 
-| Mã | Công việc ẩn | Thành viên | Giờ công phân bổ |
-| :---: | :--- | :--- | :---: |
-| HID-01 | Họp nhóm và đồng bộ GitHub Projects | Nguyễn Thanh Huyền | 2 |
-| HID-01 | Họp nhóm và đồng bộ GitHub Projects | Vũ Thu Thủy | 1 |
-| HID-01 | Họp nhóm và đồng bộ GitHub Projects | Trần Viết Hưng | 1 |
-| HID-01 | Họp nhóm và đồng bộ GitHub Projects | Bùi Đình Quang Khải | 1 |
-| HID-02 | Tích hợp hệ thống và sửa lỗi phát sinh | Nguyễn Thanh Huyền | 1 |
-| HID-02 | Tích hợp hệ thống và sửa lỗi phát sinh | Vũ Thu Thủy | 1 |
-| HID-02 | Tích hợp hệ thống và sửa lỗi phát sinh | Trần Viết Hưng | 2 |
-| HID-02 | Tích hợp hệ thống và sửa lỗi phát sinh | Bùi Đình Quang Khải | 1 |
-| **Tổng** | | | **10 giờ** |
+| Mã | Nhóm công việc ẩn | Người phối hợp | O | M | P | E (giờ) | Sigma | V (giờ²) | Cơ sở ước lượng |
+|---|---|---|---:|---:|---:|---:|---:|---:|---|
+| HID-01 | Họp nhóm định kỳ và quản lý rủi ro | Cả 4 thành viên | 1 | 2 | 3 | 2.00 | 0.33 | 0.11 | 4 buổi rà soát tiến độ và ghi nhận rủi ro. |
+| HID-02 | Thu thập, làm sạch và gán nhãn dữ liệu hỗ trợ | Khải, Thủy | 1 | 2 | 3 | 2.00 | 0.33 | 0.11 | Hỗ trợ kiểm tra metadata và nhãn của tập tài liệu mẫu; không tính trùng khối lượng thu thập chính trong Issue #29. |
+| HID-03 | Tích hợp các thành phần hệ thống | Hưng, Huyền | 1 | 2 | 2 | 1.83 | 0.17 | 0.03 | Phối hợp kết nối các module Frontend, Backend và CSDL; không tính trùng phần triển khai trong Issue #33. |
+| HID-04 | Kiểm tra tích hợp, sửa lỗi và hiệu chỉnh tài liệu | Khải, Hưng, Thủy | 1 | 2 | 2 | 1.83 | 0.17 | 0.03 | Rà soát lỗi tích hợp và hiệu chỉnh tài liệu phát sinh; không tính trùng bộ Test Case và báo cáo trong Issues #30–#32. |
+| HID-05 | Rà soát và hoàn thiện báo cáo nghiên cứu | Huyền, Thủy | 1 | 1 | 2 | 1.17 | 0.17 | 0.03 | Rà soát tính nhất quán giữa kết quả nghiên cứu và hồ sơ dự án; không tính trùng phần báo cáo tổng kết trong Issue #35. |
+| HID-06 | Chuẩn bị slide và kịch bản bảo vệ | Cả 4 thành viên | 1 | 1 | 2 | 1.17 | 0.17 | 0.03 | Rà soát nội dung trình bày, phân vai và kịch bản trả lời; không tính trùng bộ slide và demo trong Issue #35. |
+| **TỔNG CÔNG VIỆC ẨN** | **6 nhóm** | **Cả 4 thành viên** | **6** | **10** | **14** | **10.00** | **0.58** | **0.33** | **Đã nằm trong Baseline 180 giờ.** |
 
-Như vậy, tổng giờ công của hai công việc ẩn là 10 giờ, được phân bổ cho cả 4 thành viên và đã được tính trong tổng nỗ lực cơ bản của dự án.
+### 2.3.3. Tổng hợp bảng PERT
+
+| Nhóm công việc | Số lượng | O (giờ) | M (giờ) | P (giờ) | E (giờ) | Tổng V (giờ²) |
+|---|---:|---:|---:|---:|---:|---:|
+| 34 gói WBS có Issue | 34 | 113 | 170 | 227 | 170.00 | 13.00 |
+| 6 nhóm công việc ẩn | 6 | 6 | 10 | 14 | 10.00 | 0.33 |
+| **TỔNG BASELINE** | **40** | **119** | **180** | **241** | **180.00** | **13.33** |
+
+Độ lệch chuẩn tổng hợp của dự án:
+
+```text
+V_total = 13.3333 giờ²
+
+sigma_total = SQRT(13.3333)
+            ≈ 3.65 giờ
+```
 
 ---
 
-## 2.4. Tổng hợp ước lượng Bottom-Up theo giai đoạn WBS cấp 2
+## 2.4. Tổng hợp ước lượng Bottom-Up theo WBS cấp 2
 
-| Giai đoạn | Số gói công việc | Giờ công kỳ vọng E | Tổng sigma (`SQRT(SUM(sigma^2))`) | Tỷ trọng (%) | Nhận xét rủi ro |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| 1.0 Khởi tạo và Quản lý dự án | 4 | 16.00 | 0.88 | 8.89% | Rủi ro thấp; đã hoàn tất bộ hồ sơ phạm vi. |
-| 2.0 Nghiên cứu và Phân tích yêu cầu | 4 | 32.00 | 1.76 | 17.78% | Bất định tập trung ở `WBS 2.2` (`sigma = 1.33` – nghiên cứu NLP/Embedding). |
-| 3.0 Thiết kế hệ thống và Dữ liệu | 4 | 17.00 | 1.05 | 9.44% | Rủi ro vừa; cần chốt sớm thiết kế lưu trữ vector (`WBS 3.2`). |
-| 4.0 Phát triển hệ thống | 15 | 66.00 | 2.16 | 36.67% | Bất định cao nhất ở `WBS 4.3.3` (`sigma = 1.33` – xếp hạng ngữ nghĩa). |
-| 5.0 Dữ liệu thử nghiệm, Kiểm thử và Đánh giá | 4 | 24.00 | 1.53 | 13.33% | Lưu ý `WBS 5.3` (`sigma = 1.00`) khi đánh giá chất lượng tìm kiếm & gợi ý. |
-| 6.0 Triển khai MVP và Bàn giao | 3 | 15.00 | 1.00 | 8.33% | Rủi ro vừa; phụ thuộc tiến độ tích hợp từ Giai đoạn 4 và 5. |
-| Công việc ẩn HID-01 và HID-02 | 2 | 10.00 | 0.94 | 5.56% | Dự phòng họp điều phối tuần và xử lý lỗi tích hợp liên module. |
-| **TỔNG NỖ LỰC CƠ BẢN (Base Demand)** | **36** | **180.00** | **3.73** | **100%** | **Tính theo giả định độc lập rủi ro giữa các gói công việc.** |
+### 2.4.1. Tổng hợp theo giai đoạn
 
-*Ghi chú công thức tổng hợp:* Giá trị `Tổng sigma` cho từng giai đoạn và toàn dự án áp dụng thống nhất công thức `SQRT(SUM(sigma_i^2))` dựa trên giả định các rủi ro kỹ thuật/tiến độ giữa các gói công việc là độc lập với nhau.
+| Giai đoạn | Số gói | O | M | P | E (giờ) | Tổng V (giờ²) | Sigma tổng hợp (giờ) | Tỷ trọng E |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1.0 Khởi tạo và quản lý dự án | 4 | 11 | 16 | 21 | 16.00 | 0.78 | 0.88 | 8.89% |
+| 2.0 Nghiên cứu và phân tích yêu cầu | 4 | 22 | 32 | 42 | 32.00 | 3.11 | 1.76 | 17.78% |
+| 3.0 Thiết kế hệ thống và dữ liệu | 4 | 11 | 17 | 23 | 17.00 | 1.11 | 1.05 | 9.44% |
+| 4.0 Phát triển hệ thống | 15 | 44 | 66 | 88 | 66.00 | 4.67 | 2.16 | 36.67% |
+| 5.0 Dữ liệu, kiểm thử và đánh giá | 4 | 15 | 24 | 33 | 24.00 | 2.33 | 1.53 | 13.33% |
+| 6.0 Triển khai MVP và bàn giao | 3 | 10 | 15 | 20 | 15.00 | 1.00 | 1.00 | 8.33% |
+| Công việc ẩn | 6 | 6 | 10 | 14 | 10.00 | 0.33 | 0.58 | 5.56% |
+| **TỔNG** | **40** | **119** | **180** | **241** | **180.00** | **13.33** | **3.65** | **100%** |
 
-### 2.4.1. Quỹ dự phòng rủi ro
-
-Nhóm trích lập quỹ dự phòng rủi ro bằng 15% tổng nỗ lực cơ bản để xử lý các tình huống phát sinh trong quá trình nghiên cứu, phát triển và kiểm thử.
+Công thức tổng hợp:
 
 ```text
-Contingency Reserve = Base Demand × 15%
+E_giai_doan = SUM(E_i)
 
-                       = 180 × 15%
+V_giai_doan = SUM(V_i)
 
-                       = 27 giờ
+Sigma_giai_doan = SQRT(V_giai_doan)
 ```
 
-Tổng nỗ lực dự kiến:
+### 2.4.2. Quỹ dự phòng rủi ro
+
+Nhóm lựa chọn tỷ lệ dự phòng 15% trên tổng nỗ lực cơ bản. Mức này nằm trong khoảng 10–20% theo yêu cầu lập kế hoạch, nhằm xử lý rủi ro kỹ thuật, tích hợp, chất lượng dữ liệu và điều chỉnh trong quá trình thực hiện.
 
 ```text
-Total Demand = Base Demand + Contingency Reserve
+Contingency Reserve = 180 × 15%
+                    = 27 giờ
 
-             = 180 + 27
-
-             = 207 giờ
+Total Plan = 180 + 27
+           = 207 giờ
 ```
 
 | Hạng mục | Giờ công |
-| :--- | :---: |
-| Tổng nỗ lực cơ bản (Base Demand) | 180 |
-| Quỹ dự phòng rủi ro (15%) | 27 |
-| **Tổng nỗ lực dự kiến (Total Demand)** | **207** |
+|---|---:|
+| Baseline (E_total) | 180 |
+| Contingency Reserve (15%) | 27 |
+| **Total Plan** | **207** |
 
-Quỹ dự phòng được quản lý riêng, không phân bổ trước vào giờ công cơ bản của từng thành viên. Việc sử dụng quỹ cần được nhóm trưởng theo dõi và ghi nhận khi có rủi ro thực tế.
+Quỹ dự phòng được quản lý riêng, không cộng trước vào E của từng Issue và không tính vào tổng giờ công cơ bản của từng thành viên.
 
-### 2.4.2. Đối chiếu nỗ lực ước lượng với quỹ giờ khả dụng
+### 2.4.3. Đối chiếu với quỹ giờ khả dụng
 
-Căn cứ vào thời gian khả dụng đã được các thành viên xác nhận, nhóm tiến hành đối chiếu tổng nỗ lực công việc với năng lực thực hiện trong thời gian dự án.
-
-Quỹ giờ khả dụng được xác định như sau:
-
-```text
-Quỹ giờ khả dụng mỗi thành viên
-= 19 × (34 / 7) × 0.75
-≈ 69.21 giờ
-
-Tổng quỹ giờ khả dụng toàn nhóm
-= 69.21 × 4
-≈ 276.86 giờ
-```
-
-Bảng phân bổ nỗ lực cơ bản theo thành viên:
-
-| Thành viên | Vai trò | Nỗ lực cơ bản (giờ) | Quỹ giờ khả dụng (giờ) | Mức sử dụng năng lực |
-| :--- | :--- | :---: | :---: | :---: |
+| Thành viên | Vai trò | Nỗ lực cơ bản | Available Hours | Utilization |
+|---|---|---:|---:|---:|
 | Nguyễn Thanh Huyền | PM / Admin Dev | 48 | 69.21 | 69.35% |
 | Vũ Thu Thủy | BA / UI Wireframe | 43 | 69.21 | 62.13% |
 | Trần Viết Hưng | Technical Developer | 48 | 69.21 | 69.35% |
 | Bùi Đình Quang Khải | Data & Testing | 41 | 69.21 | 59.24% |
 | **Tổng** | **04 thành viên** | **180** | **276.86** | **65.02%** |
 
-Công thức xác định mức sử dụng năng lực:
+Công thức:
 
 ```text
-Mức sử dụng năng lực
-= Nỗ lực cơ bản / Quỹ giờ khả dụng × 100%
+Utilization = Demand / Available Hours × 100%
 ```
 
-Đối với toàn dự án:
+Đánh giá:
 
-```text
-Mức sử dụng theo nỗ lực cơ bản
-= 180 / 276.86 × 100%
-≈ 65.02%
-
-Mức sử dụng khi tính cả dự phòng
-= 207 / 276.86 × 100%
-≈ 74.77%
-```
-
-**Đánh giá:**
-
-- Tổng nỗ lực cơ bản 180 giờ thấp hơn tổng quỹ giờ khả dụng khoảng 276.86 giờ.
-- Khi tính cả 27 giờ dự phòng, tổng nhu cầu là 207 giờ, vẫn nằm trong năng lực khả dụng của nhóm.
-- Không thành viên nào có khối lượng công việc cơ bản vượt quá quỹ giờ khả dụng đã xác nhận.
-- Huyền và Hưng có khối lượng công việc cơ bản cao nhất, cùng 48 giờ; cần theo dõi tiến độ để tránh tập trung quá nhiều công việc vào hai thành viên này.
-- Khải có 41 giờ công cơ bản, trong đó cần cân đối thời gian cho các công việc dữ liệu, kiểm thử và hỗ trợ tích hợp.
-- Phần năng lực chưa sử dụng không được xem là giờ công đã cam kết. Nhóm có thể sử dụng khi cần điều chỉnh tiến độ hoặc xử lý rủi ro phát sinh.
-
-Như vậy, xét trên tổng quỹ giờ và mức phân bổ hiện tại, kế hoạch có tính khả thi về nguồn lực nhân sự.
+- Tổng Baseline 180 giờ thấp hơn Capacity 276.86 giờ.
+- Khi tính cả dự phòng, Total Plan là 207 giờ.
+- Năng lực còn lại sau khi tính dự phòng là 69.86 giờ.
+- Không thành viên nào có nhu cầu cơ bản vượt quỹ giờ khả dụng.
+- Huyền và Hưng có nhu cầu cơ bản cao nhất, cùng 48 giờ.
+- Khải có 41 giờ và cần dành thời gian phù hợp cho dữ liệu, kiểm thử và hỗ trợ tích hợp.
 
 ---
 
-## 2.5. Ước lượng tài nguyên phi nhân sự và dự toán ngân sách
+## 2.5. Phân tích khoảng tin cậy và mức độ bất định
 
-### 2.5.1. Ước lượng tài nguyên phi nhân sự
+### 2.5.1. Khoảng tin cậy của tổng nỗ lực
 
-| Nhóm RBS | Hạng mục tài nguyên | Định mức ước lượng | Đơn vị | Chi phí thực tế | Nguồn cung cấp / Dự phòng |
-| :--- | :--- | :--- | :--- | :---: | :--- |
-| Hạ tầng, thiết bị | Máy tính cá nhân | 04 máy, RAM 8–16 GB | Máy | 0 VNĐ | Thiết bị sẵn có của thành viên |
-| Hạ tầng, thiết bị | GPU Cloud xử lý Embedding | Dự kiến 0–8 giờ khi cần | Giờ GPU | 0 VNĐ | Google Colab hoặc Kaggle Free Tier |
-| Phần mềm, công cụ | Công cụ quản lý và thiết kế | GitHub, GitHub Projects, VS Code, Draw.io | Tài khoản | 0 VNĐ | Phiên bản miễn phí |
-| Phần mềm, công cụ | Framework và thư viện | ReactJS, FastAPI, PostgreSQL/MySQL, Sentence-Transformers | Bộ công cụ | 0 VNĐ | Công nghệ mã nguồn mở |
-| Dữ liệu | Bộ tài liệu học tập mẫu | Khoảng 40–60 tệp PDF/DOCX/PPTX, dưới 1 GB | Tệp/GB | 0 VNĐ | Tài liệu học tập được phép sử dụng và dữ liệu mẫu do nhóm chuẩn bị |
+Căn cứ:
 
-**Đánh giá tính khả thi:**
+```text
+E_total = 180 giờ
 
-- Các thành viên đã có máy tính cá nhân phục vụ phát triển và kiểm thử.
-- Nhóm ưu tiên công nghệ mã nguồn mở để hạn chế chi phí bản quyền.
-- Có thể sử dụng tài nguyên GPU miễn phí khi cần thử nghiệm Embedding.
-- Dữ liệu mẫu được giới hạn ở quy mô MVP, tránh phát sinh chi phí lưu trữ lớn.
-- Nếu dịch vụ miễn phí hết hạn mức, nhóm ưu tiên xử lý trên máy cá nhân hoặc giảm quy mô thử nghiệm thay vì sử dụng dịch vụ trả phí ngoài kế hoạch.
+Sigma_total = 3.65 giờ
+```
 
-### 2.5.2. Dự toán chi phí nhân công quy đổi giả định
+Giả định tổng nỗ lực có phân phối xấp xỉ chuẩn và các rủi ro giữa các gói công việc độc lập.
 
-Để phản ánh giá trị nguồn lực lao động, nhóm sử dụng đơn giá nhân công giả định theo vai trò. Đây là chi phí quy đổi phục vụ lập dự toán, không phải khoản tiền nhóm phải thanh toán thực tế.
+| Mức tin cậy | Công thức | Khoảng ước lượng |
+|---|---|---:|
+| 68.26% | E ± 1σ | 176.35 – 183.65 giờ |
+| 95.45% | E ± 2σ | 172.70 – 187.30 giờ |
+| 99.73% | E ± 3σ | 169.05 – 190.95 giờ |
 
-| Thành viên | Vai trò | Giờ công cơ bản | Đơn giá giả định (VNĐ/giờ) | Thành tiền giả định (VNĐ) |
-| :--- | :--- | :---: | :---: | :---: |
+### 2.5.2. So sánh với năng lực khả dụng
+
+| Chỉ tiêu | Giờ |
+|---|---:|
+| E_total | 180 |
+| Khoảng trên 68.26% | 183.65 |
+| Khoảng trên 95.45% | 187.30 |
+| Khoảng trên 99.73% | 190.95 |
+| Total Plan gồm dự phòng | 207 |
+| Group Capacity | 276.86 |
+
+Ngay cả cận trên của khoảng 99.73% cũng thấp hơn tổng quỹ giờ khả dụng của nhóm. Tuy nhiên, đây là đánh giá theo mô hình ước lượng và giả định độc lập rủi ro, không phải cam kết chắc chắn về thời gian hoàn thành.
+
+### 2.5.3. Đánh giá rủi ro cao
+
+| WBS | Issue | P − O | Sigma | Nguyên nhân | Biện pháp kiểm soát |
+|---|---:|---:|---:|---|---|
+| 2.2 | #7 | 8 giờ | 1.33 | Nghiên cứu NLP, lựa chọn mô hình Embedding và phương án lưu trữ vector có độ bất định kỹ thuật. | Chốt sớm mô hình thử nghiệm, giới hạn phạm vi so sánh và ghi nhận kết quả theo từng tiêu chí. |
+| 4.3.3 | #22 | 8 giờ | 1.33 | Chất lượng xếp hạng ngữ nghĩa phụ thuộc dữ liệu, tham số và mức độ phù hợp của truy vấn. | Kiểm tra tập truy vấn mẫu, cố định tiêu chí đánh giá và thử nghiệm ngưỡng tương đồng trước khi tích hợp. |
+
+WBS 5.3 có sigma = 1.00, được xếp mức trung bình – cao. Nhóm cần theo dõi kết quả đánh giá, nhưng chưa vượt ngưỡng sigma > 1.00 để đưa vào nhóm rủi ro cao.
+
+---
+
+## 2.6. Ước lượng tài nguyên phi nhân sự và dự toán ngân sách
+
+### 2.6.1. Tài nguyên phi nhân sự
+
+| Nhóm tài nguyên | Hạng mục | Định mức | Chi phí | Nguồn cung cấp |
+|---|---|---|---:|---|
+| Thiết bị | Máy tính cá nhân | 04 máy, RAM dự kiến 8–16 GB | 0 VNĐ | Thiết bị thành viên |
+| Tính toán | GPU Cloud | Dự kiến 0–8 giờ khi cần | 0 VNĐ | Google Colab/Kaggle Free Tier |
+| Công cụ | GitHub, GitHub Projects, VS Code, Draw.io | Theo nhu cầu nhóm | 0 VNĐ | Phiên bản miễn phí |
+| Framework | ReactJS, FastAPI, PostgreSQL và thư viện mã nguồn mở | Theo phạm vi MVP | 0 VNĐ | Cộng đồng mã nguồn mở |
+| Dữ liệu | Tập tài liệu mẫu | 40–60 tệp, dưới 1 GB | 0 VNĐ | Nguồn được phép sử dụng |
+
+Nhóm ưu tiên công nghệ mã nguồn mở và tài nguyên miễn phí. Nếu hết hạn mức dịch vụ miễn phí, nhóm ưu tiên chạy thử trên máy cá nhân hoặc giảm quy mô thử nghiệm.
+
+### 2.6.2. Chi phí nhân công quy đổi giả định
+
+Đơn giá dưới đây chỉ phục vụ lập dự toán, không phải khoản tiền thực chi.
+
+| Thành viên | Vai trò | Giờ công | Đơn giá giả định (VNĐ/giờ) | Thành tiền (VNĐ) |
+|---|---|---:|---:|---:|
 | Nguyễn Thanh Huyền | PM / Admin Dev | 48 | 60.000 | 2.880.000 |
 | Vũ Thu Thủy | BA / UI Wireframe | 43 | 60.000 | 2.580.000 |
 | Trần Viết Hưng | Technical Developer | 48 | 70.000 | 3.360.000 |
 | Bùi Đình Quang Khải | Data & Testing | 41 | 60.000 | 2.460.000 |
-| **Tổng chi phí nhân công cơ bản** | | **180** | | **11.280.000** |
+| **Tổng** | | **180** | | **11.280.000** |
 
-### 2.5.3. Tổng hợp ngân sách dự kiến
+### 2.6.3. Tổng hợp ngân sách
 
-| Hạng mục chi phí | Cơ sở tính toán | Thành tiền giả định (VNĐ) | Thực chi (VNĐ) |
-| :--- | :--- | :---: | :---: |
-| Nhân công cơ bản | 180 giờ công | 11.280.000 | 0 |
-| Hạ tầng, thiết bị | Thiết bị cá nhân sẵn có | 0 | 0 |
-| Phần mềm, công cụ | Công cụ và framework miễn phí | 0 | 0 |
-| Dữ liệu thử nghiệm | Dữ liệu mẫu được phép sử dụng | 0 | 0 |
-| Dự phòng rủi ro | 15% × 11.280.000 | 1.692.000 | 0 |
-| **TỔNG DỰ TOÁN** | | **12.972.000** | **0** |
+| Hạng mục | Cơ sở tính | Thành tiền giả định | Thực chi |
+|---|---|---:|---:|
+| Nhân công cơ bản | 180 giờ | 11.280.000 VNĐ | 0 VNĐ |
+| Thiết bị | Thiết bị sẵn có | 0 VNĐ | 0 VNĐ |
+| Công cụ và phần mềm | Phiên bản miễn phí | 0 VNĐ | 0 VNĐ |
+| Dữ liệu | Nguồn được phép sử dụng | 0 VNĐ | 0 VNĐ |
+| Dự phòng nhân công | 15% × 11.280.000 | 1.692.000 VNĐ | 0 VNĐ |
+| **Tổng dự toán quy đổi** | | **12.972.000 VNĐ** | **0 VNĐ** |
 
-**Lưu ý:** Chi phí nhân công và dự phòng là giá trị quy đổi giả định. Ngân sách tiền mặt thực tế của dự án dự kiến bằng 0 VNĐ do sử dụng thiết bị sẵn có, công cụ miễn phí và nguồn dữ liệu phù hợp.
+Ngân sách tiền mặt trực tiếp dự kiến bằng 0 VNĐ. Chi phí nhân công và dự phòng là giá trị quy đổi giả định để phục vụ lập kế hoạch.
 
 ---
 
-## 2.6. Kết luận
+## 2.7. Đồng bộ với GitHub Projects và kiểm soát thay đổi
 
-Bảng ước lượng nguồn lực PERT đã bao phủ đầy đủ 34 gói công việc WBS cấp 3 và 02 công việc ẩn, bảo đảm các hạng mục cần thiết của dự án đều được xem xét trong quá trình lập kế hoạch.
+### 2.7.1. Nguyên tắc đồng bộ
 
-Tổng nỗ lực cơ bản của dự án là **180 giờ công**. Sau khi bổ sung quỹ dự phòng rủi ro 15%, tương đương 27 giờ, tổng nỗ lực dự kiến là **207 giờ**.
+- 34 gói WBS phải tiếp tục ánh xạ một-một với Issues #2–#35.
+- Giá trị Estimate được đối chiếu với E của từng gói.
+- Người phụ trách chính được đối chiếu với bảng ánh xạ sau cân bằng.
+- Ngày Start Date và Target Date giữ theo kế hoạch 30/11/2026 – 02/01/2027.
+- Sáu nhóm công việc ẩn được tính trong Baseline nhưng không tự ý tạo thêm Issues hoặc làm thay đổi số lượng 34 Issues khi chưa được nhóm trưởng phê duyệt.
 
-Với thời gian thực hiện từ ngày 30/11/2026 đến ngày 02/01/2027, mỗi thành viên có khoảng 19 giờ/tuần và Focus Factor 0.75, quỹ giờ khả dụng ước tính của mỗi thành viên là **69.21 giờ**, tương ứng tổng năng lực toàn nhóm khoảng **276.86 giờ**.
+### 2.7.2. Checklist đồng bộ
 
-Mức sử dụng năng lực của nhóm đạt khoảng **65.02%** đối với nỗ lực cơ bản và **74.77%** khi tính cả quỹ dự phòng. Các thành viên đều có quỹ giờ khả dụng lớn hơn khối lượng công việc cơ bản được phân bổ.
+| Nội dung | Yêu cầu kiểm tra |
+|---|---|
+| C13 – Estimate | Giá trị trên GitHub Projects khớp E đã thống nhất, có quy tắc làm tròn rõ ràng. |
+| Người phụ trách | Khớp bảng ánh xạ WBS – Issues sau cân bằng. |
+| Ngày bắt đầu | Không sớm hơn 30/11/2026. |
+| Ngày kết thúc | Không muộn hơn 02/01/2027. |
+| Tổng Baseline | 180 giờ. |
+| Quỹ dự phòng | 27 giờ, được theo dõi riêng. |
+| Tổng kế hoạch | 207 giờ. |
 
-Do đó, kế hoạch ước lượng được đánh giá là **khả thi về mặt năng lực nguồn lực nhân sự**. Tuy nhiên, nhóm vẫn cần theo dõi tiến độ thực tế, đặc biệt đối với các công việc có độ bất định cao như nghiên cứu NLP, Embedding, tìm kiếm ngữ nghĩa và tích hợp hệ thống.
+### 2.7.3. Kiểm soát thay đổi
 
-Kết quả ước lượng PERT là căn cứ đầu vào cho tài liệu `03_danh_gia_va_can_bang_nguon_luc.md`, đồng thời được sử dụng để cập nhật trường Estimate, thời hạn và theo dõi tải công việc trên GitHub Projects.
+Mọi thay đổi về phạm vi, người phụ trách, O/M/P, Estimate hoặc thời hạn phải được nhóm trưởng xem xét trước khi cập nhật đồng thời vào tài liệu PERT, bảng cân bằng nguồn lực và GitHub Projects.
+
+---
+
+## 2.8. Kết luận
+
+Bảng ước lượng PERT bao phủ 34 gói công việc WBS được ánh xạ với GitHub Issues #2–#35 và 06 nhóm công việc ẩn cần thiết cho quá trình thực hiện dự án.
+
+Tổng nỗ lực cơ bản là **180 giờ**, gồm 170 giờ của 34 gói WBS và 10 giờ của các nhóm công việc ẩn. Tổng phương sai là **13.33 giờ²**, độ lệch chuẩn tổng hợp xấp xỉ **3.65 giờ**.
+
+Nhóm lựa chọn quỹ dự phòng 15%, tương ứng 27 giờ. Tổng nỗ lực dự kiến sau dự phòng là **207 giờ**, thấp hơn tổng quỹ giờ khả dụng 276.86 giờ.
+
+Phân bổ cơ bản sau cân bằng:
+
+- Nguyễn Thanh Huyền: 48 giờ.
+- Vũ Thu Thủy: 43 giờ.
+- Trần Viết Hưng: 48 giờ.
+- Bùi Đình Quang Khải: 41 giờ.
+
+Các gói công việc có độ bất định cao tập trung ở nghiên cứu NLP/Embedding (WBS 2.2) và tìm kiếm ngữ nghĩa (WBS 4.3.3). Nhóm cần theo dõi sát hai gói này, đồng thời kiểm soát chất lượng dữ liệu và quá trình tích hợp hệ thống.
+
+Kết quả ước lượng được sử dụng làm căn cứ cho tài liệu đánh giá và cân bằng nguồn lực, đồng thời là cơ sở đối chiếu Estimate và tiến độ trên GitHub Projects. Nhóm tiếp tục theo dõi thực tế, kiểm soát phạm vi và chỉ sử dụng quỹ dự phòng khi có rủi ro phát sinh được ghi nhận.
