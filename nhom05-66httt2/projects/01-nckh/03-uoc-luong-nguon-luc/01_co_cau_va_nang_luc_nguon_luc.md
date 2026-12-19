@@ -58,8 +58,8 @@ RBS 0.0: NGUỒN LỰC DỰ ÁN NCKH (NHÓM 05 – 66HTTT2)
 **Bảng tổng hợp chi tiết 04 nhóm nguồn lực RBS và đơn vị đo chuẩn hóa:**
 
 | Nhóm RBS | Thành phần nguồn lực | Số lượng / Quy mô | Đơn vị đo chuẩn | Vai trò trong dự án |
-| :--- | :--- | :--- | :---: | :--- |
-| **1. Nhân lực** | 04 thành viên kiêm nhiệm (`PM`, `BA`, `Dev`, `Data/QA`) | `276.86` giờ khả dụng toàn nhóm | `person-hours` | Thực hiện các gói công việc WBS (`1.0–6.0`) và công việc hỗ trợ |
+| :--- | :--- | :---: | :---: | :--- |
+| **1. Nhân lực** | 04 thành viên kiêm nhiệm (`PM`, `BA`, `Dev`, `Data/QA`) | `400,00` giờ khả dụng toàn nhóm | `person-hours` | Thực hiện các gói công việc WBS (`1.0–6.0`) và công việc hỗ trợ |
 | **2. Hạ tầng tính toán** | Máy tính cá nhân của 04 thành viên và tài nguyên Cloud miễn phí dự phòng | 04 máy tính cá nhân; cấu hình chi tiết theo thiết bị thực tế | `cấu hình / giờ / GB RAM` | Phát triển Backend/Frontend, chạy mô hình Embedding và demo MVP |
 | **3. Phần mềm & Dữ liệu** | Công cụ quản lý, framework mã nguồn mở, mô hình Embedding và bộ tài liệu mẫu | 04 thành viên tham gia; bộ dữ liệu mục tiêu 40–60 tệp, dưới 1 GB | `tài khoản / bộ mẫu / GB` | Thiết kế, lập trình các nhóm chức năng và kiểm thử tìm kiếm ngữ nghĩa, gợi ý |
 | **4. Ngân sách & Dự phòng** | Ngân sách trực tiếp dự kiến `0 VNĐ` và quỹ dự phòng `15%` | `0 VNĐ` trực tiếp / `27,0 giờ` dự phòng | `VNĐ` / `person-hours` | Đảm bảo tính khả thi tài chính và bù đắp rủi ro kỹ thuật, tiến độ |
@@ -100,7 +100,7 @@ Năng lực của từng thành viên được đánh giá theo thang điểm 1�
 ### 1.3.1. Công thức và tham số tính toán
 
 - **Khung thời gian thực hiện:** `30/11/2026 – 02/01/2027`, tương đương `34 ngày` nếu tính cả ngày bắt đầu và ngày kết thúc, khoảng `4,86 tuần`.
-- **Số giờ rảnh mỗi tuần:** Cả 04 thành viên đã xác nhận có khả năng dành khoảng `19 giờ/tuần` cho dự án, sau khi cân đối lịch học và các công việc cá nhân.
+- **Số giờ rảnh mỗi tuần:** Cả 04 thành viên đã thống nhất phương án phân bổ khoảng `27,45 giờ/tuần/người` cho dự án trong thời gian thực hiện, sau khi cân đối lịch học và các công việc cá nhân.
 - **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng thống nhất `0,75`, phản ánh thời gian hao hụt do chuyển đổi giữa các môn học, họp trao đổi, thiết lập môi trường và xử lý gián đoạn.
 - **Công thức tính quỹ giờ khả dụng:**
 
@@ -112,28 +112,32 @@ Tổng giờ thô (Gross Hours)
 
 Quỹ giờ khả dụng (Available Hours)
     = Gross Hours × Focus Factor (0,75)
+
+Tổng quỹ giờ khả dụng của nhóm
+    = Quỹ giờ khả dụng mỗi thành viên × 4
 ```
 
 ### 1.3.2. Bảng quỹ giờ khả dụng của từng thành viên
 
-Căn cứ xác nhận của cả 04 thành viên, mỗi người có khoảng 19 giờ rảnh mỗi tuần. Quỹ giờ được tính theo thời gian thực hiện 34 ngày và hệ số hiệu suất 0,75.
+Căn cứ phương án thời gian mới đã được cả 04 thành viên thống nhất, mỗi người dự kiến dành khoảng 27,45 giờ mỗi tuần cho dự án. Quỹ giờ được tính theo thời gian thực hiện 34 ngày và hệ số hiệu suất 0,75.
 
 | STT | Thành viên | Vai trò chính | Số giờ rảnh/tuần | Tổng giờ thô (`Gross Hours`) | `Focus Factor` | Quỹ giờ khả dụng (`Available Hours`) | Ghi chú lịch bận |
 | :-: | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | **Nguyễn Thanh Huyền** | PM / Admin Dev | `19,0 giờ` | `92.29 giờ` | `0,75` | **`69.21 giờ`** | Đã cân đối lịch học chính khóa và lịch kiểm tra, thi học phần |
-| 2 | **Vũ Thu Thủy** | BA / UI Wireframe | `19,0 giờ` | `92.29 giờ` | `0,75` | **`69.21 giờ`** | Đã cân đối lịch học, bài tập lớn và lịch ôn thi |
-| 3 | **Trần Viết Hưng** | Technical Dev | `19,0 giờ` | `92.29 giờ` | `0,75` | **`69.21 giờ`** | Đã cân đối lịch học chính khóa và lịch thi học phần |
-| 4 | **Bùi Đình Quang Khải** | Data & QA | `19,0 giờ` | `92.29 giờ` | `0,75` | **`69.21 giờ`** | Đã cân đối lịch học lớp `64KTPM5`, lịch làm đồ án/thi cuối kỳ và thời gian di chuyển |
-| | **Tổng toàn nhóm** | **04 thành viên** | **`76,0 giờ/tuần`** | **`369.14 giờ`** | **`0,75`** | **`276.86 giờ`** | **Số giờ rảnh đã được các thành viên xác nhận** |
+| 1 | **Nguyễn Thanh Huyền** | PM / Admin Dev | `27,45 giờ` | `133,33 giờ` | `0,75` | **`100,00 giờ`** | Đã cân đối lịch học chính khóa và lịch kiểm tra, thi học phần |
+| 2 | **Vũ Thu Thủy** | BA / UI Wireframe | `27,45 giờ` | `133,33 giờ` | `0,75` | **`100,00 giờ`** | Đã cân đối lịch học, bài tập lớn và lịch ôn thi |
+| 3 | **Trần Viết Hưng** | Technical Dev | `27,45 giờ` | `133,33 giờ` | `0,75` | **`100,00 giờ`** | Đã cân đối lịch học chính khóa và lịch thi học phần |
+| 4 | **Bùi Đình Quang Khải** | Data & QA | `27,45 giờ` | `133,33 giờ` | `0,75` | **`100,00 giờ`** | Đã cân đối lịch học lớp `64KTPM5`, lịch làm đồ án/thi cuối kỳ và thời gian di chuyển |
+| | **Tổng toàn nhóm** | **04 thành viên** | **`109,80 giờ/tuần`** | **`533,31 giờ`** | **`0,75`** | **`400,00 giờ`** | **Quỹ thời gian theo phương án nhóm đã thống nhất** |
 
-*Lưu ý: Các giá trị được làm tròn đến hai chữ số thập phân. Tổng nhóm được tính từ số liệu chưa làm tròn nên có thể chênh lệch nhỏ so với tổng các giá trị đã làm tròn của từng thành viên.*
+*Lưu ý: Các giá trị được làm tròn đến hai chữ số thập phân. Mức 27,45 giờ/tuần/người là số liệu quy đổi gần đúng để đạt mục tiêu khoảng 400 giờ khả dụng toàn nhóm trong 34 ngày. Tổng quỹ giờ được tính từ số liệu chưa làm tròn.*
 
 **Nhận xét:**
 
-- Tổng quỹ giờ khả dụng của nhóm là khoảng `276.86 person-hours`.
-- Quỹ giờ đã áp dụng Focus Factor 0,75, không giả định các thành viên sử dụng 100% thời gian rảnh để làm dự án.
-- Đây là năng lực nguồn lực dự kiến theo lịch đã xác nhận; trong quá trình triển khai, nhóm vẫn cần theo dõi giờ thực tế để điều chỉnh nếu có thay đổi.
-- Quỹ giờ khả dụng là căn cứ để đánh giá mức độ phù hợp của khối lượng công việc trong File 02 và File 03.
+- Tổng quỹ giờ khả dụng theo phương án mới của nhóm là khoảng `400,00 person-hours`.
+- Mỗi thành viên có khoảng `100,00 giờ` khả dụng trong thời gian thực hiện dự án.
+- Quỹ giờ đã áp dụng Focus Factor `0,75`, không giả định các thành viên sử dụng 100% thời gian rảnh để làm dự án.
+- Đây là năng lực nguồn lực theo phương án thời gian đã được các thành viên thống nhất; trong quá trình triển khai, nhóm vẫn cần theo dõi giờ thực tế để điều chỉnh nếu có thay đổi.
+- Quỹ giờ khả dụng là căn cứ để đối chiếu với tổng khối lượng công việc trong File 02 và File 03. Việc tăng năng lực khả dụng không đồng nghĩa với việc tự động tăng tổng khối lượng công việc PERT.
 
 ---
 
@@ -141,17 +145,22 @@ Căn cứ xác nhận của cả 04 thành viên, mỗi người có khoảng 19
 
 ### 1.4.1. Phần cứng và môi trường phát triển cá nhân
 
-Nhóm sử dụng máy tính cá nhân của các thành viên để thực hiện công việc. Cấu hình chi tiết được ghi nhận theo thiết bị thực tế của từng người.
+Nhóm sử dụng máy tính cá nhân của các thành viên để thực hiện công việc. Cấu hình chi tiết được ghi nhận theo kết quả kiểm tra thực tế. Đối với thành viên chưa cung cấp thông tin cấu hình, nhóm ghi nhận trạng thái chưa kiểm kê và không tự giả định cấu hình thiết bị.
 
-| Thành viên | Thiết bị | Cấu hình | Hệ điều hành | Khả năng đáp ứng |
-| :--- | :--- | :--- | :--- | :--- |
-| Nguyễn Thanh Huyền | Máy tính cá nhân | CPU, RAM và dung lượng SSD theo thiết bị thực tế | Windows 10/11 | Soạn thảo tài liệu, quản lý GitHub Projects, kiểm tra và chạy thử MVP |
-| Vũ Thu Thủy | Máy tính cá nhân | CPU, RAM và dung lượng SSD theo thiết bị thực tế | Windows 10/11 | Phân tích tài liệu, thiết kế sơ đồ, UI Wireframe và kiểm thử luồng MVP |
-| Trần Viết Hưng | Máy tính cá nhân | CPU, RAM và dung lượng SSD theo thiết bị thực tế | Windows 10/11 | Lập trình Frontend, Backend, cơ sở dữ liệu và thử nghiệm mô hình Embedding |
-| Bùi Đình Quang Khải | Máy tính cá nhân | CPU, RAM và dung lượng SSD theo thiết bị thực tế | Windows 10/11 | Chuẩn hóa dữ liệu, chạy thử thuật toán gợi ý và thực hiện Test Case |
+### Cấu hình thiết bị máy tính cá nhân
 
-- **Tài nguyên tính toán dự phòng (Cloud Free Tier):** Nhóm có thể sử dụng Google Colab hoặc Kaggle Notebooks phiên bản miễn phí khi cần thử nghiệm mô hình Embedding hoặc xử lý dữ liệu vượt quá khả năng tính toán của máy cá nhân.
-- **Giới hạn:** Việc sử dụng tài nguyên miễn phí phụ thuộc vào chính sách và hạn mức của từng nền tảng tại thời điểm triển khai.
+| Thành viên | CPU | RAM | GPU | Ổ cứng | Trạng thái |
+|---|---|---:|---|---|---|
+| Nguyễn Thanh Huyền | Intel Core i7-8665U @ 1.90GHz | 8GB | Intel UHD Graphics 620 | SSD NVMe SK hynix BC711 256GB | Đã kiểm kê |
+| Vũ Thu Thủy | Chưa xác định | Chưa xác định | Chưa xác định | Chưa xác định | Chưa kiểm kê |
+| Trần Viết Hưng | Chưa xác định | Chưa xác định | Chưa xác định | Chưa xác định | Chưa kiểm kê |
+| Bùi Đình Quang Khải | Chưa xác định | Chưa xác định | Chưa xác định | Chưa xác định | Chưa kiểm kê |
+
+**Ghi chú:** Cấu hình máy tính của Nguyễn Thanh Huyền được ghi nhận theo kết quả kiểm tra PowerShell. Cấu hình của các thành viên còn lại sẽ được cập nhật sau khi kiểm tra thiết bị thực tế.
+
+- **Tài nguyên tính toán dự phòng (Cloud Free Tier):** Nhóm dự kiến có thể sử dụng Google Colab hoặc Kaggle Notebooks phiên bản miễn phí khi cần thử nghiệm mô hình Embedding hoặc xử lý dữ liệu vượt quá khả năng tính toán của máy cá nhân.
+- **Giới hạn:** Việc sử dụng tài nguyên miễn phí phụ thuộc vào chính sách, hạn mức GPU/CPU, bộ nhớ và thời lượng phiên làm việc của từng nền tảng tại thời điểm triển khai. Nhóm cần kiểm tra hạn mức thực tế trước khi sử dụng, không xem tài nguyên miễn phí là năng lực luôn sẵn có.
+- **Phương án thay thế:** Khi hết quota hoặc không thể sử dụng GPU Cloud, nhóm ưu tiên chạy các tác vụ nhẹ trên CPU, giảm quy mô dữ liệu thử nghiệm hoặc sử dụng mô hình Embedding nhẹ hơn. Các tác vụ vượt quá khả năng thiết bị cá nhân sẽ được điều chỉnh kế hoạch hoặc thực hiện khi có tài nguyên phù hợp.
 
 ### 1.4.2. Phần mềm, thư viện mã nguồn mở và công cụ quản trị
 
@@ -171,21 +180,27 @@ Các công cụ quản trị/thiết kế (`Git`, `GitHub`, `VS Code`, `Draw.io`
 - Mô hình Embedding ưu tiên thử nghiệm là `paraphrase-multilingual-MiniLM-L12-v2` (và có thể đối chiếu `vietnamese-bi-encoder` ở `WBS 5.3`); trước khi chốt thông số chunking cuối cùng (`80–100 token`, `overlap 10–20 token`), cần **kiểm tra giới hạn tokenizer đầu vào của model** (`128 token` trên `MiniLM`).
 - Hệ quản trị cơ sở dữ liệu chính định hướng cho MVP là **`PostgreSQL`** (kèm `PostgreSQL Full-Text Search + unaccent` cho tìm kiếm từ khóa; không dùng `rank-bm25` và bỏ nhánh `MySQL`), kết hợp chỉ mục vector **`FAISS` (`IndexFlatIP`)** (dự phòng `SQLite + NumPy`).
 
+*Lưu ý về API: Các công nghệ trong bảng hiện là định hướng triển khai MVP. Nhóm chưa xác nhận sử dụng API bên ngoài có tính phí. Nếu phát sinh tích hợp API bên ngoài, cần cập nhật tên dịch vụ, giới hạn request/token, tốc độ gọi, chi phí và phương án thay thế trước khi triển khai.*
+
 ### 1.4.3. Nguồn dữ liệu học tập phục vụ NCKH
 
 - **Nguồn dữ liệu dự kiến:** Tài liệu học tập được chia sẻ hợp lệ của sinh viên Trường Đại học Thủy lợi, gồm giáo trình điện tử, slide bài giảng, đề cương và tài liệu tham khảo các môn học thuộc ngành CNTT/HTTT.
 - **Nhóm chủ đề dự kiến:** Cơ sở dữ liệu, Nhập môn Trí tuệ nhân tạo, Phân tích thiết kế hệ thống, Quản lý dự án CNTT và các môn học liên quan.
 - **Quy mô tập mẫu thử nghiệm MVP:** Mục tiêu thu thập và chuẩn hóa khoảng `40–60` tệp PDF/DOCX/PPTX có thể trích xuất văn bản, tổng dung lượng dự kiến dưới `1 GB`.
 - **Yêu cầu chất lượng:** Tài liệu cần có nội dung văn bản rõ ràng, nguồn chia sẻ hợp lệ và được gắn nhãn theo môn học, chủ đề để phục vụ tìm kiếm và gợi ý.
+- **Giấy phép và quyền sử dụng:** Nhóm ưu tiên tài liệu được phép chia sẻ, tài liệu có giấy phép mở hoặc được chủ sở hữu cho phép sử dụng cho mục đích nghiên cứu và kiểm thử. Với tài liệu chưa xác định được quyền sử dụng, nhóm cần kiểm tra nguồn và điều kiện chia sẻ trước khi đưa vào bộ dữ liệu.
 - **Giới hạn dữ liệu:** Không đưa các tệp ảnh scan hoặc chữ viết tay không có lớp văn bản vào phạm vi xử lý chính của MVP, trừ khi nhóm bổ sung được công cụ OCR và có đủ thời gian kiểm thử.
 
 *Lưu ý: Quy mô 40–60 tệp là mục tiêu dữ liệu của MVP, không được hiểu là số lượng tài liệu đã thu thập hoàn tất nếu nhóm chưa kiểm kê thực tế.*
 
 ### 1.4.4. Tổng hợp hiện trạng ngân sách
 
-- **Tổng ngân sách tiền mặt trực tiếp dự kiến:** `0 VNĐ`, dựa trên phương án tận dụng thiết bị cá nhân, phần mềm mã nguồn mở và các gói miễn phí phù hợp.
+- **Tổng ngân sách tiền mặt trực tiếp dự kiến:** `0 VNĐ`, dựa trên phương án tận dụng thiết bị cá nhân, phần mềm mã nguồn mở và các gói miễn phí phù hợp. Đây là ngân sách mục tiêu, không có nghĩa mọi dịch vụ Cloud hoặc API đều chắc chắn miễn phí.
 - **Chi phí nhân công quy đổi giả định:** Được tính toán riêng theo từng gói WBS cấp 3 tại [02_bang_uoc_luong_pert_wbs.md](./02_bang_uoc_luong_pert_wbs.md). Đây là giá trị quy đổi phục vụ lập dự toán, không phải khoản tiền nhóm thực tế phải chi trả.
 - **Quỹ dự phòng:** Áp dụng tỷ lệ `15%` trên tổng giờ công cơ bản. Theo bảng ước lượng PERT hiện tại, nếu tổng giờ công cơ bản là `180 giờ`, quỹ dự phòng tương ứng là `27 giờ`.
 - **Theo dõi ngân sách:** Nhóm cần cập nhật chi phí phát sinh nếu có sử dụng dịch vụ trả phí, tài nguyên Cloud vượt hạn mức miễn phí hoặc phát sinh chi phí khác trong quá trình triển khai.
+- **Phương án khi phát sinh chi phí:** Ưu tiên chuyển sang công cụ mã nguồn mở hoặc gói miễn phí tương đương; giảm quy mô thử nghiệm hoặc chuyển tác vụ sang môi trường máy cá nhân nếu đáp ứng được yêu cầu. Nhóm chỉ xem xét dịch vụ trả phí khi có sự thống nhất và xác nhận nguồn kinh phí trước khi sử dụng.
 
-**Kết luận:** Với 04 thành viên đã xác nhận khả năng đóng góp khoảng 19 giờ/tuần/người, quỹ giờ khả dụng dự kiến của nhóm trong thời gian từ 30/11/2026 đến 02/01/2027 là khoảng `276.86 person-hours`. Đây là cơ sở để đối chiếu với tổng khối lượng công việc, quỹ dự phòng và phương án cân bằng nguồn lực trong các tài liệu tiếp theo . 
+=======
+**Kết luận:** Với 04 thành viên đã thống nhất phương án đóng góp khoảng `27,45 giờ/tuần/người`, quỹ giờ khả dụng dự kiến của nhóm trong thời gian từ 30/11/2026 đến 02/01/2027 là khoảng `400,00 person-hours`. Đây là cơ sở để đối chiếu với tổng khối lượng công việc, quỹ dự phòng và phương án cân bằng nguồn lực trong các tài liệu tiếp theo.
+>>>>>>> d00e0d1 (docs(nhom05-66httt2): [task03] hoan thien bo tai lieu uoc luong nguon luc)

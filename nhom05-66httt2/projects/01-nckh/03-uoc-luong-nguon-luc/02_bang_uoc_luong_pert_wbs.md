@@ -11,24 +11,26 @@
 - **Thời gian thực hiện:** 30/11/2026 – 02/01/2027.
 - **Thời lượng lập kế hoạch:** 34 ngày theo lịch.
 - **Số lượng thành viên:** 04.
-- **Thời gian khả dụng mỗi thành viên:** 19 giờ/tuần.
-- **Focus Factor:** 0.75.
-- **Quỹ giờ khả dụng mỗi thành viên:** Khoảng 69.21 giờ.
-- **Tổng quỹ giờ khả dụng toàn nhóm:** Khoảng 276.86 giờ.
+- **Thời gian khả dụng mỗi thành viên:** Khoảng 27,45 giờ/tuần.
+- **Focus Factor:** 0,75.
+- **Quỹ giờ khả dụng mỗi thành viên:** Khoảng 100 giờ.
+- **Tổng quỹ giờ khả dụng toàn nhóm:** Khoảng 400 giờ.
 
 ### Cơ sở xác định quỹ giờ khả dụng
 
 ```text
 Available Hours mỗi thành viên
-= 19 × (34 / 7) × 0.75
-≈ 69.21 giờ
+= 27,45 × (34 / 7) × 0,75
+≈ 100 giờ
 
 Group Capacity
-= 69.21 × 4
-≈ 276.86 giờ
+= 100 × 4
+≈ 400 giờ
 ```
 
-Focus Factor 0.75 phản ánh tỷ lệ thời gian thực tế có thể tập trung cho công việc dự án sau khi tính đến hoạt động học tập, trao đổi và các gián đoạn khác.
+Focus Factor 0,75 phản ánh tỷ lệ thời gian thực tế có thể tập trung cho công việc dự án sau khi tính đến hoạt động học tập, trao đổi và các gián đoạn khác.
+
+Mức 27,45 giờ/tuần/người là phương án thời gian đã được cả 04 thành viên thống nhất để hướng tới tổng quỹ giờ khả dụng khoảng 400 giờ trong 34 ngày.
 
 ### Tài liệu đối chiếu
 
@@ -137,6 +139,7 @@ Ngoài ngưỡng sigma, nhóm xem xét thêm khoảng biến động P − O. C�
 - Phân công sau cân bằng được đối chiếu với bảng ánh xạ WBS – GitHub Issues.
 - Tổng giờ công cơ bản theo thành viên giữ nguyên: Huyền 48 giờ, Thủy 43 giờ, Hưng 48 giờ, Khải 41 giờ.
 - Công việc ẩn được phân bổ trong tổng 10 giờ và không làm thay đổi Baseline 180 giờ.
+- Quỹ giờ khả dụng của từng thành viên được xác định độc lập với khối lượng công việc được giao. Việc tăng năng lực khả dụng lên khoảng 100 giờ/người không đồng nghĩa với việc tự động tăng số giờ công PERT.
 
 ---
 
@@ -194,6 +197,30 @@ Các công việc ẩn được tách để nhận diện đầy đủ hoạt đ
 | HID-05 | Rà soát và hoàn thiện báo cáo nghiên cứu | Huyền, Thủy | 1 | 1 | 2 | 1.17 | 0.17 | 0.03 | Rà soát tính nhất quán giữa kết quả nghiên cứu và hồ sơ dự án; không tính trùng phần báo cáo tổng kết trong Issue #35. |
 | HID-06 | Chuẩn bị slide và kịch bản bảo vệ | Cả 4 thành viên | 1 | 1 | 2 | 1.17 | 0.17 | 0.03 | Rà soát nội dung trình bày, phân vai và kịch bản trả lời; không tính trùng bộ slide và demo trong Issue #35. |
 | **TỔNG CÔNG VIỆC ẨN** | **6 nhóm** | **Cả 4 thành viên** | **6** | **10** | **14** | **10.00** | **0.58** | **0.33** | **Đã nằm trong Baseline 180 giờ.** |
+
+#### Phân bổ giờ công việc ẩn theo thành viên
+
+Để bảo đảm tính minh bạch trong phân bổ nguồn lực, 10 giờ công việc ẩn được phân bổ cho các thành viên theo vai trò phối hợp và tổng giờ công đã thống nhất. Mỗi thành viên chỉ ghi nhận phần thời gian thực tế dự kiến tham gia, không tính trùng toàn bộ giờ công của một công việc cho nhiều người.
+
+| Thành viên | HID-01 | HID-02 | HID-03 | HID-04 | HID-05 | HID-06 | Tổng giờ ẩn |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Nguyễn Thanh Huyền | 0.50 | 0 | 0.80 | 0 | 1.00 | 0.70 | **3.00** |
+| Vũ Thu Thủy | 0.50 | 0.83 | 0 | 0.20 | 0.17 | 0.30 | **2.00** |
+| Trần Viết Hưng | 0.50 | 0 | 1.03 | 1.30 | 0 | 0.17 | **3.00** |
+| Bùi Đình Quang Khải | 0.50 | 1.17 | 0 | 0.33 | 0 | 0 | **2.00** |
+| **Tổng** | **2.00** | **2.00** | **1.83** | **1.83** | **1.17** | **1.17** | **10.00** |
+
+Lưu ý: Đây là phương án phân bổ giờ công dự kiến phục vụ lập kế hoạch. Nhóm cần xác nhận lại với các thành viên khi triển khai thực tế.
+
+Sau khi phân bổ công việc ẩn, tổng nỗ lực theo thành viên được xác định như sau:
+
+| Thành viên | Giờ WBS chính | Giờ công việc ẩn | Tổng nỗ lực |
+|---|---:|---:|---:|
+| Nguyễn Thanh Huyền | 45 | 3 | **48** |
+| Vũ Thu Thủy | 41 | 2 | **43** |
+| Trần Viết Hưng | 45 | 3 | **48** |
+| Bùi Đình Quang Khải | 39 | 2 | **41** |
+| **Tổng** | **170** | **10** | **180** |
 
 ### 2.3.3. Tổng hợp bảng PERT
 
@@ -261,13 +288,15 @@ Quỹ dự phòng được quản lý riêng, không cộng trước vào E củ
 
 ### 2.4.3. Đối chiếu với quỹ giờ khả dụng
 
+Căn cứ phương án thời gian mới đã được cả 04 thành viên thống nhất, quỹ giờ khả dụng được cập nhật lên khoảng 100 giờ/người và 400 giờ/toàn nhóm. Tổng nỗ lực PERT của dự án vẫn giữ nguyên 180 giờ.
+
 | Thành viên | Vai trò | Nỗ lực cơ bản | Available Hours | Utilization |
 |---|---|---:|---:|---:|
-| Nguyễn Thanh Huyền | PM / Admin Dev | 48 | 69.21 | 69.35% |
-| Vũ Thu Thủy | BA / UI Wireframe | 43 | 69.21 | 62.13% |
-| Trần Viết Hưng | Technical Developer | 48 | 69.21 | 69.35% |
-| Bùi Đình Quang Khải | Data & Testing | 41 | 69.21 | 59.24% |
-| **Tổng** | **04 thành viên** | **180** | **276.86** | **65.02%** |
+| Nguyễn Thanh Huyền | PM / Admin Dev | 48 | 100.00 | 48.00% |
+| Vũ Thu Thủy | BA / UI Wireframe | 43 | 100.00 | 43.00% |
+| Trần Viết Hưng | Technical Developer | 48 | 100.00 | 48.00% |
+| Bùi Đình Quang Khải | Data & Testing | 41 | 100.00 | 41.00% |
+| **Tổng** | **04 thành viên** | **180** | **400.00** | **45.00%** |
 
 Công thức:
 
@@ -277,12 +306,14 @@ Utilization = Demand / Available Hours × 100%
 
 Đánh giá:
 
-- Tổng Baseline 180 giờ thấp hơn Capacity 276.86 giờ.
+- Tổng Baseline 180 giờ thấp hơn Capacity khoảng 400 giờ.
 - Khi tính cả dự phòng, Total Plan là 207 giờ.
-- Năng lực còn lại sau khi tính dự phòng là 69.86 giờ.
+- Năng lực còn lại sau khi tính cả dự phòng là khoảng 193 giờ.
 - Không thành viên nào có nhu cầu cơ bản vượt quỹ giờ khả dụng.
-- Huyền và Hưng có nhu cầu cơ bản cao nhất, cùng 48 giờ.
-- Khải có 41 giờ và cần dành thời gian phù hợp cho dữ liệu, kiểm thử và hỗ trợ tích hợp.
+- Huyền và Hưng có nhu cầu cơ bản cao nhất, cùng 48 giờ, tương ứng 48% quỹ giờ khả dụng mỗi người.
+- Khải có 41 giờ, tương ứng 41% quỹ giờ khả dụng, tập trung vào dữ liệu, kiểm thử và hỗ trợ tích hợp.
+
+**Lưu ý:** Utilization được tính từ nỗ lực công việc được giao chia cho năng lực khả dụng. Tỷ lệ sử dụng thấp không đồng nghĩa với việc thành viên không đóng góp; nhóm cần tiếp tục theo dõi công việc thực tế, phối hợp và hỗ trợ kỹ thuật trong quá trình triển khai.
 
 ---
 
@@ -315,9 +346,20 @@ Giả định tổng nỗ lực có phân phối xấp xỉ chuẩn và các r�
 | Khoảng trên 95.45% | 187.30 |
 | Khoảng trên 99.73% | 190.95 |
 | Total Plan gồm dự phòng | 207 |
-| Group Capacity | 276.86 |
+| Group Capacity | **400.00** |
 
 Ngay cả cận trên của khoảng 99.73% cũng thấp hơn tổng quỹ giờ khả dụng của nhóm. Tuy nhiên, đây là đánh giá theo mô hình ước lượng và giả định độc lập rủi ro, không phải cam kết chắc chắn về thời gian hoàn thành.
+
+Năng lực còn lại sau khi tính cả dự phòng là:
+
+```text
+Remaining Capacity
+= Group Capacity - Total Plan
+= 400 - 207
+= 193 giờ
+```
+
+Phần năng lực còn lại là dư địa để nhóm xử lý biến động lịch học, gián đoạn, hỗ trợ chéo và các phát sinh trong phạm vi dự án. Không tự động xem phần thời gian này là khối lượng công việc mới hoặc tự ý mở rộng phạm vi MVP.
 
 ### 2.5.3. Đánh giá rủi ro cao
 
@@ -336,8 +378,8 @@ WBS 5.3 có sigma = 1.00, được xếp mức trung bình – cao. Nhóm cần 
 
 | Nhóm tài nguyên | Hạng mục | Định mức | Chi phí | Nguồn cung cấp |
 |---|---|---|---:|---|
-| Thiết bị | Máy tính cá nhân | 04 máy, RAM dự kiến 8–16 GB | 0 VNĐ | Thiết bị thành viên |
-| Tính toán | GPU Cloud | Dự kiến 0–8 giờ khi cần | 0 VNĐ | Google Colab/Kaggle Free Tier |
+| Thiết bị | Máy tính cá nhân | 04 máy tính cá nhân; hiện xác nhận cấu hình 01 máy, 03 máy còn lại chưa kiểm kê | 0 VNĐ | Thiết bị thành viên |
+| Tính toán | GPU Cloud | Dự kiến sử dụng 0–8 giờ nếu cần, phụ thuộc hạn mức miễn phí và khả năng cấp phát tài nguyên tại thời điểm triển khai | 0 VNĐ | Google Colab/Kaggle Free Tier |
 | Công cụ | GitHub, GitHub Projects, VS Code, Draw.io | Theo nhu cầu nhóm | 0 VNĐ | Phiên bản miễn phí |
 | Framework | ReactJS, FastAPI, PostgreSQL và thư viện mã nguồn mở | Theo phạm vi MVP | 0 VNĐ | Cộng đồng mã nguồn mở |
 | Dữ liệu | Tập tài liệu mẫu | 40–60 tệp, dưới 1 GB | 0 VNĐ | Nguồn được phép sử dụng |
@@ -367,6 +409,8 @@ Nhóm ưu tiên công nghệ mã nguồn mở và tài nguyên miễn phí. Nế
 | Dự phòng nhân công | 15% × 11.280.000 | 1.692.000 VNĐ | 0 VNĐ |
 | **Tổng dự toán quy đổi** | | **12.972.000 VNĐ** | **0 VNĐ** |
 
+*Lưu ý: Mức ngân sách tiền mặt 0 VNĐ là mục tiêu lập kế hoạch dựa trên việc tận dụng thiết bị sẵn có, công cụ mã nguồn mở và các gói miễn phí. Nếu phát sinh chi phí dịch vụ Cloud hoặc API trả phí, nhóm phải cập nhật dự toán và xin thống nhất trước khi sử dụng.*
+
 Ngân sách tiền mặt trực tiếp dự kiến bằng 0 VNĐ. Chi phí nhân công và dự phòng là giá trị quy đổi giả định để phục vụ lập kế hoạch.
 
 ---
@@ -392,6 +436,7 @@ Ngân sách tiền mặt trực tiếp dự kiến bằng 0 VNĐ. Chi phí nhân
 | Tổng Baseline | 180 giờ. |
 | Quỹ dự phòng | 27 giờ, được theo dõi riêng. |
 | Tổng kế hoạch | 207 giờ. |
+| Group Capacity | Khoảng 400 giờ, theo phương án thời gian mới đã thống nhất. |
 
 ### 2.7.3. Kiểm soát thay đổi
 
@@ -405,14 +450,16 @@ Bảng ước lượng PERT bao phủ 34 gói công việc WBS được ánh x�
 
 Tổng nỗ lực cơ bản là **180 giờ**, gồm 170 giờ của 34 gói WBS và 10 giờ của các nhóm công việc ẩn. Tổng phương sai là **13.33 giờ²**, độ lệch chuẩn tổng hợp xấp xỉ **3.65 giờ**.
 
-Nhóm lựa chọn quỹ dự phòng 15%, tương ứng 27 giờ. Tổng nỗ lực dự kiến sau dự phòng là **207 giờ**, thấp hơn tổng quỹ giờ khả dụng 276.86 giờ.
+Nhóm lựa chọn quỹ dự phòng 15%, tương ứng 27 giờ. Tổng nỗ lực dự kiến sau dự phòng là **207 giờ**, thấp hơn tổng quỹ giờ khả dụng khoảng **400 giờ** theo phương án thời gian mới đã được các thành viên thống nhất.
 
-Phân bổ cơ bản sau cân bằng:
+Phân bổ nỗ lực cơ bản sau cân bằng:
 
 - Nguyễn Thanh Huyền: 48 giờ.
 - Vũ Thu Thủy: 43 giờ.
 - Trần Viết Hưng: 48 giờ.
 - Bùi Đình Quang Khải: 41 giờ.
+
+Năng lực khả dụng của mỗi thành viên khoảng 100 giờ. Utilization theo tổng nỗ lực cơ bản của từng người lần lượt là 48%, 43%, 48% và 41%; Utilization toàn nhóm là 45%. Sau khi tính cả dự phòng 27 giờ, tổng kế hoạch là 207 giờ và năng lực còn lại khoảng 193 giờ.
 
 Các gói công việc có độ bất định cao tập trung ở nghiên cứu NLP/Embedding (WBS 2.2) và tìm kiếm ngữ nghĩa (WBS 4.3.3). Nhóm cần theo dõi sát hai gói này, đồng thời kiểm soát chất lượng dữ liệu và quá trình tích hợp hệ thống.
 
