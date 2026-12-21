@@ -154,11 +154,11 @@ Nhóm sử dụng máy tính cá nhân của các thành viên để thực hi�
 | Thành viên | CPU | RAM | GPU | Ổ cứng | Trạng thái |
 |---|---|---:|---|---|---|
 | Nguyễn Thanh Huyền | Intel Core i7-8665U @ 1.90GHz | 8GB | Intel UHD Graphics 620 | SSD NVMe SK hynix BC711 256GB | Đã kiểm kê |
-| Vũ Thu Thủy | Chưa xác định | Chưa xác định | Chưa xác định | Chưa xác định | Chưa kiểm kê |
-| Trần Viết Hưng | Chưa xác định | Chưa xác định | Chưa xác định | Chưa xác định | Chưa kiểm kê |
-| Bùi Đình Quang Khải | Chưa xác định | Chưa xác định | Chưa xác định | Chưa xác định | Chưa kiểm kê |
+| Vũ Thu Thủy | 12th Gen Intel(R) Core(TM) i5-12450HX (12 CPUs) | 24GB | Intel(R) UHD Graphics (DirectX 12) | SSD NVMe Micron MTFDKCD512QFM-1BD1AABLA 476.9GB (512GB) | Đã kiểm kê |
+| Trần Viết Hưng | 12th Gen Intel(R) Core(TM) i5-12450H | 16GB | NVIDIA GeForce RTX 3050 Laptop GPU | 512GB | Đã kiểm kê |
+| Bùi Đình Quang Khải | AMD Ryzen 5 5600H with Radeon Graphics | 24GB | NVIDIA GeForce RTX 3050 Ti Laptop GPU | 512GB | Đã kiểm kê |
 
-**Ghi chú:** Cấu hình máy tính của Nguyễn Thanh Huyền được ghi nhận theo kết quả kiểm tra PowerShell. Cấu hình của các thành viên còn lại sẽ được cập nhật sau khi kiểm tra thiết bị thực tế.
+**Ghi chú:** Cấu hình máy tính của Nguyễn Thanh Huyền được ghi nhận theo kết quả kiểm tra PowerShell; của Vũ Thu Thủy theo DxDiag và PowerShell; của Trần Viết Hưng và Bùi Đình Quang Khải theo thông tin thành viên cung cấp.
 
 - **Tài nguyên tính toán dự phòng (Cloud Free Tier):** Nhóm dự kiến có thể sử dụng Google Colab hoặc Kaggle Notebooks phiên bản miễn phí khi cần thử nghiệm mô hình Embedding hoặc xử lý dữ liệu vượt quá khả năng tính toán của máy cá nhân.
 - **Giới hạn:** Việc sử dụng tài nguyên miễn phí phụ thuộc vào chính sách, hạn mức GPU/CPU, bộ nhớ và thời lượng phiên làm việc của từng nền tảng tại thời điểm triển khai. Nhóm cần kiểm tra hạn mức thực tế trước khi sử dụng, không xem tài nguyên miễn phí là năng lực luôn sẵn có.
