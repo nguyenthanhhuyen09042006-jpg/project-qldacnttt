@@ -70,11 +70,11 @@ RBS 0.0: NGUỒN LỰC DỰ ÁN NCKH (NHÓM 05 – 66HTTT2)
 
 Năng lực của từng thành viên được đánh giá theo thang điểm 1–5. Các điểm số dưới đây là đánh giá năng lực phục vụ lập kế hoạch phân công và cần được các thành viên rà soát, xác nhận.
 
-- **`1` — Mới tiếp cận:** Chưa có nhiều kinh nghiệm thực hành, cần hướng dẫn chi tiết.
-- **`2` — Cơ bản:** Nắm được khái niệm, thực hiện được tác vụ đơn giản khi có hướng dẫn hoặc mẫu.
-- **`3` — Khá:** Có thể tự triển khai các tác vụ tiêu chuẩn ở mức MVP.
-- **`4` — Thành thạo:** Chủ động thiết kế, xử lý lỗi và hỗ trợ thành viên khác.
-- **`5` — Chuyên sâu / Nòng cốt:** Có khả năng làm chủ kỹ thuật và chịu trách nhiệm chính trong nhóm.
+- **`1` — Chưa biết hoặc cần hướng dẫn nhiều:** Chưa có kinh nghiệm thực hành, cần người kèm trực tiếp khi triển khai.
+- **`2` — Hiểu cơ bản, chưa tự làm trọn vẹn:** Nắm được khái niệm nền tảng, làm được phần nhỏ khi có mẫu hoặc hướng dẫn.
+- **`3` — Làm được công việc cơ bản độc lập:** Đáp ứng mức yêu cầu tối thiểu của gói WBS ở phạm vi MVP.
+- **`4` — Thành thạo, xử lý được vấn đề phức tạp:** Chủ động thiết kế, xử lý lỗi và hướng dẫn lại thành viên khác.
+- **`5` — Chuyên gia, có thể hỗ trợ người khác:** Làm chủ kỹ thuật nòng cốt, chịu trách nhiệm chính và đóng vai trò mentor/backup cấp nhóm.
 
 | STT | Nhóm kỹ năng / Năng lực | Nguyễn Thanh Huyền (PM) | Vũ Thu Thủy (BA) | Trần Viết Hưng (Dev) | Bùi Đình Quang Khải (Data/QA) | Yêu cầu tối thiểu (MVP) | Ghi chú năng lực |
 | :-: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -87,11 +87,13 @@ Năng lực của từng thành viên được đánh giá theo thang điểm 1�
 | 7 | Thuật toán gợi ý & Chuẩn hóa dữ liệu | 2 | 2 | 3 | **4** | 3 | Khải phụ trách chính chuẩn hóa dữ liệu và quy tắc gợi ý |
 | 8 | Kiểm thử & Đánh giá chất lượng | 3 | 3 | 2 | **5** | 3 | Khải phụ trách chính Test Case và đánh giá chất lượng tìm kiếm |
 
-**Tóm tắt phân tích từ Skill Matrix:**
+**Tóm tắt phân tích từ Skill Matrix (Skill Gap & SPOF):**
 
-- **Điểm mạnh chung:** Nhóm có sự phân công theo thế mạnh: Huyền phụ trách quản lý dự án; Thủy phụ trách phân tích nghiệp vụ và giao diện; Hưng phụ trách kỹ thuật; Khải phụ trách dữ liệu và kiểm thử.
-- **Điểm cần lưu ý:** Hai nhóm kỹ năng Backend FastAPI và NLP/Embedding/Semantic Search tập trung chủ yếu ở Trần Viết Hưng. Vì vậy, nhóm cần bố trí thời gian nghiên cứu dự phòng và đào tạo chéo, đồng thời có sự hỗ trợ từ Khải trong phần dữ liệu và kiểm thử.
-- **Biện pháp:** Thực hiện trao đổi kỹ thuật, lưu trữ tài liệu hướng dẫn và chia sẻ kiến thức trong quá trình triển khai để hạn chế rủi ro phụ thuộc vào một thành viên.
+- **Điểm mạnh chung:** Nhóm phân công theo thế mạnh: Huyền phụ trách quản lý dự án (`5`); Thủy phụ trách phân tích nghiệp vụ (`5`) và UI Wireframe (`4`); Hưng phụ trách Backend FastAPI (`5`) và NLP/Embedding (`4`); Khải phụ trách dữ liệu (`4`) và kiểm thử (`5`).
+- **Phân biệt 2 rủi ro nhân sự cần kiểm soát:**
+  - **Skill Gap (Khoảng trống kỹ năng):** Xuất hiện khi mức kỹ năng của người phụ trách chính thấp hơn mức yêu cầu tối thiểu (`3`) của gói WBS (ví dụ: Thủy ở `WBS 2.2` NLP mức `2` và `WBS 4.1.1` Backend mức `1`; Huyền ở `WBS 4.1.3`, `4.5.x`, `6.1` Backend mức `2`; Khải ở `WBS 5.3` NLP mức `2`).
+  - **SPOF (Single Point of Failure – Điểm nghẽn đơn điểm):** Xuất hiện khi một mảng kỹ thuật quan trọng chỉ có duy nhất `01` người đạt mức `4–5` và chưa có người dự phòng (`Backend FastAPI` và `NLP/Embedding` đều tập trung ở Trần Viết Hưng; `Kiểm thử & Dữ liệu` chuyên sâu tập trung ở Bùi Đình Quang Khải).
+- **Biện pháp xử lý áp dụng (4 biện pháp đầu, giữ nguyên phân công WBS):** Nhóm áp dụng đồng bộ **(1) Ghép cặp (Pair Work)** người mức `4–5` kèm người mức `1–2`, **(2) Đào tạo ngắn (Upskilling)** nội bộ trước gói việc, **(3) Bố trí người dự phòng (Backup)** cho từng gói trọng yếu, và **(4) Cộng giờ học/nghiên cứu vào `M` và `P` trong bảng PERT** (chi tiết đối chiếu từng gói WBS được trình bày tại Mục `3.4` của [03_danh_gia_va_can_bang_nguon_luc.md](./03_danh_gia_va_can_bang_nguon_luc.md)). Nhóm **không áp dụng biện pháp điều chuyển phân công** đối với các gói chuyên môn đã chốt để giữ ổn định cấu trúc WBS và GitHub Issues.
 
 ---
 
@@ -201,6 +203,5 @@ Các công cụ quản trị/thiết kế (`Git`, `GitHub`, `VS Code`, `Draw.io`
 - **Theo dõi ngân sách:** Nhóm cần cập nhật chi phí phát sinh nếu có sử dụng dịch vụ trả phí, tài nguyên Cloud vượt hạn mức miễn phí hoặc phát sinh chi phí khác trong quá trình triển khai.
 - **Phương án khi phát sinh chi phí:** Ưu tiên chuyển sang công cụ mã nguồn mở hoặc gói miễn phí tương đương; giảm quy mô thử nghiệm hoặc chuyển tác vụ sang môi trường máy cá nhân nếu đáp ứng được yêu cầu. Nhóm chỉ xem xét dịch vụ trả phí khi có sự thống nhất và xác nhận nguồn kinh phí trước khi sử dụng.
 
-=======
 **Kết luận:** Với 04 thành viên đã thống nhất phương án đóng góp khoảng `27,45 giờ/tuần/người`, quỹ giờ khả dụng dự kiến của nhóm trong thời gian từ 30/11/2026 đến 02/01/2027 là khoảng `400,00 person-hours`. Đây là cơ sở để đối chiếu với tổng khối lượng công việc, quỹ dự phòng và phương án cân bằng nguồn lực trong các tài liệu tiếp theo.
->>>>>>> d00e0d1 (docs(nhom05-66httt2): [task03] hoan thien bo tai lieu uoc luong nguon luc)
+   
