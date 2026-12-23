@@ -11,44 +11,44 @@
 
 | STT | Nội dung kiểm tra | Tiêu chí đạt | Trạng thái |
 |---:|---|---|---|
-| 1 | Đủ 34 gói WBS cấp 3 | Đối chiếu File 02 TH3, không thiếu mã | ☐ |
-| 2 | Đủ 2 công việc ẩn | Có HID-01 và HID-02 | ☐ |
-| 3 | Tổng số dòng ước lượng | 36 dòng trong PERT TH3 | ☐ |
-| 4 | Tổng E | Bằng 180 person-hours | ☐ |
-| 5 | Quỹ dự phòng | 15% × 180 = 27 giờ | ☐ |
-| 6 | Tổng kế hoạch | 180 + 27 = 207 giờ | ☐ |
-| 7 | Phân biệt Capacity và Demand | 400 giờ là năng lực; 180/207 giờ là nhu cầu | ☐ |
-| 8 | Quy đổi Duration | Duration = E/4 theo giả định CPM | ☐ |
-| 9 | Đơn vị thời gian | Ngày lịch, 7 ngày/tuần | ☐ |
-| 10 | Công việc nhiều người | Không tự động chia E cho số thành viên | ☐ |
+| 1 | Đủ 34 gói WBS cấp 3 | Đối chiếu File 02 TH3, không thiếu mã | [x] |
+| 2 | Đủ 2 công việc ẩn | Có HID-01 và HID-02 | [x] |
+| 3 | Tổng số dòng ước lượng | 36 dòng trong PERT TH3 | [x] |
+| 4 | Tổng E | Bằng 180 person-hours | [x] |
+| 5 | Quỹ dự phòng | 15% × 180 = 27 giờ | [x] |
+| 6 | Tổng kế hoạch | 180 + 27 = 207 giờ | [x] |
+| 7 | Phân biệt Capacity và Demand | 276,86 giờ là năng lực khả dụng (`69,21h × 4`); 180/207 giờ là nhu cầu | [x] |
+| 8 | Quy đổi Duration | Duration = E/4 theo giả định CPM | [x] |
+| 9 | Đơn vị thời gian | Ngày lịch, 7 ngày/tuần | [x] |
+| 10 | Công việc nhiều người | Không tự động chia E cho số thành viên | [x] |
 
 ## 3. Checklist quan hệ phụ thuộc và mạng công việc
 
 | STT | Nội dung kiểm tra | Tiêu chí đạt | Trạng thái |
 |---:|---|---|---|
-| 1 | Công việc khởi đầu | Có ít nhất một hoạt động không có tiền nhiệm | ☐ |
-| 2 | Công việc kết thúc | Tất cả nhánh cần bàn giao đều nối tới Finish | ☐ |
-| 3 | Quan hệ FS | Tiền nhiệm hoàn thành trước khi kế tiếp bắt đầu | ☐ |
-| 4 | Không có chu trình | Không tồn tại quan hệ phụ thuộc vòng | ☐ |
-| 5 | Công việc song song | Các nhánh độc lập được phép chạy đồng thời | ☐ |
-| 6 | HID-01 | Được quản lý như hoạt động lặp lại/hammock | ☐ |
-| 7 | HID-02 | Được đưa vào mạng như công việc tích hợp một lần | ☐ |
-| 8 | Điều kiện kiểm thử | Kiểm thử sau khi các module cần thiết đã sẵn sàng | ☐ |
-| 9 | Tính hợp lý kỹ thuật | Quan hệ giữa thiết kế, phát triển, tích hợp, kiểm thử và triển khai hợp lý | ☐ |
+| 1 | Công việc khởi đầu | Có ít nhất một hoạt động không có tiền nhiệm | [x] |
+| 2 | Công việc kết thúc | Tất cả nhánh cần bàn giao đều nối tới Finish | [x] |
+| 3 | Quan hệ FS | Tiền nhiệm hoàn thành trước khi kế tiếp bắt đầu | [x] |
+| 4 | Không có chu trình | Không tồn tại quan hệ phụ thuộc vòng | [x] |
+| 5 | Công việc song song | Các nhánh độc lập được phép chạy đồng thời | [x] |
+| 6 | HID-01 | Được quản lý như hoạt động lặp lại/hammock | [x] |
+| 7 | HID-02 | Được đưa vào mạng như công việc tích hợp một lần | [x] |
+| 8 | Điều kiện kiểm thử | Kiểm thử sau khi các module cần thiết đã sẵn sàng | [x] |
+| 9 | Tính hợp lý kỹ thuật | Quan hệ giữa thiết kế, phát triển, tích hợp, kiểm thử và triển khai hợp lý | [x] |
 
 ## 4. Checklist tính CPM
 
 | STT | Nội dung kiểm tra | Công thức/tiêu chí | Trạng thái |
 |---:|---|---|---|
-| 1 | Forward Pass | ES = max(EF tiền nhiệm) | ☐ |
-| 2 | Kết thúc sớm | EF = ES + Duration | ☐ |
-| 3 | Backward Pass | LF = min(LS kế tiếp) | ☐ |
-| 4 | Bắt đầu muộn | LS = LF − Duration | ☐ |
-| 5 | Float | Float = LS − ES = LF − EF | ☐ |
-| 6 | Đường găng | Công việc có Float = 0 | ☐ |
-| 7 | Thời gian dự án | Bằng EF lớn nhất tại Finish | ☐ |
-| 8 | Kiểm tra đường găng | Tổng Duration trên đường găng bằng thời gian dự án | ☐ |
-| 9 | Làm tròn | Tính trên số chưa làm tròn; chỉ làm tròn khi trình bày | ☐ |
+| 1 | Forward Pass | ES = max(EF tiền nhiệm) | [x] |
+| 2 | Kết thúc sớm | EF = ES + Duration | [x] |
+| 3 | Backward Pass | LF = min(LS kế tiếp) | [x] |
+| 4 | Bắt đầu muộn | LS = LF − Duration | [x] |
+| 5 | Float | Total Float & Free Float tính đúng công thức | [x] |
+| 6 | Đường găng | Công việc có Total Float = 0 | [x] |
+| 7 | Thời gian dự án | Bằng EF lớn nhất tại Finish (`24,75 ngày`) | [x] |
+| 8 | Kiểm tra đường găng | Tổng Duration trên đường găng bằng thời gian dự án | [x] |
+| 9 | Làm tròn | Tính trên số chưa làm tròn; chỉ làm tròn khi trình bày | [x] |
 
 ## 5. Kết quả kiểm tra theo mô hình hiện tại
 
@@ -68,14 +68,14 @@
 
 | STT | Nội dung kiểm tra | Tiêu chí đạt | Trạng thái |
 |---:|---|---|---|
-| 1 | Gantt khớp CPM | Mốc ES–EF khớp bảng CPM | ☐ |
-| 2 | Thể hiện công việc song song | Có các thanh thời gian chồng lấn hợp lý | ☐ |
-| 3 | HID-01 | Có thanh theo dõi xuyên suốt dự án | ☐ |
-| 4 | Dự phòng | Theo dõi riêng, không cộng nhầm vào Duration từng hoạt động | ☐ |
-| 5 | Công việc găng | Được đánh dấu/ưu tiên theo dõi | ☐ |
-| 6 | Công việc gần găng | Theo dõi Float thấp, đặc biệt 5.3 | ☐ |
-| 7 | Cập nhật thực tế | Có Actual Start, Actual Finish, Remaining Duration | ☐ |
-| 8 | Thay đổi lịch | Cập nhật đồng bộ Gantt, CPM và GitHub Projects | ☐ |
+| 1 | Gantt khớp CPM | Mốc ES–EF khớp bảng CPM | [x] |
+| 2 | Thể hiện công việc song song | Có các thanh thời gian chồng lấn hợp lý | [x] |
+| 3 | HID-01 | Có thanh theo dõi xuyên suốt dự án | [x] |
+| 4 | Dự phòng | Theo dõi riêng, không cộng nhầm vào Duration từng hoạt động | [x] |
+| 5 | Công việc găng | Được đánh dấu `:crit` / tô đỏ trên AON & Gantt | [x] |
+| 6 | Công việc gần găng | Theo dõi Float thấp, đặc biệt 5.3 (`0,50`) và `2.3`/`4.4.3` (`1,00`) | [x] |
+| 7 | Xung đột tài nguyên | Đã rà soát chồng chéo theo người tại Mục 5.1 File 03 | [x] |
+| 8 | Thay đổi lịch | Cập nhật đồng bộ Gantt, CPM và GitHub Projects | ☐ *(theo dõi liên tục)* |
 
 ## 7. Các điểm cần nhóm xác nhận trước khi nộp
 
