@@ -20,6 +20,8 @@
 
 ## 3.3. Sơ đồ phân cấp WBS tổng quan
 
+**Kiểm đếm:** 6 giai đoạn, 34 gói công việc lá (19 gói cấp 2 và 15 gói cấp 3 thuộc 5 module GĐ4); không tính nút cha hay HID-01/02.
+
 ```text
 0.0 DỰ ÁN: HỆ THỐNG QUẢN LÝ, TÌM KIẾM NGỮ NGHĨA VÀ GỢI Ý TÀI LIỆU HỌC TẬP THÔNG MINH
 │
@@ -100,7 +102,7 @@ Giai đoạn này đảm bảo dự án được định hướng đúng mục t
 #### 1.2. Xác định tuyên bố phạm vi, WBS và ma trận RACI
 
 - **Mục tiêu:** Khóa đường cơ sở phạm vi (Scope Baseline), phân rã 100% công việc dự án thành 34 gói WBS chi tiết, gắn trách nhiệm RACI và quy trình kiểm soát thay đổi.
-- **Nội dung công việc kỹ thuật:** Phân định ranh giới `In-Scope` / `Out-of-Scope` (loại trừ OCR ảnh scan, LLM Chatbot, SSO, Native App); thiết kế cây WBS 3 cấp theo chuẩn `Deliverable-oriented`; ánh xạ ma trận `RACI` (`A`, `R`, `C`, `I`) bảo đảm không chồng chéo và cân bằng 25%/thành viên; thiết lập biểu mẫu `Change Request (CR)` và quy tắc Git branching/commit.
+- **Nội dung công việc kỹ thuật:** Phân định ranh giới `In-Scope` / `Out-of-Scope` (loại trừ OCR ảnh scan, LLM Chatbot, SSO, Native App); thiết kế cây WBS 3 cấp theo chuẩn `Deliverable-oriented`; ánh xạ ma trận `RACI` (`A`, `R`, `C`, `I`) bảo đảm không chồng chéo và cân bằng theo giờ PERT và quỹ thời gian, không giả định đóng góp thực tế bằng nhau; thiết lập biểu mẫu `Change Request (CR)` và quy tắc Git branching/commit.
 - **Công nghệ sử dụng:** `Markdown (.md)`, `VS Code`, `Git` / `GitHub` — *đang dùng thực tế*.
 - **Phương pháp / Thuật toán:** Nguyên tắc phân rã `100% Rule`, kiểm tra ràng buộc RACI (`mỗi dòng đúng 1 A, >= 1 R`), quy trình Change Control 6 bước phân cấp tác động (`Nhỏ` / `Vừa` / `Lớn`).
 - **Sản phẩm bàn giao:** Bộ 3 tệp `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md`, `04_raci_va_kiem_soat_pham_vi.md`.
@@ -111,7 +113,7 @@ Giai đoạn này đảm bảo dự án được định hướng đúng mục t
 #### 1.3. Lập kế hoạch tiến độ, theo dõi và điều phối nhóm
 
 - **Mục tiêu:** Thiết lập không gian quản lý công việc tập trung, ánh xạ 1-1 toàn bộ 34 gói WBS lên backlog theo dõi tiến độ và phụ thuộc.
-- **Nội dung công việc kỹ thuật:** Tạo GitHub Project (`TH2 - Quan ly du an NCKH - nhom05-66httt2`), thiết lập 34 GitHub Issues (`#2`–`#35`) theo `Issue Template` chuẩn 5 phần; cấu hình Custom Fields (`Status`, `Phụ Trách`, `Start Date`, `Target Date`, `Estimate`, `Priority`), Milestones và 3 khung nhìn (`Table`, `Board`, `Roadmap`); liên kết commit qua `Refs #<id>`.
+- **Nội dung công việc kỹ thuật:** Tạo GitHub Project (`[QLDACNTT] nhom05-66httt2 - Nghiên cứu và phát triển hệ thống quản lý, tìm kiếm ngữ nghĩa và gợi ý tài liệu học tập thông minh cho sinh viên`), thiết lập 34 GitHub Issues (`#2`–`#35`) theo `Issue Template` chuẩn 5 phần; cấu hình Custom Fields (`Status`, `Phụ Trách`, `Start Date`, `Target Date`, `Estimate`, `Priority`), Milestones và 3 khung nhìn (`Table`, `Board`, `Roadmap`); liên kết commit qua `Refs #<id>`.
 - **Công nghệ sử dụng:** `GitHub Projects`, `GitHub Issues`, `GitHub Milestones`, `Markdown (.md)` — *đang dùng thực tế*.
 - **Phương pháp / Thuật toán:** Lập lịch dựa trên mạng phụ thuộc (`Depends on #...`), bảng ánh xạ WBS–Issues và cân bằng tải theo ngưỡng `Utilization %`.
 - **Sản phẩm bàn giao:** Bảng công việc trên GitHub Projects và bộ tài liệu trong `02-github-projects/` (`01`–`04`).
@@ -124,7 +126,7 @@ Giai đoạn này đảm bảo dự án được định hướng đúng mục t
 - **Mục tiêu:** Nhận diện sớm các rủi ro kỹ thuật (NLP/Embedding, lệch đồng bộ CSDL–FAISS, SPOF nhân lực), rủi ro dữ liệu/tiến độ và tổng hợp kiểm soát dự án.
 - **Nội dung công việc kỹ thuật:** Lập danh mục rủi ro trọng yếu kèm mức tác động và phương án dự phòng (`SQLite + NumPy`, `Google Colab/Kaggle Free Tier`, đào tạo chéo FastAPI/NLP); thiết lập quỹ dự phòng `15%` (`27 giờ`) và checklist kiểm tra chất lượng hồ sơ.
 - **Công nghệ sử dụng:** `Markdown (.md)`, `GitHub Issues / Projects` — *đang dùng thực tế*.
-- **Phương pháp / Thuật toán:** Phân tích `Skill Gap` (thang 1–5), nhận diện điểm nghẽn đơn điểm (`SPOF`), dự phòng rủi ro định lượng (`15% Base Demand`) và kiểm tra chéo theo `24 tiêu chí` checklist.
+- **Phương pháp / Thuật toán:** Phân tích `Skill Gap` (thang 1–5), nhận diện điểm nghẽn đơn điểm (`SPOF`), dự phòng rủi ro định lượng (`15% Base Demand`) và kiểm tra chéo theo `35 tiêu chí` checklist.
 - **Sản phẩm bàn giao:** Hồ sơ rủi ro, phân tích `SPOF` và checklist kiểm soát tích hợp trong `04_raci_va_kiem_soat_pham_vi.md` và `03-uoc-luong-nguon-luc/`.
 - **Tiêu chí nghiệm thu:**
   - [ ] Liệt kê đủ các rủi ro về mô hình Embedding tiếng Việt, chất lượng dữ liệu scan, phụ thuộc nhân sự kỹ thuật (`SPOF`) và phương án ứng phó.
@@ -173,7 +175,7 @@ Giai đoạn này tập trung làm rõ bài toán thực tế của sinh viên v
 - **Nội dung công việc kỹ thuật:** Đặc tả Use Case / User Story, luồng chính – luồng ngoại lệ cho 15 gói chức năng (`4.1.1`–`4.5.3`); xây dựng ma trận phân quyền RBAC giữa `Sinh viên` và `Quản trị viên`; chuẩn hóa yêu cầu phi chức năng định lượng (thời gian tìm kiếm `< 500 ms`, gợi ý `< 100 ms`, mã hóa mật khẩu `bcrypt`, token `PyJWT`, giới hạn định dạng/dung lượng upload).
 - **Công nghệ sử dụng:** `Markdown (.md)` (*đang dùng thực tế*); tham chiếu ràng buộc kỹ thuật của `ReactJS`, `FastAPI`, `PostgreSQL`, `PyJWT`, `bcrypt` (*định hướng MVP*).
 - **Phương pháp / Thuật toán:** Phân tích yêu cầu theo mô hình Use Case, lập ma trận phân quyền `RBAC`, xác định tiêu chí phi chức năng (`NFR`) đo kiểm được.
-- **Sản phẩm bàn giao:** Tài liệu đặc tả SRS `docs/wbs_2.4_dac_ta_yeu_cau_he_thong_mvp.md`.
+- **Sản phẩm bàn giao:** Tài liệu đặc tả SRS `docs/wbs_2.4_phan_tich_dac_ta_yeu_cau_chuc_nang_va_phi_chuc_nang_MPV.md`.
 - **Tiêu chí nghiệm thu:**
   - [ ] Bao phủ 100% 5 nhóm chức năng cốt lõi (`4.1`–`4.5`), rõ quy tắc nghiệp vụ và điều kiện lỗi.
   - [ ] Không chứa tính năng `Out-of-Scope` và có ngưỡng đo cho các yêu cầu phi chức năng.
@@ -199,7 +201,7 @@ Giai đoạn này chuyển hóa các yêu cầu đã phân tích thành bản th
 - **Nội dung công việc kỹ thuật:** Xây dựng sơ đồ `ERD` và định nghĩa bảng (`users`, `courses`, `topics`, `user_interests`, `documents`, `document_topics`, `document_chunks`, `search_history`); thiết kế chỉ mục `GIN`/`tsvector` kết hợp extension `unaccent` phục vụ tìm kiếm từ khóa tiếng Việt; thiết kế trường ánh xạ `faiss_id` (hoặc `IndexIDMap2`) giữa bảng `document_chunks` và tệp chỉ mục `FAISS` trên đĩa để hỗ trợ xóa/cập nhật khi gỡ tài liệu.
 - **Công nghệ sử dụng:** `Draw.io` / `Mermaid` (*công cụ thiết kế*); `PostgreSQL` (mở rộng `unaccent`), `SQLAlchemy 2.x` models, `FAISS` (`IndexFlatIP` / `IndexIDMap2`) — *đã chọn `PostgreSQL + FAISS` trong thiết kế; `SQLAlchemy 2.x` & `unaccent` là định hướng đề xuất MVP, chưa có code*.
 - **Phương pháp / Thuật toán:** Chuẩn hóa CSDL quan hệ (`3NF`), đánh chỉ mục `B-Tree` cho khóa ngoại/trạng thái `status`, `GIN` cho Full-Text Search tiếng Việt, đồng bộ ID 1-1 giữa chunk DB và vector FAISS.
-- **Sản phẩm bàn giao:** Tài liệu `docs/wbs_3.2_thiet_ke_csdl_va_luu_tru_ngu_nghia.md` (ERD, đặc tả bảng, script DDL khởi tạo tham khảo).
+- **Sản phẩm bàn giao:** Tài liệu `docs/wbs_3.2_thiet_ke_csdl_va_cau_truc_luu_tru_ngu_nghia.md` (ERD, đặc tả bảng, script DDL khởi tạo tham khảo).
 - **Tiêu chí nghiệm thu:**
   - [ ] Đủ bảng và khóa ngoại phục vụ cả 5 module chức năng, đặc biệt lưu trữ trạng thái duyệt (`pending`/`approved`/`rejected`) và lịch sử tìm kiếm.
   - [ ] Giải quyết rõ cơ chế ánh xạ và xóa/tạo lại vector giữa `PostgreSQL` và `FAISS`.
@@ -221,7 +223,7 @@ Giai đoạn này chuyển hóa các yêu cầu đã phân tích thành bản th
 - **Nội dung công việc kỹ thuật:** Liệt kê toàn bộ endpoints theo 6 nhóm (`auth`, `users`, `documents`, `search`, `recommendations`, `admin`), HTTP method, Header xác thực `Authorization: Bearer <JWT>`, schema Request/Response bằng `Pydantic v2`, định dạng `multipart/form-data` cho upload, mã lỗi HTTP (`400/401/403/404/422`) và cấu hình `CORS`; vẽ chi tiết luồng xử lý trích xuất text – chunking token – sinh vector khi duyệt tài liệu và luồng truy vấn kết hợp FTS + FAISS.
 - **Công nghệ sử dụng:** `OpenAPI` / `Swagger` (tự sinh bởi `FastAPI`), `Pydantic v2`, `PyJWT`, `Markdown (.md)` / `Mermaid` — *định hướng/đề xuất MVP, chưa có code*.
 - **Phương pháp / Thuật toán:** Thiết kế API theo chuẩn `RESTful`, xác thực stateless `JWT`, mô hình hóa DTO đầu vào/đầu ra bằng `Pydantic` schema.
-- **Sản phẩm bàn giao:** Tài liệu đặc tả API `docs/wbs_3.4_thiet_ke_api_va_luong_xu_ly.md`.
+- **Sản phẩm bàn giao:** Tài liệu đặc tả API `docs/wbs_3.4_thiet_ke_api_va_luong_xu_ly_tim_kiem_goi_y.md`.
 - **Tiêu chí nghiệm thu:**
   - [ ] Đủ endpoint cho 15 gói chức năng `4.1.1`–`4.5.3` kèm ví dụ JSON payload và phân quyền truy cập từng endpoint.
   - [ ] Mô tả nhất quán luồng dữ liệu với `WBS 3.1` và `WBS 3.2`.
@@ -467,6 +469,8 @@ Giai đoạn này đảm bảo hệ thống hoạt động ổn định và các
   - [ ] Đáp ứng 100% quy chuẩn nộp bài trong `README.md` (đúng thư mục `nhom05-66httt2/`, đúng nhánh, đủ commit hợp lệ của cả 4 thành viên).
 
 ## 3.5. Bảng tổng hợp phân công gói công việc (WBS Summary)
+
+Bảng nhóm chức năng phản ánh đầu mối chuyên môn/Accountable; R thực hiện từng gói theo ma trận RACI và assignee. Không suy ra giờ PERT từ số nút cha.
 
 | Mã WBS | Gói công việc | Sản phẩm đầu ra (Deliverable) | Phụ trách chính |
 | :---: | :--- | :--- | :--- |
