@@ -73,7 +73,9 @@ Nguồn: rà soát nội dung kho và GitHub Issues ngày 28/12/2026. Chưa có 
 | T04-03 | 03_bieu_do_gantt_va_toi_uu_tien_do.md | Gantt làm tròn gây lệch, công việc trùng người | Lịch 32,4375 ngày, từng ngày/tuần, không trùng slot | [065b899](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/065b899c61ac6e29174f63cc1f8384fb3d852b38) |
 | T04-04 | 04_checklist_kiem_tra_lich_bieu.md | Checklist kết luận theo 24,75d cũ | Kiểm tra mô hình mới; phân biệt nghiệm thu thực tế | [1ec8858](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/1ec88587efcc634702de4b040e0f794154239518) |
 
-**Còn cần xác nhận:** (1) xin/đối chiếu góp ý GVHD thực tế và bổ sung từng dòng; (2) #12 thiếu wireframe admin; #15 prototype localStorage chưa chứng minh DB; #32 closed nhưng Todo, kiểm tra lại QA; #31 thiếu milestone GĐ5; (3) các Estimate/FS/mốc lịch sử GitHub cần đối chiếu, không gán ngày thực hiện lùi; (4) PM phê duyệt đầu mối E và 3 baseline; Hưng xác nhận BAC, Khải kiểm tra lịch; (5) kiểm tra thực tế Skill Matrix, giờ thực và QA.
+**Còn cần xác nhận:** (1) xin/đối chiếu góp ý GVHD thực tế và bổ sung từng dòng; (2) #12 thiếu wireframe admin; #15 prototype localStorage chưa chứng minh DB; #32 closed nhưng Todo, kiểm tra lại QA; #31 đã gán milestone GĐ5; (3) Estimate đã đồng bộ 34/34, tổng 170h; Start/Target Project đã ghi đối chiếu, còn FS/mốc kế hoạch mới cần PM duyệt; không gán ngày thực hiện lùi; (4) PM phê duyệt đầu mối E và 3 baseline; Hưng xác nhận BAC, Khải kiểm tra lịch; (5) kiểm tra thực tế Skill Matrix, giờ thực và QA.
+
+**Cập nhật trực tiếp Project:** 30 ô Estimate sai đã sửa, 34/34 khớp E và tổng 170h; #31 đã gán milestone GĐ5; giữ ngày và trạng thái các Issue cũ. Bảng ánh xạ cập nhật tại [48b28e5](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/48b28e5857ea2e0c837b3962fc8ebfaf9657c718).
 
 ## 4. Đối chiếu 5 thao tác bắt buộc GitHub Projects
 
