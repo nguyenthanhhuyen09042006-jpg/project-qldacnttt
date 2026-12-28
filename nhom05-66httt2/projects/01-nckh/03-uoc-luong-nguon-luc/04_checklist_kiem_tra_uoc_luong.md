@@ -50,9 +50,9 @@
 
 | STT | Tiêu chí kiểm tra | Trạng thái | Bằng chứng / ghi chú |
 |---:|---|:---:|---|
-| 22 | Capacity 400 giờ được phân biệt rõ với Demand 180 giờ | [ ] | |
+| 22 | Capacity 276,86 giờ được phân biệt rõ với Demand 180 giờ | [ ] | |
 | 23 | Focus Factor 0,75 và Available Hours 100 giờ/người có căn cứ | [ ] | |
-| 24 | Phân bổ sau cân bằng Huyền 48h, Thủy 43h, Hưng 48h, Khải 41h khớp tổng 180h | [ ] | |
+| 24 | Phân bổ sau cân bằng Huyền 44h, Thủy 43h, Hưng 44h, Khải 49h khớp tổng 180h | [ ] | |
 | 25 | Điều chuyển WBS 6.1 được mô tả nhất quán giữa File 02 và File 03 | [ ] | |
 | 26 | Dự phòng 15% = 27 giờ; tổng kế hoạch = 207 giờ | [ ] | |
 | 27 | Năng lực còn lại = 193 giờ; utilization được tính đúng | [ ] | |
@@ -89,11 +89,13 @@
 2. Kiểm kê cấu hình máy tính của Thủy, Hưng và Khải; không tự điền cấu hình chưa có bằng chứng.
 3. Kiểm tra các hoạt động Pair Work/Upskilling đã được thực hiện và ghi nhận giờ thực tế.
 4. Kiểm tra Khải có thể thực hiện lại các bước Backup Backend/NLP cơ bản theo hướng dẫn hay chưa.
-5. Đối chiếu tổng E 180 giờ, dự phòng 27 giờ, tổng kế hoạch 207 giờ và phân bổ nhân sự 48–43–48–41.
+5. Đối chiếu tổng E 180 giờ, dự phòng 27 giờ, tổng kế hoạch 207 giờ và phân bổ nhân sự 44–43–44–49.
 6. Kiểm tra quyền sử dụng của bộ tài liệu mẫu trước khi đưa vào hệ thống.
-7. Rà soát toàn bộ 4 file sau khi chỉnh sửa để bảo đảm không còn số liệu cũ 26 ngày, 276,86 giờ hoặc 19 giờ/tuần nếu không còn áp dụng.
+7. Rà soát toàn bộ 4 file sau khi chỉnh sửa để bảo đảm không còn dùng 26 ngày, 400 giờ hoặc 27,45 giờ/tuần làm baseline; thống nhất 34 ngày, 276,86 giờ, 19 giờ/tuần.
 
 ## 4.9. Kết luận kiểm tra
+
+Rà soát #36 đã tính 34 WBS + 2 HID, O/M/P=119/180/241. Ô xác nhận thực tế giữ chưa đánh dấu nếu chưa có minh chứng. PM/đồng đội kiểm tra trước nghiệm thu.
 
 Checklist này là công cụ kiểm tra chất lượng hồ sơ ước lượng nguồn lực. Trạng thái hoàn thành chỉ được cập nhật sau khi có người kiểm tra và bằng chứng phù hợp. Nhóm cần đặc biệt xác nhận Skill Matrix, khả năng Backup, cơ sở ước lượng thời gian đào tạo/chuyển giao, cấu hình thiết bị và tính nhất quán giữa 4 file.
 
