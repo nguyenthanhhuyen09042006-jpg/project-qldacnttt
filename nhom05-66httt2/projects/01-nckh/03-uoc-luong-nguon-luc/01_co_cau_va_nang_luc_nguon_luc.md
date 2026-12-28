@@ -11,7 +11,7 @@
 - **Thời gian:** 30/11/2026 – 02/01/2027 (34 ngày, khoảng 4,86 tuần).
 - **Phạm vi:** MVP.
 
-> **Lưu ý số liệu:** 400 person-hours là năng lực khả dụng của nhóm; 180 person-hours là khối lượng công việc cơ bản theo PERT ở File 02. Điểm Skill Matrix là đánh giá phục vụ lập kế hoạch, cần từng thành viên rà soát và xác nhận trước khi chốt.
+> **Lưu ý số liệu:** 276,86 person-hours là năng lực khả dụng của nhóm; 180 person-hours là khối lượng công việc cơ bản theo PERT ở File 02. Điểm Skill Matrix là đánh giá phục vụ lập kế hoạch, cần từng thành viên rà soát và xác nhận trước khi chốt.
 
 ---
 
@@ -124,10 +124,12 @@ Sau mỗi hoạt động Pair Work/Upskilling, nhóm kiểm tra lại bằng m�
 
 ## 1.3. Quỹ giờ khả dụng (Available Hours) và Focus Factor
 
+Dùng số chưa làm tròn: 19 × 34/7 × 0,75 = 69,2142857 giờ/người; 4 người = 276,8571429 giờ. Quỹ 400h trước đó không có căn cứ 27,45h/tuần; thay thế bằng quỹ xác nhận. Phần cứng/Skill Matrix do từng thành viên xác nhận.
+
 ### 1.3.1. Tham số và công thức
 
 - Thời gian dự án: 34 ngày, khoảng 4,86 tuần.
-- Năng lực thời gian thô bình quân dùng để lập kế hoạch: khoảng 27,45 giờ/tuần/người.
+- Năng lực thời gian thô bình quân dùng để lập kế hoạch: khoảng 19 giờ/tuần/người (4 thành viên đã xác nhận).
 - Focus Factor: `0,75`, phản ánh hao hụt do lịch học, họp, chuyển đổi công việc, thiết lập môi trường và gián đoạn.
 
 ```text
@@ -139,17 +141,17 @@ Available Hours = Gross Hours × Focus Factor
 
 | Thành viên | Vai trò | Gross Hours dự kiến | Focus Factor | Available Hours |
 |---|---|---:|---:|---:|
-| Nguyễn Thanh Huyền | PM / Admin Dev | 133,33 | 0,75 | 100 |
-| Vũ Thu Thủy | BA / UI Wireframe | 133,33 | 0,75 | 100 |
-| Trần Viết Hưng | Technical Dev | 133,33 | 0,75 | 100 |
-| Bùi Đình Quang Khải | Data & QA | 133,33 | 0,75 | 100 |
-| **Tổng nhóm** | **04 thành viên** | **533,32** | **0,75** | **400** |
+| Nguyễn Thanh Huyền | PM / Admin Dev | 92,29 | 0,75 | 69,21 |
+| Vũ Thu Thủy | BA / UI Wireframe | 92,29 | 0,75 | 69,21 |
+| Trần Viết Hưng | Technical Dev | 92,29 | 0,75 | 69,21 |
+| Bùi Đình Quang Khải | Data & QA | 92,29 | 0,75 | 69,21 |
+| **Tổng nhóm** | **04 thành viên** | **369,14** | **0,75** | **276,86** |
 
-*Giá trị làm tròn phục vụ lập kế hoạch. 400 person-hours là năng lực khả dụng sau Focus Factor, không phải khối lượng công việc cần thực hiện.*
+*Giá trị làm tròn phục vụ lập kế hoạch. 276,86 person-hours là năng lực khả dụng sau Focus Factor, không phải khối lượng công việc cần thực hiện.*
 
 **Nhận xét:**
 
-- Quỹ giờ khả dụng dự kiến: **400 person-hours**, tương đương khoảng **100 giờ/người**.
+- Quỹ giờ khả dụng dự kiến: **276,86 person-hours**, tương đương khoảng **69,21 giờ/người**.
 - Khối lượng công việc cơ bản theo PERT ở File 02: **180 giờ**.
 - Dự phòng 15%: **27 giờ**; tổng kế hoạch gồm dự phòng: **207 giờ**.
 - Năng lực còn lại sau khi tính kế hoạch và dự phòng: khoảng **193 giờ**. Đây là khoảng đệm năng lực, không phải giờ công bắt buộc phải sử dụng.
@@ -219,8 +221,8 @@ Các công cụ quản trị/soạn thảo đang được sử dụng; công ngh
 
 ## Kết luận
 
-Nhóm 05 có 04 thành viên với vai trò tương đối rõ ràng và quỹ giờ khả dụng dự kiến **400 person-hours**. Skill Matrix cho thấy nhóm có thế mạnh bổ trợ nhau ở BA/UI, Backend/NLP, dữ liệu và kiểm thử; tuy nhiên còn Skill Gap ở một số kỹ năng hỗ trợ và nguy cơ SPOF tập trung tại Backend API/FastAPI và NLP/Embedding.
+Nhóm 05 có 04 thành viên với vai trò tương đối rõ ràng và quỹ giờ khả dụng dự kiến **276,86 person-hours**. Skill Matrix cho thấy nhóm có thế mạnh bổ trợ nhau ở BA/UI, Backend/NLP, dữ liệu và kiểm thử; tuy nhiên còn Skill Gap ở một số kỹ năng hỗ trợ và nguy cơ SPOF tập trung tại Backend API/FastAPI và NLP/Embedding.
 
 Nhóm lựa chọn Pair Work, Upskilling, bố trí Backup, cộng giờ học vào PERT và điều chỉnh phân công khi cần thiết để giảm rủi ro. Điểm kỹ năng và khả năng Backup cần được thành viên xác nhận bằng thực hành trước khi coi là năng lực đã kiểm chứng.
 
-Với 04 thành viên, quỹ giờ khả dụng dự kiến của nhóm trong thời gian từ 30/11/2026 đến 02/01/2027 là khoảng **400 person-hours**. Đây là cơ sở để đối chiếu với tổng khối lượng công việc, quỹ dự phòng và phương án cân bằng nguồn lực trong các tài liệu tiếp theo.
+Với 04 thành viên, quỹ giờ khả dụng dự kiến của nhóm trong thời gian từ 30/11/2026 đến 02/01/2027 là khoảng **276,86 person-hours**. Đây là cơ sở để đối chiếu với tổng khối lượng công việc, quỹ dự phòng và phương án cân bằng nguồn lực trong các tài liệu tiếp theo.
