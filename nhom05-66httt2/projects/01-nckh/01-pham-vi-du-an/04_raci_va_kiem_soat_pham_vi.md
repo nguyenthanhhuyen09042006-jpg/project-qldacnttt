@@ -8,8 +8,8 @@
 - **Nhóm trưởng (Project Manager):** Nguyễn Thanh Huyền.
 - **Người phụ trách tài liệu:** Bùi Đình Quang Khải (MSV: 2251172380).
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
-- **Phiên bản:** 1.0 (đã đối chiếu đồng bộ với `01_tong_quan_va_muc_tieu.md`, `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md` và `danhsachnhom.md`).
-- **Mục tiêu tài liệu:** Phân công rõ ràng vai trò, trách nhiệm cho từng thành viên đối với mọi gói công việc trong WBS; bảo đảm nguyên tắc không bỏ sót, không chồng chéo và cân đối mức độ đóng góp (25%/thành viên); đồng thời thiết lập quy trình kiểm soát phạm vi (Change Control) nhằm ngăn ngừa tình trạng phình phạm vi (Scope Creep) trong quá trình phát triển phiên bản MVP.
+- **Phiên bản:** 1.1 (rà soát #36; chờ nghiệm thu) (đã đối chiếu đồng bộ với `01_tong_quan_va_muc_tieu.md`, `02_tuyen_bo_pham_vi.md`, `03_wbs_phan_ra_cong_viec.md` và `danhsachnhom.md`).
+- **Mục tiêu tài liệu:** Phân công rõ ràng vai trò, trách nhiệm cho từng thành viên đối với mọi gói công việc trong WBS; bảo đảm nguyên tắc không bỏ sót, không chồng chéo và cân đối giờ công theo PERT (không phải tỷ lệ đóng góp thực tế); đồng thời thiết lập quy trình kiểm soát phạm vi (Change Control) nhằm ngăn ngừa tình trạng phình phạm vi (Scope Creep) trong quá trình phát triển phiên bản MVP.
 
 ---
 
@@ -59,17 +59,17 @@ Các mã WBS và tên gói công việc dưới đây khớp trực tiếp với
 | 3.4 | Thiết kế API và luồng xử lý tìm kiếm, gợi ý | I | C | **A/R** | C |
 | **4.0** | **Giai đoạn 4: Phát triển hệ thống (5 nhóm chức năng cốt lõi)** | | | | |
 | 4.1.1 | Đăng ký và đăng nhập | C | I | **A/R** | C |
-| 4.1.2 | Quản lý thông tin cá nhân | I | C | **A/R** | I |
-| 4.1.3 | Quản lý tài khoản sinh viên | C | I | **A/R** | I |
-| 4.2.1 | Tải lên tài liệu | I | C | **A/R** | C |
+| 4.1.2 | Quản lý thông tin cá nhân | R | C | **A/R** | I |
+| 4.1.3 | Quản lý tài khoản sinh viên | R | I | **A/R** | I |
+| 4.2.1 | Tải lên tài liệu | I | C | **A/R** | R |
 | 4.2.2 | Phân loại theo môn học, chủ đề | I | C | **A** | R |
 | 4.2.3 | Xem, tải xuống, cập nhật và xóa tài liệu | I | C | **A/R** | I |
-| 4.3.1 | Tìm kiếm bằng từ khóa | I | C | **A/R** | C |
-| 4.3.2 | Tìm kiếm bằng câu hỏi tự nhiên | I | C | **A/R** | C |
+| 4.3.1 | Tìm kiếm bằng từ khóa | R | C | **A/R** | C |
+| 4.3.2 | Tìm kiếm bằng câu hỏi tự nhiên | I | C | **A/R** | R |
 | 4.3.3 | Tìm tài liệu theo mức độ liên quan về ngữ nghĩa | I | I | **A/R** | C |
-| 4.4.1 | Gợi ý theo môn học | I | C | **A/R** | I |
-| 4.4.2 | Gợi ý theo chủ đề quan tâm | I | C | **A/R** | I |
-| 4.4.3 | Gợi ý dựa trên lịch sử tìm kiếm | I | C | **A/R** | C |
+| 4.4.1 | Gợi ý theo môn học | I | R | **A/R** | I |
+| 4.4.2 | Gợi ý theo chủ đề quan tâm | I | R | **A/R** | I |
+| 4.4.3 | Gợi ý dựa trên lịch sử tìm kiếm | I | C | **A/R** | R |
 | 4.5.1 | Quản lý tài khoản | **A/R** | I | C | I |
 | 4.5.2 | Kiểm duyệt tài liệu | **A/R** | C | C | C |
 | 4.5.3 | Quản lý danh mục tài liệu | **A/R** | C | C | C |
@@ -79,8 +79,8 @@ Các mã WBS và tên gói công việc dưới đây khớp trực tiếp với
 | 5.3 | Đánh giá hiệu quả tìm kiếm ngữ nghĩa và gợi ý tài liệu | I | C | C | **A/R** |
 | 5.4 | Khắc phục lỗi và lập báo cáo kiểm thử | C | I | R | **A/R** |
 | **6.0** | **Giai đoạn 6: Triển khai MVP và Bàn giao** | | | | |
-| 6.1 | Đóng gói và triển khai phiên bản MVP | **A** | I | R | C |
-| 6.2 | Hoàn thiện tài liệu kỹ thuật và hướng dẫn sử dụng | **A** | R | R | C |
+| 6.1 | Đóng gói và triển khai phiên bản MVP | **A/R** | I | R | C |
+| 6.2 | Hoàn thiện tài liệu kỹ thuật và hướng dẫn sử dụng | **A/R** | R | R | C |
 | 6.3 | Chuẩn bị báo cáo tổng kết, slide và demo nghiệm thu | **A/R** | R | R | R |
 
 > **Lưu ý về phân tách gói 1.2:** Gói `1.2` bao gồm ba tài liệu độc lập nên trách nhiệm thực hiện (`R`) được tách rõ theo từng tệp: Vũ Thu Thủy thực hiện `02_tuyen_bo_pham_vi.md`, Trần Viết Hưng thực hiện `03_wbs_phan_ra_cong_viec.md`, Bùi Đình Quang Khải thực hiện `04_raci_va_kiem_soat_pham_vi.md`, và Nguyễn Thanh Huyền chịu trách nhiệm cuối (`A`) về tính thống nhất của cả bộ tài liệu.
@@ -90,12 +90,12 @@ Các mã WBS và tên gói công việc dưới đây khớp trực tiếp với
 | Tiêu chí kiểm tra | Huyền | Thủy | Hưng | Khải | Kết quả đạt |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Số gói giữ vai trò chịu trách nhiệm cuối (**A** hoặc **A/R**) | 10 | 4 | 16 | 4 | Tổng = 34/34 gói (mỗi dòng đúng 1 **A**) |
-| Số gói trực tiếp thực hiện (**R** hoặc **A/R**) | 7 | 8 | 19 | 9 | Tất cả 34 dòng đều có ít nhất 1 **R** |
-| Số gói tham gia phản biện/hỗ trợ (**C**) | 8 | 19 | 11 | 16 | Phối hợp liên chức năng đầy đủ |
-| Số gói nhận thông tin (**I**) | 16 | 6 | 1 | 9 | Minh bạch tiến độ toàn nhóm |
+| Số gói trực tiếp thực hiện (**R** hoặc **A/R**) | 12 | 10 | 19 | 12 | Tất cả 34 dòng đều có ít nhất 1 **R** |
+| Số gói tham gia phản biện/hỗ trợ (**C**) | 7 | 17 | 11 | 13 | Phối hợp liên chức năng đầy đủ |
+| Số gói nhận thông tin (**I**) | 14 | 6 | 1 | 9 | Minh bạch tiến độ toàn nhóm |
 
 **Đánh giá phân bổ công việc:**
-- Tuy số đầu việc mức chi tiết của Trần Viết Hưng nhiều hơn do nhóm chức năng `4.1–4.4` được tách thành 12 tác vụ lập trình nhỏ, nhưng xét theo khối lượng giờ công và độ phức tạp xuyên suốt 6 giai đoạn (quản lý dự án + module 4.5 của Huyền; khảo sát + BA + wireframe + hướng dẫn của Thủy; kiến trúc + code lõi của Hưng; dữ liệu + phân loại + kiểm thử + đánh giá NLP + RACI của Khải), tỷ lệ đóng góp thực tế hướng tới mức **25% cho mỗi thành viên** như đã cam kết trong `danhsachnhom.md`.
+- Mỗi gói có đúng một A và ít nhất một R; bổ sung vai trò R cho assignee thực tế. Một gói có nhiều R nhưng chỉ hạch toán E một lần theo đầu mối PERT; 25% là mục tiêu đóng góp, không phải số đo thực tế.
 - Mọi thành viên đều có phần việc bắt buộc ở giai đoạn bàn giao (`6.3`) và trực tiếp commit, push phần tài liệu/mã nguồn của mình lên nhánh `nhom05-66httt2` bằng tài khoản GitHub cá nhân.
 
 ---
