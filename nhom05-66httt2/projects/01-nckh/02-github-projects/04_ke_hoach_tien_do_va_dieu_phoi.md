@@ -94,19 +94,20 @@ Khi một nhiệm vụ có nguy cơ không hoàn thành đúng hạn, PM thực 
 
 Việc sử dụng GitHub Projects giúp nhóm quản lý công việc tập trung, theo dõi tiến độ và kiểm soát trách nhiệm của từng thành viên. Nguyễn Thanh Huyền với vai trò Project Manager chịu trách nhiệm lập kế hoạch, theo dõi, điều phối và cập nhật tiến độ trong suốt quá trình thực hiện dự án.
 
-## 10. Kế hoạch tiến độ tổng thể
+## 10. Kế hoạch tiến độ tổng thể (mô hình cân bằng)
 
-Dự án được triển khai trong khoảng thời gian từ 30/11/2026 đến 02/01/2027, gồm các giai đoạn:
+> **Rà soát BTL #36 (28/12/2026):** Baseline MVP 30/11/2026–02/01/2027 (34 ngày lịch); BTL 28/12/2026–14/01/2027; thi 15/01/2027. Kế hoạch hiệu chỉnh chờ PM xác nhận, không phải kết quả thực tế.
 
-| Giai đoạn | Thời gian dự kiến | Nội dung |
-|---|---|---|
-| GĐ1 – Khởi tạo và quản lý dự án | 30/11/2026 – 06/12/2026 | Xác định mục tiêu, phạm vi, WBS, RACI, kế hoạch tiến độ và quản lý rủi ro |
-| GĐ2 – Khảo sát và phân tích yêu cầu | 07/12/2026 – 13/12/2026 | Khảo sát nhu cầu, xác định yêu cầu và phân tích nghiệp vụ |
-| GĐ3 – Thiết kế hệ thống | 14/12/2026 – 20/12/2026 | Thiết kế kiến trúc, dữ liệu, chức năng và giao diện |
-| GĐ4 – Phát triển hệ thống | 21/12/2026 – 27/12/2026 | Triển khai và hoàn thiện các chức năng của hệ thống |
-| GĐ5 – Kiểm thử và tổng kết | 28/12/2026 – 02/01/2027 | Kiểm thử, đánh giá, hoàn thiện tài liệu và tổng hợp báo cáo |
+| Giai đoạn | Gói lá | Khoảng lịch cân bằng dự kiến | E (h) |
+|---|---:|---|---:|
+| GĐ1 | 4 | 30/11/2026 – 03/12/2026 | 16 |
+| GĐ2 | 4 | 02/12/2026 – 08/12/2026 | 32 |
+| GĐ3 | 4 | 08/12/2026 – 12/12/2026 | 17 |
+| GĐ4 | 15 | 12/12/2026 – 22/12/2026 | 66 |
+| GĐ5 | 4 | 08/12/2026 – 28/12/2026 | 24 |
+| GĐ6 | 3 | 28/12/2026 – 01/01/2027 | 15 |
 
-Các mốc thời gian chi tiết của từng nhiệm vụ được theo dõi trên GitHub Projects thông qua Milestones và thời hạn của từng Issue.
+HID-01 theo dõi định kỳ, HID-02 tích hợp sau GĐ4; mỗi việc 5h. Các ngày là kế hoạch mô hình, không phải kết quả đã thực hiện. BTL khóa hồ sơ 14/01/2027, thi 15/01/2027.
 
 ## 11. Cập nhật và báo cáo tiến độ định kỳ
 

@@ -1,57 +1,44 @@
-# 2. BẢNG ÁNH XẠ WBS CẤP 3 VÀO GITHUB ISSUES (TH2)
+# 2. BẢNG ÁNH XẠ WBS – GITHUB ISSUES
 
-## 2.1. Thông tin đồng bộ
+> **Rà soát BTL #36 (28/12/2026):** Baseline MVP 30/11/2026–02/01/2027 (34 ngày lịch); BTL 28/12/2026–14/01/2027; thi 15/01/2027. Kế hoạch hiệu chỉnh chờ PM xác nhận, không phải kết quả thực tế.
 
-- **GitHub Project:** `TH2 - Quan ly du an NCKH - nhom05-66httt2`
-- **Kho lưu trữ Issues:** `https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues`
-- **Phạm vi ánh xạ:** 34 gói công việc chi tiết (`WBS 1.1` – `6.3`) ánh xạ **1-1** với 34 GitHub Issues thực tế từ **`#2` đến `#35`** *(lưu ý: `#1` trên repo là Pull Request khởi tạo nhánh nhóm)*.
-- **Cập nhật sau cân bằng tải (Task 03):** Giá trị `Estimate` (giờ công kỳ vọng `E` theo PERT), `Phụ Trách` (sau điều chuyển `WBS 3.3`, `4.1.3`, `4.2.2`) và mốc `Start Date` / `Target Date` (`30/11/2026 – 02/01/2027`) được đồng bộ trực tiếp với [02_bang_uoc_luong_pert_wbs.md](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md) và [03_danh_gia_va_can_bang_nguon_luc.md](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md).
+Ngày Start/Target là mốc lịch sử theo Task 02, không phải ngày thực hiện; FS là mạng hiệu chỉnh ở Task04. Assignee và Issue/Project status đối chiếu tại thời điểm rà soát.
 
----
+| Issue | WBS | Tên | Assignee(s) | Đầu mối E | Start cũ | Target cũ | Estimate cũ | PERT E | FS hiệu chỉnh | Milestone | Issue / Project |
+|---|---|---|---|---|---|---|---:|---:|---|---|---|
+| [#2](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/2) | 1.1 | Xây dựng tổng quan và mục tiêu dự án | Huyền | Huyền | 30/11/2026 | 01/12/2026 | 4 | 4 | — | Thiếu – cần gán GĐ5 | closed / Done |
+| [#3](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/3) | 1.2 | Xác định tuyên bố phạm vi, WBS và ma trận RACI | Khải | Khải | 01/12/2026 | 02/12/2026 | 8 | 6 | #2 | Thiếu – cần gán GĐ5 | closed / Done |
+| [#4](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/4) | 1.3 | Lập kế hoạch tiến độ, theo dõi và điều phối nhóm | Huyền | Huyền | 02/12/2026 | 03/12/2026 | 4 | 3 | #3 | Thiếu – cần gán GĐ5 | closed / Done |
+| [#5](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/5) | 1.4 | Quản lý rủi ro và tổng hợp báo cáo dự án | Huyền | Huyền | 02/12/2026 | 03/12/2026 | 4 | 3 | #3 | Thiếu – cần gán GĐ5 | open / In Review |
+| [#6](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/6) | 2.1 | Khảo sát nhu cầu quản lý và tìm kiếm tài liệu | Thủy | Thủy | 03/12/2026 | 04/12/2026 | 8 | 6 | #2, #3 | Thiếu – cần gán GĐ5 | closed / Done |
+| [#7](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/7) | 2.2 | Nghiên cứu NLP, Embedding và Semantic Search | Hưng | Hưng | 05/12/2026 | 07/12/2026 | 8 | 12 | #6 | Thiếu – cần gán GĐ5 | closed / Done |
+| [#8](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/8) | 2.3 | Nghiên cứu phương pháp gợi ý tài liệu học tập | Khải, Thủy | Thủy | 06/12/2026 | 07/12/2026 | 4 | 8 | #6 | Thiếu – cần gán GĐ5 | closed / Done |
+| [#9](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/9) | 2.4 | Phân tích, đặc tả yêu cầu chức năng và phi chức năng | Thủy | Thủy | 07/12/2026 | 08/12/2026 | 4 | 6 | #6, #7, #8 | Thiếu – cần gán GĐ5 | closed / Done |
+| [#10](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/10) | 3.1 | Thiết kế kiến trúc tổng thể hệ thống | Hưng | Hưng | 09/12/2026 | 11/12/2026 | 8 | 4 | #9 | Thiếu – cần gán GĐ5 | closed / Done |
+| [#11](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/11) | 3.2 | Thiết kế CSDL và cấu trúc lưu trữ ngữ nghĩa | Khải | Khải | 08/12/2026 | 09/12/2026 | 4 | 5 | #10 | Thiếu – cần gán GĐ5 | closed / Done |
+| [#12](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/12) | 3.3 | Thiết kế giao diện người dùng (UI/UX Wireframe) | Thủy | Thủy | 09/12/2026 | 10/12/2026 | 4 | 3 | #9 | Thiếu – cần gán GĐ5 | closed / Done |
+| [#13](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/13) | 3.4 | Thiết kế API và luồng xử lý tìm kiếm, gợi ý | Hưng | Hưng | 10/12/2026 | 12/12/2026 | 4 | 5 | #10, #11 | Thiếu – cần gán GĐ5 | open / In Review |
+| [#14](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/14) | 4.1.1 | Đăng ký và đăng nhập | Hưng | Hưng | 13/12/2026 | 15/12/2026 | 8 | 4 | #11, #12, #13 | Thiếu – cần gán GĐ5 | open / In Progress |
+| [#15](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/15) | 4.1.2 | Quản lý thông tin cá nhân | Huyền | Huyền | 10/12/2026 | 11/12/2026 | 8 | 2 | #14 | Thiếu – cần gán GĐ5 | closed / Done |
+| [#16](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/16) | 4.1.3 | Quản lý tài khoản sinh viên | Huyền | Huyền | 11/12/2026 | 12/12/2026 | 4 | 4 | #14 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#17](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/17) | 4.2.1 | Tải lên tài liệu | Khải | Khải | 12/12/2026 | 13/12/2026 | 4 | 5 | #11, #13, #14 | Thiếu – cần gán GĐ5 | open / In Progress |
+| [#18](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/18) | 4.2.2 | Phân loại theo môn học, chủ đề | Khải | Khải | 12/12/2026 | 13/12/2026 | 4 | 3 | #17, #29 | Thiếu – cần gán GĐ5 | open / In Progress |
+| [#19](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/19) | 4.2.3 | Xem, tải xuống, cập nhật và xóa tài liệu | Hưng | Hưng | 18/12/2026 | 19/12/2026 | 4 | 6 | #17, #14 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#20](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/20) | 4.3.1 | Tìm kiếm bằng từ khóa | Huyền | Huyền | 14/12/2026 | 15/12/2026 | 8 | 4 | #17, #13, #27 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#21](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/21) | 4.3.2 | Tìm kiếm bằng câu hỏi tự nhiên | Khải | Khải | 14/12/2026 | 15/12/2026 | 4 | 6 | #7, #13, #20 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#22](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/22) | 4.3.3 | Tìm tài liệu theo mức độ liên quan ngữ nghĩa | Hưng | Hưng | 20/12/2026 | 21/12/2026 | 4 | 10 | #21, #11 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#23](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/23) | 4.4.1 | Gợi ý theo môn học | Thủy | Thủy | 16/12/2026 | 17/12/2026 | 8 | 3 | #18, #15 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#24](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/24) | 4.4.2 | Gợi ý theo chủ đề quan tâm | Thủy | Thủy | 16/12/2026 | 17/12/2026 | 8 | 3 | #18, #15 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#25](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/25) | 4.4.3 | Gợi ý dựa trên lịch sử tìm kiếm | Khải | Khải | 17/12/2026 | 18/12/2026 | 8 | 6 | #21, #15, #22 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#26](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/26) | 4.5.1 | Quản lý tài khoản (Quản trị hệ thống) | Huyền | Huyền | 18/12/2026 | 19/12/2026 | 4 | 3 | #14 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#27](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/27) | 4.5.2 | Kiểm duyệt tài liệu | Huyền | Huyền | 18/12/2026 | 19/12/2026 | 4 | 3 | #17, #26 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#28](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/28) | 4.5.3 | Quản lý danh mục tài liệu | Huyền | Huyền | 19/12/2026 | 20/12/2026 | 4 | 4 | #18, #26 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#29](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/29) | 5.1 | Thu thập, chuẩn hóa và phân loại bộ tài liệu mẫu | Khải | Khải | 20/12/2026 | 21/12/2026 | 8 | 6 | #9 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#30](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/30) | 5.2 | Kiểm thử chức năng cho 5 nhóm chức năng | Khải, Thủy | Thủy | 21/12/2026 | 22/12/2026 | 24 | 8 | HID-02, #29 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#31](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/31) | 5.3 | Đánh giá hiệu quả tìm kiếm ngữ nghĩa và gợi ý | Khải | Khải | 22/12/2026 | 23/12/2026 | 8 | 6 | HID-02, #29 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#32](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/32) | 5.4 | Khắc phục lỗi và lập báo cáo kiểm thử | Khải, Hưng | Khải | 28/12/2026 | 29/12/2026 | 8 | 4 | #30, #31 | Thiếu – cần gán GĐ5 | closed / Todo |
+| [#33](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/33) | 6.1 | Đóng gói và triển khai phiên bản MVP | Hưng, Huyền | Huyền | 30/12/2026 | 01/01/2027 | 8 | 6 | #32 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#34](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/34) | 6.2 | Hoàn thiện tài liệu kỹ thuật và hướng dẫn sử dụng | Hưng, Huyền, Thủy | Thủy | 30/12/2026 | 02/01/2027 | 4 | 4 | #33 | Thiếu – cần gán GĐ5 | open / Todo |
+| [#35](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/35) | 6.3 | Chuẩn bị báo cáo tổng kết, slide và demo nghiệm thu | Khải, Hưng, Huyền, Thủy | Huyền | 01/01/2027 | 02/01/2027 | 24 | 5 | #34, #4, #5 | Thiếu – cần gán GĐ5 | open / Todo |
 
-## 2.2. Bảng ánh xạ chi tiết 34 Issues (`#2` – `#35`)
-
-| Issue | Mã WBS | Tiêu đề Issue thực tế trên GitHub | Giai đoạn | Phụ trách (sau cân bằng) | Start Date | Target Date | Estimate (`giờ`) | Phụ thuộc (`Depends on`) | Trạng thái |
-| :---: | :---: | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| **#2** | `1.1` | `[WBS 1.1] Xây dựng tổng quan và mục tiêu dự án` | 1.0 | Nguyễn Thanh Huyền | 30/11/2026 | 01/12/2026 | `4,0` | — | `Done` |
-| **#3** | `1.2` | `[WBS 1.2] Hoàn thiện bộ tài liệu phạm vi, WBS và RACI` | 1.0 | Nguyễn Thanh Huyền *(phối hợp 4 TV)* | 01/12/2026 | 02/12/2026 | `6,0` | `#2` | `Done` |
-| **#4** | `1.3` | `[WBS 1.3] Lập kế hoạch tiến độ, theo dõi và điều phối nhóm` | 1.0 | Nguyễn Thanh Huyền | 02/12/2026 | 03/12/2026 | `3,0` | `#3` | `Done` |
-| **#5** | `1.4` | `[WBS 1.4] Quản lý rủi ro và tổng hợp báo cáo dự án` | 1.0 | Nguyễn Thanh Huyền | 02/12/2026 | 03/12/2026 | `3,0` | `#3` | `In Progress` |
-| **#6** | `2.1` | `[WBS 2.1] Khảo sát nhu cầu quản lý và tìm kiếm tài liệu của sinh viên` | 2.0 | Vũ Thu Thủy | 03/12/2026 | 04/12/2026 | `6,0` | `#2`, `#3` | `Done` |
-| **#7** | `2.2` | `[WBS 2.2] Nghiên cứu kỹ thuật NLP, Embedding và Semantic Search` | 2.0 | Vũ Thu Thủy / **Trần Viết Hưng** *(đang phụ trách trên GitHub Project)* | 05/12/2026 | 07/12/2026 | `12,0` | `#6` | `Done` |
-| **#8** | `2.3` | `[WBS 2.3] Nghiên cứu phương pháp gợi ý tài liệu học tập thông minh` | 2.0 | Vũ Thu Thủy *(Khải hỗ trợ)* | 06/12/2026 | 07/12/2026 | `8,0` | `#6` | `Done` |
-| **#9** | `2.4` | `[WBS 2.4] Phân tích, đặc tả yêu cầu chức năng và phi chức năng (MVP)` | 2.0 | Vũ Thu Thủy | 07/12/2026 | 08/12/2026 | `6,0` | `#7`, `#8` | `In Progress` |
-| **#10** | `3.1` | `[WBS 3.1] Thiết kế kiến trúc tổng thể hệ thống` | 3.0 | Trần Viết Hưng | 09/12/2026 | 11/12/2026 | `4,0` | `#9` | `Done` |
-| **#11** | `3.2` | `[WBS 3.2] Thiết kế cơ sở dữ liệu và cấu trúc lưu trữ ngữ nghĩa` | 3.0 | Trần Viết Hưng *(Khải hỗ trợ)* | 08/12/2026 | 09/12/2026 | `5,0` | `#10` | `Todo` |
-| **#12** | `3.3` | `[WBS 3.3] Thiết kế giao diện người dùng (UI/UX Wireframe)` | 3.0 | **Vũ Thu Thủy** *(chuyển từ Hưng)* | 09/12/2026 | 10/12/2026 | `3,0` | `#9` | `Todo` |
-| **#13** | `3.4` | `[WBS 3.4] Thiết kế API và luồng xử lý tìm kiếm, gợi ý` | 3.0 | Trần Viết Hưng | 10/12/2026 | 12/12/2026 | `5,0` | `#10`, `#11` | `In Progress` |
-| **#14** | `4.1.1` | `[WBS 4.1.1] Đăng ký và đăng nhập` | 4.0 | Vũ Thu Thủy / **Trần Viết Hưng** *(trên GitHub Project)* | 13/12/2026 | 15/12/2026 | `4,0` | `#11`, `#12`, `#13` | `Todo` |
-| **#15** | `4.1.2` | `[WBS 4.1.2] Quản lý thông tin cá nhân` | 4.0 | Vũ Thu Thủy | 10/12/2026 | 11/12/2026 | `2,0` | `#14` | `Todo` |
-| **#16** | `4.1.3` | `[WBS 4.1.3] Quản lý tài khoản sinh viên` | 4.0 | **Nguyễn Thanh Huyền** *(chuyển từ Thủy)* | 11/12/2026 | 12/12/2026 | `4,0` | `#14`, `#15` | `Todo` |
-| **#17** | `4.2.1` | `[WBS 4.2.1] Tải lên tài liệu` | 4.0 | Trần Viết Hưng | 12/12/2026 | 13/12/2026 | `5,0` | `#11`, `#13`, `#14` | `Todo` |
-| **#18** | `4.2.2` | `[WBS 4.2.2] Phân loại theo môn học, chủ đề` | 4.0 | **Bùi Đình Quang Khải** *(chuyển từ Hưng)* | 12/12/2026 | 13/12/2026 | `3,0` | `#17` | `Todo` |
-| **#19** | `4.2.3` | `[WBS 4.2.3] Xem, tải xuống, cập nhật và xóa tài liệu` | 4.0 | Trần Viết Hưng | 18/12/2026 | 19/12/2026 | `6,0` | `#17`, `#18` | `Todo` |
-| **#20** | `4.3.1` | `[WBS 4.3.1] Tìm kiếm bằng từ khóa` | 4.0 | Trần Viết Hưng | 14/12/2026 | 15/12/2026 | `4,0` | `#18`, `#19` | `Todo` |
-| **#21** | `4.3.2` | `[WBS 4.3.2] Tìm kiếm bằng câu hỏi tự nhiên` | 4.0 | Trần Viết Hưng | 14/12/2026 | 15/12/2026 | `6,0` | `#7`, `#13`, `#17` | `Todo` |
-| **#22** | `4.3.3` | `[WBS 4.3.3] Tìm tài liệu theo mức độ liên quan về ngữ nghĩa` | 4.0 | Trần Viết Hưng | 20/12/2026 | 21/12/2026 | `10,0` | `#21` | `Todo` |
-| **#23** | `4.4.1` | `[WBS 4.4.1] Gợi ý theo môn học` | 4.0 | Bùi Đình Quang Khải | 16/12/2026 | 17/12/2026 | `3,0` | `#8`, `#18` | `Todo` |
-| **#24** | `4.4.2` | `[WBS 4.4.2] Gợi ý theo chủ đề quan tâm` | 4.0 | Bùi Đình Quang Khải | 16/12/2026 | 17/12/2026 | `3,0` | `#8`, `#15`, `#18` | `Todo` |
-| **#25** | `4.4.3` | `[WBS 4.4.3] Gợi ý dựa trên lịch sử tìm kiếm` | 4.0 | Bùi Đình Quang Khải | 17/12/2026 | 18/12/2026 | `6,0` | `#20`, `#22` | `Todo` |
-| **#26** | `4.5.1` | `[WBS 4.5.1] Phát triển chức năng quản lý tài khoản` | 4.0 | Nguyễn Thanh Huyền | 18/12/2026 | 19/12/2026 | `3,0` | `#16` | `Todo` |
-| **#27** | `4.5.2` | `[WBS 4.5.2] Kiểm duyệt tài liệu` | 4.0 | Nguyễn Thanh Huyền | 18/12/2026 | 19/12/2026 | `3,0` | `#14`, `#26` | `Todo` |
-| **#28** | `4.5.3` | `[WBS 4.5.3] Phát triển chức năng quản lý danh mục tài liệu` | 4.0 | Nguyễn Thanh Huyền | 19/12/2026 | 20/12/2026 | `4,0` | `#18`, `#27` | `Todo` |
-| **#29** | `5.1` | `[WBS 5.1] Thu thập, chuẩn hóa và phân loại bộ tài liệu mẫu` | 5.0 | Bùi Đình Quang Khải | 20/12/2026 | 21/12/2026 | `6,0` | `#18`, `#28` | `Todo` |
-| **#30** | `5.2` | `[WBS 5.2] Kiểm thử chức năng cho 5 nhóm chức năng hệ thống` | 5.0 | Bùi Đình Quang Khải | 21/12/2026 | 22/12/2026 | `8,0` | `#19`, `#22`, `#25`, `#28`, `#29` | `Todo` |
-| **#31** | `5.3` | `[WBS 5.3] Đánh giá hiệu quả tìm kiếm ngữ nghĩa và gợi ý tài liệu` | 5.0 | Bùi Đình Quang Khải | 22/12/2026 | 23/12/2026 | `6,0` | `#22`, `#25`, `#29` | `Todo` |
-| **#32** | `5.4` | `[WBS 5.4] Khắc phục lỗi và lập báo cáo kiểm thử` | 5.0 | Bùi Đình Quang Khải & Trần Viết Hưng | 28/12/2026 | 29/12/2026 | `4,0` | `#30`, `#31` | `Todo` |
-| **#33** | `6.1` | `[WBS 6.1] Đóng gói và triển khai phiên bản MVP` | 6.0 | Nguyễn Thanh Huyền & Trần Viết Hưng | 30/12/2026 | 01/01/2027 | `6,0` | `#32` | `Todo` |
-| **#34** | `6.2` | `[WBS 6.2] Hoàn thiện tài liệu kỹ thuật và hướng dẫn sử dụng` | 6.0 | Nguyễn Thanh Huyền, Vũ Thu Thủy & Trần Viết Hưng | 30/12/2026 | 02/01/2027 | `4,0` | `#33` | `Todo` |
-| **#35** | `6.3` | `[WBS 6.3] Nghiệm thu và tổng kết dự án` | 6.0 | Nguyễn Thanh Huyền & Trần Viết Hưng *(cả 4 TV)* | 01/01/2027 | 02/01/2027 | `5,0` | `#34` | `Todo` |
-
-> **Ghi chú đồng bộ tổng giờ công & giao diện GitHub Projects thực tế:**
-> - Tổng `Estimate` theo PERT (cột `Estimate` trong bảng trên) của **34 Issues (`#2`–`#35`)** = **`170,0 giờ`** + `10,0 giờ` công việc ẩn (`HID-01`, `HID-02`) = **`180,0 giờ` (`Base Demand`)**, khớp hoàn toàn với hồ sơ Task 03.
-> - **Đối chiếu với giao diện GitHub Projects thực tế (lọc `assignee:tviethung786-del` ngày 13/12/2026):**
->   - Trên web GitHub Projects, các ngày thực hiện được giãn tới **`02/01/2027`** (khớp hạn hoàn thành tại [04_ke_hoach_tien_do_va_dieu_phoi.md](./04_ke_hoach_tien_do_va_dieu_phoi.md)), và trường `Estimate` trên giao diện web đang tạm nhập theo thời lượng lịch (`12`, `16`, `24`, `32`) thay vì giá trị PERT (`E`) — cần chuẩn hóa lại trên web theo bảng PERT ở trên khi rà soát `C13`.
->   - `#10` (`WBS 3.1`) đã làm xong tài liệu `wbs_3.1_thiet_ke_kien_truc_tong_the_he_thong.md`; cần đẩy lên nhánh `nhom05-66httt2` và chuyển thẻ trên web từ `In Progress` sang `Done`.
->   - Theo ảnh chụp ngày `13/12/2026`: `#7` đã là `Done`, `#13` đang `In Progress`, `#32` là `Todo` và năm của `Target Date` đã sửa thành `2026`.
->   - Tiêu đề và nội dung các Issue `#27` (`WBS 4.5.2`), `#33` (`WBS 6.1`) và `#34` (`WBS 6.2`) đã được chuẩn hóa đồng bộ với cây WBS trong `03_wbs_phan_ra_cong_viec.md`, giữ nguyên số hiệu `#2`–`#35` để liên kết `Refs #<số-issue>` chính xác trên GitHub.
+34 Issues, tổng Estimate cũ 232h, 30/34 khác PERT. Chuẩn PERT: 170h + 10h HID = 180h. #31 thiếu milestone GĐ5; #32 Issue closed nhưng Project Todo, cần QA nghiệm thu lại. Cột Estimate cũ là ảnh chụp số liệu trước sửa, không đổi lịch sử để khớp báo cáo. Ngày kế hoạch FS mới xem Gantt Task04.
