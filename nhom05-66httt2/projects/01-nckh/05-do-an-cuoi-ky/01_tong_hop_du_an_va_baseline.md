@@ -1,0 +1,93 @@
+# 01. TỔNG HỢP DỰ ÁN VÀ BASELINE – NHÓM 05 / CSE392
+
+**Ngày rà soát:** 28/12/2026. **Issue:** [#36](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/36). **Phiên bản:** 1.1 – bản hiệu chỉnh, chờ PM và review chéo trước khi khóa chính thức. Nhánh `nhom05-66httt2`.
+
+## 1. Project Charter rút gọn (Ch. 1–4, 7)
+
+**Đề tài:** Nghiên cứu và phát triển hệ thống quản lý, tìm kiếm ngữ nghĩa và gợi ý tài liệu học tập thông minh cho sinh viên Trường Đại học Thủy lợi. **Bài toán:** Tài liệu phân tán, truy vấn từ khóa khó tìm đúng nội dung, thiếu kiểm duyệt và gợi ý phù hợp. MVP web tập trung tài liệu có lớp text, quản lý theo quyền, tìm kiếm từ khóa/ngữ nghĩa, gợi ý, kiểm duyệt.
+
+**Ba mục tiêu SMART (kế hoạch đến 02/01/2027):**
+
+1. 34/34 gói WBS có Issue, RACI, PERT và CPM đồng bộ; kiểm tra 3 Baseline, minh chứng commit.
+2. MVP 5 nhóm chức năng; 40–60 tài liệu mẫu, 15–20 truy vấn ground truth; đo Recall@5, MRR, Precision@5, HitRate@5.
+3. 30–40 ca kiểm thử bao phủ 5 module; không còn Critical/Major chưa xử lý tại nghiệm thu; đủ tài liệu hướng dẫn và demo.
+
+| Thành viên | Vai trò | Trách nhiệm chính |
+|---|---|---|
+| Nguyễn Thanh Huyền | PM / Admin Dev | Tiến độ, phạm vi, điều phối, chất lượng, quản trị |
+| Vũ Thu Thủy | BA / UI | Khảo sát, đặc tả, giao diện, hỗ trợ QA và hướng dẫn |
+| Trần Viết Hưng | Technical Dev | Kiến trúc, API, NLP/Embedding, tìm kiếm |
+| Bùi Đình Quang Khải | Data/QA | Dữ liệu, RACI, kiểm thử, đánh giá |
+
+**Ràng buộc:** 4 người × 19h/tuần × Focus 0,75; 34 ngày lịch cho kế hoạch MVP 30/11/2026–02/01/2027. MVP ưu tiên công cụ miễn phí, PostgreSQL/FAISS, React/FastAPI; không thương mại hóa. Hồ sơ BTL bắt đầu 28/12/2026, khóa trước bảo vệ 24h (14/01/2027), thi 15/01/2027. Chỉ nhánh nhóm, không sửa mẫu gốc hoặc main. Các mục tiêu là kế hoạch; chưa tuyên bố MVP, test hoặc nghiệm thu đã hoàn thành.
+
+## 2. Ba đường cơ sở kế thừa
+
+### 2.1. Scope Baseline
+
+- 6 giai đoạn; **34 gói lá In-Scope**, 19 gói cấp 2 và 15 cấp 3 ở 5 module GĐ4. 34 Issues #2–35; 2 hoạt động ẩn ngoài số đếm WBS (HID-01/02). 7 nhóm Out-of-Scope: đa trường, SSO/hệ thống nội bộ, native app, LLM chatbot, OCR chuyên sâu, thương mại hóa, cloud quy mô lớn.
+- [Scope Statement](../01-pham-vi-du-an/02_tuyen_bo_pham_vi.md), [WBS](../01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md), [RACI](../01-pham-vi-du-an/04_raci_va_kiem_soat_pham_vi.md).
+- Một A/gói và ít nhất một R; không suy tỷ lệ đóng góp thực tế từ số WBS.
+
+### 2.2. Resource Baseline
+
+O/M/P=119/180/241h, E=180h (170h 34 WBS + 10h HID). Quỹ giờ 19×34/7×0,75×4=276,8571429h. Dự phòng nỗ lực 15%=27h, Total 207h, còn 69,86h.
+
+| Thành viên | Issues đầu mối | E WBS | HID | E tổng | Utilization | E + 15% | Utilization gồm dự phòng |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Huyền | #2, #4, #5, #15, #16, #20, #26, #27, #28, #33, #35 | 41 | 3 | 44 | 63,57% | 50,60 | 73,11% |
+| Thủy | #6, #8, #9, #12, #23, #24, #30, #34 | 41 | 2 | 43 | 62,13% | 49,45 | 71,44% |
+| Hưng | #7, #10, #13, #14, #19, #22 | 41 | 3 | 44 | 63,57% | 50,60 | 73,11% |
+| Khải | #3, #11, #17, #18, #21, #25, #29, #31, #32 | 47 | 2 | 49 | 70,79% | 56,35 | 81,41% |
+| **Nhóm** | 34 | 170 | 10 | 180 | 65,02% | 207 | 74,77% |
+
+Đầu mối E #30, #34 đề xuất Thủy (đã có trong assignee); giữ các đồng phụ trách. [PERT chi tiết](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md), [cân bằng](../03-uoc-luong-nguon-luc/03_danh_gia_va_can_bang_nguon_luc.md).
+Chuyển Hưng #37: BAC tính **180h × đơn giá Junior/Fresher 150–250k/h + hạ tầng/cloud + 10% dự phòng chi phí** theo đề; không dùng 207h rồi cộng lặp dự phòng. BAC chưa phê duyệt; Khải #40 dùng BAC và lịch sau khi được xác nhận.
+
+### 2.3. Schedule Baseline
+
+- Khởi đầu 30/11/2026, mục tiêu kết thúc 02/01/2027 (34 ngày lịch).
+- CPM FS lag 0, D=E/4 ngày mô hình, 35 hoạt động; HID-01 5h định kỳ theo dõi riêng.
+- Đường găng 21 hoạt động: 1.1 → 1.2 → 2.1 → 2.2 → 2.4 → 3.1 → 3.2 → 3.4 → 4.1.1 → 4.2.1 → 4.5.2 → 4.3.1 → 4.3.2 → 4.3.3 → 4.4.3 → HID-02 → 5.2 → 5.4 → 6.1 → 6.2 → 6.3.
+- DCP = **29,50 ngày**; sigma đường găng = 0,790569 ngày; Z=(34−29,5)/0,790569=**5,69** (giả định độc lập, đường găng cố định).
+- Lịch cân bằng tải theo slot 15 phút: **32,4375 ngày**, kết thúc dự kiến 01/01/2027; đệm 1,5625 ngày; 4h/ngày/người, 14,25h/tuần/người, tuần cuối tối đa 12h. Đây là mô hình, không phải lịch thực tế; dự phòng 27h được quản lý riêng, phải tính lại khi phát sinh trên găng.
+- [FS](../04-lich-bieu-va-duong-gang/01_quan_he_phu_thuoc_va_thoi_luong.md) | [CPM](../04-lich-bieu-va-duong-gang/02_mang_cong_viec_va_duong_gang_cpm.md) | [Gantt](../04-lich-bieu-va-duong-gang/03_bieu_do_gantt_va_toi_uu_tien_do.md).
+
+## 3. Nhật ký sửa lỗi Task 01–04
+
+Nguồn: rà soát nội dung kho và GitHub Issues ngày 28/12/2026. Chưa có bản ghi nhận xét trực tiếp của GVHD để gán các lỗi cho giảng viên; không tạo nhận xét hoặc SHA giả. Mỗi dòng mô tả lỗi quan sát và commit khắc phục thực tế. 
+
+| Mã | Vị trí | Trước sửa / nguyên nhân | Sau sửa | SHA thực |
+|---|---|---|---|---|
+| T01-01 | 01_tong_quan_va_muc_tieu.md | Thiếu SMART định lượng; phân biệt lưu/xem/tải và mốc BTL | Bổ sung 3 SMART, mục tiêu chưa phải kết quả | [f2894b1](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/f2894b1fce44a0114b746e7975b202ffbf82af8e) |
+| T01-02 | 02_tuyen_bo_pham_vi.md | Thiếu đếm WBS, ràng buộc và thống nhất stack | 34 gói lá, 7 loại trừ; 5 module, PostgreSQL/FAISS; chi phí quy đổi | [769b21d](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/769b21d498fa3fc32298494a0f5282a03b794eda) |
+| T01-03 | 03_wbs_phan_ra_cong_viec.md | Nhầm số cấp, 3 đường dẫn, tên Project, checklist | 19 cấp 2 + 15 cấp 3; sửa đường dẫn và thông tin | [49274b1](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/49274b11144f91b8f4e0c874d42e18bafaa39a7f) |
+| T01-04 | 04_raci_va_kiem_soat_pham_vi.md | RACI thiếu một số R so với assignee; 25% chưa chứng thực | Mỗi gói 1 A, ít nhất 1 R; cập nhật assignees, số đếm | [12f2d47](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/12f2d475449d3b8ce99ab64da9f7dd41862e9e79) |
+| T02 | 4 tệp Task 02 | Sai status, tên/ảnh, Estimate 232h, owner và mốc không khớp FS | 4 status, ánh xạ 34 Issue với E 170h, snapshot lịch sử và mốc cân bằng mới | [68269e8](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/68269e83089dedf37187d9b1b28dfc98ff234ff6) |
+| T03-01 | 01_co_cau_va_nang_luc_nguon_luc.md | Capacity 400h không khớp 19h/tuần đã xác nhận | 276,86h; 69,21h/người, Focus 0,75 | [5036083](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/50360839b4a5d72a30a7afe78bdeaa5e60700452) |
+| T03-02 | 02_bang_uoc_luong_pert_wbs.md | Tổng nhóm O/P sai và phân bổ không khớp assignee | 119/180/241; E 180; GĐ4 O/P 44/88, HID 6/14; phân bổ 44–43–44–49 | [ad1d6d7](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/ad1d6d774407cb3b71d2fe811f50977e76401951) |
+| T03-03 | 03_danh_gia_va_can_bang_nguon_luc.md | Capacity/Utilization và tải không khớp | 65,02% cơ bản; 74,77% gồm dự phòng; phân tải theo Issue | [df4544f](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/df4544f63b38502c21e2b2f76fc3e3692f1a269f) |
+| T03-04 | 04_checklist_kiem_tra_uoc_luong.md | Checklist dùng capacity cũ | Chuẩn hóa theo 276,86h và 44–43–44–49; chờ xác nhận thật | [f1566ed](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/f1566edd5b5b4577a6d1bb8468c92e3413b84cf4) |
+| T04-01 | 01_quan_he_phu_thuoc_va_thoi_luong.md | FS thiếu xác thực/duyệt trước tìm kiếm và đủ đầu vào tích hợp | Các quan hệ được bổ sung, 35 hoạt động, HID-01 tách | [20eac6e](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/20eac6e860fcb5fb5e3bbc4f715fdce73ab54a91) |
+| T04-02 | 02_mang_cong_viec_va_duong_gang_cpm.md | AON và bảng không đồng nhất; DCP 24,75d theo mạng thiếu | 29,50d, 21 hoạt động găng, Z=5,69 | [b7c5472](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/b7c547288602f923648844e2179733da46a0e4ef) |
+| T04-03 | 03_bieu_do_gantt_va_toi_uu_tien_do.md | Gantt làm tròn gây lệch, công việc trùng người | Lịch 32,4375 ngày, từng ngày/tuần, không trùng slot | [065b899](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/065b899c61ac6e29174f63cc1f8384fb3d852b38) |
+| T04-04 | 04_checklist_kiem_tra_lich_bieu.md | Checklist kết luận theo 24,75d cũ | Kiểm tra mô hình mới; phân biệt nghiệm thu thực tế | [1ec8858](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/1ec88587efcc634702de4b040e0f794154239518) |
+
+**Còn cần xác nhận:** (1) xin/đối chiếu góp ý GVHD thực tế và bổ sung từng dòng; (2) #12 thiếu wireframe admin; #15 prototype localStorage chưa chứng minh DB; #32 closed nhưng Todo, kiểm tra lại QA; #31 thiếu milestone GĐ5; (3) các Estimate/FS/mốc lịch sử GitHub cần đối chiếu, không gán ngày thực hiện lùi; (4) PM phê duyệt đầu mối E và 3 baseline; Hưng xác nhận BAC, Khải kiểm tra lịch; (5) kiểm tra thực tế Skill Matrix, giờ thực và QA.
+
+## 4. Đối chiếu 5 thao tác bắt buộc GitHub Projects
+
+| Thao tác | Minh chứng / trạng thái |
+|---|---|
+| 1. M_FINAL due trước 24h | M_FINAL, due 14/01/2027 |
+| 2. Ba labels | final-project, risk:high, quality-gate |
+| 3. 6–10 Issues BTL đủ fields | #36–45 (10 Issues), assignee, milestone, start/target |
+| 4. Ít nhất 3 risk:high | #43–45 |
+| 5. Workflow + evidence | #36 đã Todo → In Progress, commit Refs #36; In Review sau bàn giao thực, Done/Closes chỉ sau nghiệm thu; board_final.png/roadmap_final.png chụp khi kết thúc thật |
+
+## 5. Cổng phê duyệt
+
+- [ ] PM kiểm tra 3 baseline, xác nhận/duyệt đầu mối E.
+- [ ] GVHD feedback được đối chiếu với nhật ký SHA.
+- [ ] Kiểm tra chéo Task 01–04 và đồng bộ BAC/Project Fields.
+- [ ] Issue #36 In Review → Done khi đạt điều kiện; không đóng khi còn thiếu bằng chứng.
