@@ -59,7 +59,7 @@ Nguồn: rà soát nội dung kho và GitHub Issues ngày 28/12/2026. Chưa có 
 
 | Mã | Vị trí | Trước sửa / nguyên nhân | Sau sửa | SHA thực |
 |---|---|---|---|---|
-| T01-01 | 01_tong_quan_va_muc_tieu.md | Thiếu SMART định lượng; phân biệt lưu/xem/tải và mốc BTL | Bổ sung 3 SMART, mục tiêu chưa phải kết quả | [f2894b1](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/f2894b1fce44a0114b746e7975b202ffbf82af8e) |
+| T01-01 | 01_tong_quan_va_muc_tieu.md | Thiếu SMART định lượng; phân biệt lưu/xem/tải và mốc BTL | Bổ sung 3 SMART, mục tiêu chưa phải kết quả | [79eb237](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/79eb2375595209e82ed4e1ef1535fce6b8e2958e) |
 | T01-02 | 02_tuyen_bo_pham_vi.md | Thiếu đếm WBS, ràng buộc và thống nhất stack | 34 gói lá, 7 loại trừ; 5 module, PostgreSQL/FAISS; chi phí quy đổi | [769b21d](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/769b21d498fa3fc32298494a0f5282a03b794eda) |
 | T01-03 | 03_wbs_phan_ra_cong_viec.md | Nhầm số cấp, 3 đường dẫn, tên Project, checklist | 19 cấp 2 + 15 cấp 3; sửa đường dẫn và thông tin | [49274b1](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/49274b11144f91b8f4e0c874d42e18bafaa39a7f) |
 | T01-04 | 04_raci_va_kiem_soat_pham_vi.md | RACI thiếu một số R so với assignee; 25% chưa chứng thực | Mỗi gói 1 A, ít nhất 1 R; cập nhật assignees, số đếm | [12f2d47](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/12f2d475449d3b8ce99ab64da9f7dd41862e9e79) |
@@ -91,3 +91,6 @@ Nguồn: rà soát nội dung kho và GitHub Issues ngày 28/12/2026. Chưa có 
 - [ ] GVHD feedback được đối chiếu với nhật ký SHA.
 - [ ] Kiểm tra chéo Task 01–04 và đồng bộ BAC/Project Fields.
 - [ ] Issue #36 In Review → Done khi đạt điều kiện; không đóng khi còn thiếu bằng chứng.
+
+
+**Truy vết commit:** Một số commit web được GitHub tự đặt tiêu đề mô tả, dù đã nhập Refs #36; toàn bộ SHA thật được dẫn tại Issue #36. Commit Task02 68269e8 có Refs #36 trực tiếp. Không sửa lịch sử Git để đổi tiêu đề commit.
