@@ -9,6 +9,8 @@
 - **Giảng viên hướng dẫn:** Đỗ Oanh Cường.
 - **Lĩnh vực:** Công nghệ thông tin, trí tuệ nhân tạo và quản lý dữ liệu.
 - **Đối tượng hướng đến:** Sinh viên Trường Đại học Thủy lợi.
+- **Tiến độ kế hoạch MVP:** 30/11/2026 – 02/01/2027 (34 ngày lịch, gồm hai đầu mốc).
+- **Hoàn thiện BTL:** 28/12/2026 – 14/01/2027; thi 15/01/2027.
 - **Loại dự án:** Nghiên cứu, phân tích, thiết kế và phát triển sản phẩm phần mềm phiên bản MVP.
 
 ## 1.2. Bối cảnh và lý do lựa chọn đề tài
@@ -45,7 +47,7 @@ Hệ thống hướng đến việc kết hợp các chức năng quản lý tà
 - Xây dựng kho lưu trữ tài liệu học tập tập trung.
 - Hỗ trợ tải lên, cập nhật và quản lý thông tin tài liệu.
 - Cho phép phân loại tài liệu theo môn học, chủ đề và định dạng.
-- Hỗ trợ sinh viên xem, lưu và tải xuống tài liệu.
+- Hỗ trợ sinh viên xem và tải xuống tài liệu.
 - Hỗ trợ quản trị viên kiểm tra và quản lý nội dung tài liệu.
 
 ### 1.4.3. Mục tiêu về tìm kiếm ngữ nghĩa
@@ -72,13 +74,23 @@ Hệ thống hướng đến việc kết hợp các chức năng quản lý tà
 - Kiểm thử các chức năng, phát hiện và khắc phục lỗi.
 - Hoàn thiện tài liệu hướng dẫn và báo cáo kết quả triển khai.
 
+### 1.4.6. Ba mục tiêu SMART (kế hoạch, chưa xác nhận đã đạt)
+
+| Mục tiêu | Chỉ số nghiệm thu | Hạn kế hoạch |
+| --- | --- | --- |
+| Hồ sơ quản lý dự án | 34/34 gói WBS có Issue, RACI, PERT và CPM; thống nhất 3 Baseline | 02/01/2027 |
+| MVP tìm kiếm và gợi ý | 5 module; 40–60 tài liệu mẫu, 15–20 truy vấn có ground truth; đo Recall@5, MRR, Precision@5, HitRate@5 | 02/01/2027 |
+| Kiểm thử và bàn giao | 30–40 ca kiểm thử bao phủ 5 module; không còn lỗi Critical/Major chưa xử lý khi nghiệm thu; có báo cáo và demo | 02/01/2027 |
+
+Các chỉ tiêu là mục tiêu dự kiến, không phải kết quả đã kiểm thử. Đối chiếu GitHub Issues, commit và báo cáo QA trước nghiệm thu.
+
 ## 1.5. Đối tượng sử dụng và nhu cầu
 
 Dự án hướng đến hai nhóm người dùng chính:
 
 | Đối tượng | Vai trò và nhu cầu |
 |---|---|
-| Sinh viên | Đăng nhập, tìm kiếm, xem, lưu, tải xuống và tiếp cận tài liệu học tập phù hợp với nhu cầu. |
+| Sinh viên | Đăng nhập, tìm kiếm, xem, tải xuống và tiếp cận tài liệu học tập phù hợp với nhu cầu. |
 | Quản trị viên | Quản lý tài khoản, tài liệu, danh mục, kiểm duyệt nội dung và theo dõi hoạt động của hệ thống. |
 
 **Phạm vi người dùng ban đầu:** Sinh viên Trường Đại học Thủy lợi và quản trị viên được phân quyền quản lý hệ thống.
