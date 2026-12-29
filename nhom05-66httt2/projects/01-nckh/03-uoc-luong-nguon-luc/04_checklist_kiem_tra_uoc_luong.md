@@ -8,7 +8,7 @@
 - **Tài liệu kiểm tra:** File 01 – Cơ cấu và năng lực nguồn lực; File 02 – Bảng ước lượng PERT; File 03 – Đánh giá và cân bằng nguồn lực.
 - **Mục đích:** Kiểm tra tính đầy đủ, hợp lý, nhất quán và khả năng kiểm chứng của ước lượng nguồn lực.
 
-> **Quy tắc sử dụng:** Các ô dưới đây để trống `[ ]` cho đến khi nhóm thực sự kiểm tra và có bằng chứng. Không đánh dấu hoàn thành chỉ vì nội dung đã được ghi trong tài liệu. Có thể ghi đường dẫn Issue, PR, biên bản họp hoặc bằng chứng tương ứng ở cột Ghi chú.
+> **Quy tắc sử dụng:** Các ô `[x]` là kết quả đối chiếu tính toán/tài liệu ngày 29/12/2026, không thay thế nghiệm thu PM/QA. Giữ `[ ]` với tiêu chí chưa có minh chứng. Không đánh dấu hoàn thành chỉ vì nội dung đã được ghi trong tài liệu. Có thể ghi đường dẫn Issue, PR, biên bản họp hoặc bằng chứng tương ứng ở cột Ghi chú.
 
 ## 4.2. Checklist cấu trúc phân rã nguồn lực (RBS)
 
@@ -38,26 +38,26 @@
 
 | STT | Tiêu chí kiểm tra | Trạng thái | Bằng chứng / ghi chú |
 |---:|---|:---:|---|
-| 15 | Bảng PERT bao phủ đầy đủ WBS cấp 3 và các công việc ẩn được xác định | [ ] | |
-| 16 | Mỗi dòng có O, M, P và thỏa mãn O ≤ M ≤ P | [ ] | |
-| 17 | Công thức E = (O + 4M + P)/6 được áp dụng nhất quán | [ ] | |
-| 18 | Độ lệch chuẩn σ = (P − O)/6 và độ bất định được tính đúng | [ ] | |
+| 15 | Bảng PERT bao phủ 34 gói lá WBS (19 cấp 2 + 15 cấp 3) và HID-01/02 | [x] | Đối chiếu File 02: 36 dòng |
+| 16 | Mỗi dòng có O, M, P và thỏa mãn O ≤ M ≤ P | [x] | Đối chiếu số liệu File 02 |
+| 17 | Công thức E = (O + 4M + P)/6 được áp dụng nhất quán | [x] | 36 dòng E khớp |
+| 18 | Độ lệch chuẩn σ = (P − O)/6 và độ bất định được tính đúng | [x] | Bổ sung σ 4.5.2 = 0,33 |
 | 19 | Basis of Estimates giải thích được cơ sở của các ước lượng quan trọng | [ ] | |
 | 20 | Thời gian nghiên cứu, học kỹ năng, Pair Work và chuyển giao được tính trong WBS liên quan, không bị bỏ sót hoặc tính trùng | [ ] | |
-| 21 | Tổng E của các gói bằng 180 giờ theo baseline; mọi thay đổi phải được phê duyệt và đồng bộ | [ ] | |
+| 21 | Tổng E của 34 WBS = 170h; HID = 10h; tổng = 180h; thay đổi phải được phê duyệt | [x] | File 02 |
 
 ## 4.5. Checklist Capacity, cân bằng và dự toán
 
 | STT | Tiêu chí kiểm tra | Trạng thái | Bằng chứng / ghi chú |
 |---:|---|:---:|---|
-| 22 | Capacity 276,86 giờ được phân biệt rõ với Demand 180 giờ | [ ] | |
-| 23 | Focus Factor 0,75 và Available Hours 100 giờ/người có căn cứ | [ ] | |
-| 24 | Phân bổ sau cân bằng Huyền 44h, Thủy 43h, Hưng 44h, Khải 49h khớp tổng 180h | [ ] | |
-| 25 | Điều chuyển WBS 6.1 được mô tả nhất quán giữa File 02 và File 03 | [ ] | |
-| 26 | Dự phòng 15% = 27 giờ; tổng kế hoạch = 207 giờ | [ ] | |
-| 27 | Năng lực còn lại = 193 giờ; utilization được tính đúng | [ ] | |
+| 22 | Capacity 276,86 giờ được phân biệt rõ với Demand 180 giờ | [x] | File 01–02 |
+| 23 | Focus Factor 0,75 (giả định mô hình), Available Hours 69,21 giờ/người | [x] | 19 × 34/7 × 0,75; không tính trùng HID-01 |
+| 24 | Phân bổ mô hình sau cân bằng Huyền 44h, Thủy 43h, Hưng 44h, Khải 49h khớp 180h | [x] | 44+43+44+49=180; chưa là giờ thực tế |
+| 25 | Phương án điều chuyển đầu mối E của WBS 5.2 (#30) và 6.2 (#34) cho Thủy thống nhất File 02/03 | [ ] | Chờ PM và thành viên xác nhận, giữ assignee hiện tại |
+| 26 | Dự phòng 15% = 27 giờ; tổng kế hoạch = 207 giờ | [x] | 180 × 15%=27; 180+27=207 |
+| 27 | Năng lực còn lại = 69,86 giờ; utilization cơ bản 65,02%, gồm dự phòng 74,77% | [x] | 276,86−207=69,86; 180/276,857 và 207/276,857 |
 | 28 | Chi phí nhân công quy đổi, dự phòng và chi phí tiền mặt được phân biệt rõ | [ ] | |
-| 29 | Tổng dự toán quy đổi 12.972.000 VNĐ và mục tiêu chi tiền mặt 0 VNĐ khớp File 02 | [ ] | |
+| 29 | Dự toán quy đổi TH3 12.926.000 VNĐ và mục tiêu chi tiền mặt 0 VNĐ khớp File 02 | [x] | 11.240.000 + 1.686.000; BAC BTL tính riêng theo #37 |
 
 ## 4.6. Checklist quản lý, theo dõi và tính nhất quán
 
@@ -76,10 +76,10 @@
 |---|---:|---:|---:|
 | RBS và nguồn lực | 6 | Chưa tổng hợp | Chưa tổng hợp |
 | Skill Matrix, Skill Gap, SPOF | 8 | Chưa tổng hợp | Chưa tổng hợp |
-| PERT và WBS | 7 | Chưa tổng hợp | Chưa tổng hợp |
-| Capacity, cân bằng và dự toán | 8 | Chưa tổng hợp | Chưa tổng hợp |
+| PERT và WBS | 7 | 5 | 2 |
+| Capacity, cân bằng và dự toán | 8 | 6 | 2 |
 | Quản lý và tính nhất quán | 6 | Chưa tổng hợp | Chưa tổng hợp |
-| **Tổng** | **35** | **Chưa tổng hợp** | **Chưa tổng hợp** |
+| **Tổng** | **35** | **11 đạt đối chiếu tài liệu** | **24 chưa xác nhận** |
 
 **Cách tổng hợp:** Sau khi nhóm kiểm tra từng dòng, cập nhật số lượng đạt/chưa đạt và ghi đường dẫn bằng chứng. Không tự động coi tất cả tiêu chí là đạt.
 
