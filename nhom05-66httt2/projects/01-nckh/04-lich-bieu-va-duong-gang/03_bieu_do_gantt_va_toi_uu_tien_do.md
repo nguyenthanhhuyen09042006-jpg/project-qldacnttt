@@ -141,4 +141,13 @@ gantt
 | HID-02.2 | Hưng | 23/12/2026: 2,00h |
 | HID-02.3 | Khải | 23/12/2026: 0,25h; 24/12/2026: 0,75h |
 
-HID-01: Huyền: 2h (khe trống tuần đầu; lịch họp thật cần xác nhận); Thủy: 1h (khe trống tuần đầu; lịch họp thật cần xác nhận); Hưng: 1h (khe trống tuần đầu; lịch họp thật cần xác nhận); Khải: 1h (khe trống tuần đầu; lịch họp thật cần xác nhận). Không trùng slot một người, không vượt giới hạn tuần. Dự phòng 27h không đồng nhất đệm lịch 1,56 ngày; nếu phát sinh phải tính lại. Không dùng lịch mô hình để gán ngày hoàn thành thật.
+HID-01 (mô hình, không phải biên bản họp thực tế): phân bổ 5 person-hours trong tuần đầu theo slot 0–4h tương đối của ngày mô hình, không phải giờ đồng hồ.
+
+| Ngày mô hình | Người | Slot tương đối | Giờ |
+|---|---|---|---:|
+| 01/12/2026 | Huyền | 0–2h | 2 |
+| 01/12/2026 | Thủy | 0–1h | 1 |
+| 01/12/2026 | Hưng | 0–1h | 1 |
+| 02/12/2026 | Khải | 2–3h, sau 2h WBS 1.2 | 1 |
+
+Tải tuần 1 vẫn là Huyền 12h, Thủy 14,25h, Hưng 13h, Khải 7h; mỗi người/ngày ≤ 4h. Slot HID-01 của Huyền/Thủy/Hưng ngày 01/12 không có WBS; Khải ngày 02/12 chỉ có WBS 1.2 ở slot 0–2h. Hoạt động đồng bộ có thể không đồng thời; lịch họp/chấm công thực chỉ xác nhận từ biên bản. Không trùng slot một người, không vượt giới hạn tuần. Lịch cân bằng là baseline mô hình; mốc Project cũ được lưu tại Task02, phải cập nhật dự báo theo CR sau khi PM duyệt và thành viên xác nhận công việc còn lại; không điền ngày actual bằng model. Dự phòng 27h không đồng nhất đệm lịch 1,56 ngày; nếu phát sinh phải tính lại. Không dùng lịch mô hình để gán ngày hoàn thành thật.
