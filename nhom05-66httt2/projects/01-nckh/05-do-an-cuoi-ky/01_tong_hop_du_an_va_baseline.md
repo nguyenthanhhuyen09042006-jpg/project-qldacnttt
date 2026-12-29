@@ -96,3 +96,43 @@ Nguồn: rà soát nội dung kho và GitHub Issues ngày 28/12/2026. Chưa có 
 
 
 **Truy vết commit:** Một số commit web được GitHub tự đặt tiêu đề mô tả, dù đã nhập Refs #36; toàn bộ SHA thật được dẫn tại Issue #36. Commit Task02 68269e8 có Refs #36 trực tiếp. Không sửa lịch sử Git để đổi tiêu đề commit.
+
+
+## 6. Nhật ký ứng phó R01 – FINAL-08 / Issue #43 (29/12/2026)
+
+**Risk Owner:** Nguyễn Thanh Huyền (PM). **Chiến lược:** Mitigate. **Ràng buộc:** 28–30/12/2026; liên kết [#43](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/43), [#36](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/36), [#37](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/37). Kết quả dưới đây là kiểm tra tài liệu và dữ liệu Project có trợ lý AI hỗ trợ, không phải xác nhận nghiệm thu MVP hoặc phê duyệt của giảng viên.
+
+### 6.1. Bảng trước/sau và minh chứng kiểm tra lại
+
+| Hạng mục | Trước ứng phó | Kết quả kiểm tra ngày 29/12 | Minh chứng / kết luận |
+|---|---|---|---|
+| Scope / Estimate | 232h trên 34 Issue, 30 ô lệch E | Đọc trực tiếp Table: 34/34 mã WBS khớp từng E, tổng 170h; 19 lá cấp 2 + 15 lá cấp 3 | [48b28e5](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/48b28e5857ea2e0c837b3962fc8ebfaf9657c718); PASS |
+| PERT | Cần thống nhất tổng O/M/P và HID | Tái tính từng dòng: 36/36 E=(O+4M+P)/6 đúng; tổng 119/180/241h, E=170+5+5=180h, sigma tổng 3,73h | [ad1d6d7](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/ad1d6d774407cb3b71d2fe811f50977e76401951); PASS |
+| Capacity | 400h (100h/người) | 19×34/7×0,75×4=276,857143h; 69,214286h/người. Cũ cao hơn 123,14h; nếu dùng 400h, utilization giả thấp 45% cơ bản / 51,75% gồm dự phòng | [5036083](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/50360839b4a5d72a30a7afe78bdeaa5e60700452); PASS về tính toán |
+| Cân bằng tải | Phân bổ 48–43–48–41; ngưỡng cũ 100h/người còn trong mục 3.6 Task03 | E=44–43–44–49h; +15%=50,60–49,45–50,60–56,35h; tổng 207h, còn 69,86h; utilization 65,02% / 74,77%. Ngưỡng kiểm soát đúng 69,214286h/người, không dùng 100h | [df4544f](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/df4544f63b38502c21e2b2f76fc3e3692f1a269f); chờ PM duyệt đầu mối #30/#34 và sửa ngưỡng ở tệp nguồn |
+| CPM | 24,75 ngày theo mạng FS thiếu | Forward/backward pass 35/35 hoạt động hợp lệ, 175h mạng + 5h HID-01 ngoài mạng; DCP=29,50d, 21 găng; variance 0,625 ngày², sigma=0,790569, Z=5,69 | [b7c5472](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/b7c547288602f923648844e2179733da46a0e4ef); PASS mô hình |
+| Gantt | Mốc Project cũ khác FS mới | Kiểm tra tổng giờ theo ngày của 175h mạng: không quá 4h/người/ngày; cộng HID-01 theo tuần, không quá 14,25h/người/tuần (tuần cuối 12h); model 32,4375 ngày, đệm 1,5625 ngày. HID-01 chưa có ngày/slot họp thực tế | [065b899](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/065b899c61ac6e29174f63cc1f8384fb3d852b38); PASS kế hoạch, không phải giờ thực |
+| BAC | Có nguy cơ lấy Capacity 276,86/400h hoặc 207h làm đầu vào dự toán | Dùng E=180h, không lấy capacity hoặc cộng lặp 27h. BAC=(180×r + C_hạ_tầng)×1,10; r thuộc khoảng 150.000–250.000 VND/h theo đề. Hưng #37 xác định r, C, PV và kiểm tra tổng PV=BAC | PENDING, chưa có tệp 02 hoặc BAC được duyệt |
+
+**Kiểm tra số liệu BAC:** Tiền nhân công quy đổi trước dự phòng là 27–45 triệu VND theo khoảng đơn giá đề bài. Nếu lấy 207h thay 180h rồi cộng tiếp 10%, sai thêm 4,455–7,425 triệu VND (cùng đơn giá, cùng chi phí hạ tầng). Đây là phân tích độ nhạy, không phải BAC chính thức hoặc tiền đã chi.
+
+### 6.2. Sai lệch lịch còn tồn tại và hành động kiểm soát
+
+So sánh Start Date của kế nhiệm với Target Date của tiền nhiệm trong bảng Project trực tiếp (FS lag=0) thấy 15 cạnh có Start sớm hơn Target: #2→#3, #6→#7, #10→#11, #10→#13, #14→#15, #14→#17, #17→#18, #29→#18, #27→#20, #20→#21, #29→#30, #30→#32, #31→#32, #33→#34, #34→#35. Ví dụ #21 Start 14/12 nhưng #20 Target 20/12; #18 Start 12/12 nhưng #29 Target 27/12. Đây là **mốc kế hoạch cũ** chứ không chứng minh thứ tự thực hiện thực tế. Không ghi đè lịch sử hoặc đổi trạng thái để làm đẹp số liệu; #32 vẫn closed / Project Todo, chờ QA. Khải đối chiếu FS/Gantt và đề xuất lịch cập nhật theo CR, PM duyệt rồi mới đồng bộ các trường kế hoạch; ghi ngày hiệu lực và giữ snapshot cũ. Mốc BTL khác mốc MVP: 28/12/2026 đến khóa kho 14/01/2027, bảo vệ 15/01/2027.
+
+### 6.3. Đánh giá rủi ro còn lại và bàn giao
+
+| Risk | P | I | P×I | Trạng thái / cơ sở |
+|---|---:|---:|---:|---|
+| R01 trước Mitigate | 5 | 5 | 25 | Cao; số liệu tài liệu và Project mâu thuẫn |
+| R01 sau kiểm tra (đề xuất) | 4 | 5 | 20 | Cao; số học đã đồng bộ nhưng còn 15 cạnh lịch sử lệch FS, đầu mối E và BAC chưa duyệt |
+| Mục tiêu sau nghiệm thu | 2 | 5 | 10 | Chưa đạt; chỉ đánh giá lại khi có PM/QA và BAC/PV đã xác nhận |
+
+P/I thang 1–5; mức cao đề xuất ≥15; giữ nhãn risk:high và Issue mở. Trigger: bất kỳ mã WBS/Estimate/E lệch; quỹ giờ sai; FS hoặc mốc găng thay đổi; dự báo tải vượt 69,214286h/người; PV tổng khác BAC; HSMT không khớp BAC. PM kiểm tra khi có thay đổi và trước các milestone.
+
+- [x] Kiểm tra WBS–PERT–CPM–Project, công thức capacity và chi phí đầu vào; có bảng trước/sau và SHA thật.
+- [ ] PM duyệt thay đổi lịch, 3 Baseline, đầu mối #30/#34 và phản biện GVHD trong #36.
+- [ ] Hưng (#37) xác nhận BAC, PV, chuyển dòng R01 vào Risk Register (P=4, I=5, score=20 đề xuất, Mitigate, owner PM, link #43). Không tạo hoặc ghi đè tệp 02 của Hưng.
+- [ ] Khải kiểm tra lịch/FS, #32 và đầu vào HSMT; PM đánh giá lại residual score và nghiệm thu #43.
+
+**Điều kiện Done:** các cổng trên đạt, có review độc lập và link commit thật; dùng Refs #43 khi bàn giao, Closes #43 khi nghiệm thu. Tại thời điểm kiểm tra Project có đủ 10 thẻ FINAL-01..10, các mốc và assignee; 3 thẻ risk:high #43–45; #43 đã In Progress. Không chụp ảnh final thay cho minh chứng cuối kỳ.
