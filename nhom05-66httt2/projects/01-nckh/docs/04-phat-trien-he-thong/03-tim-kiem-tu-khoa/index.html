@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tìm kiếm tài liệu | Smart Study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#24344c;font:15px/1.5 Arial,sans-serif}
+header{background:linear-gradient(120deg,#2563eb,#1e40af);color:white;padding:20px max(5%,calc((100% - 1000px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px}
+header strong{font-size:24px}header a{color:white}main{max-width:1000px;margin:28px auto;padding:0 18px}
+h1{font-size:27px;color:#1e3a8a;margin:0 0 5px}h2{font-size:18px;color:#1e40af;margin:0 0 8px}
+p{margin:6px 0}.muted{color:#60738a}.card{background:white;padding:20px;border:1px solid #e0e7f2;border-radius:12px;margin:16px 0;box-shadow:0 3px 12px #183b7010}
+label{display:block;margin:10px 0 6px;font-weight:bold}input,select{width:100%;border:1px solid #b8c6d8;border-radius:8px;padding:11px;font:inherit;background:white;color:inherit}
+input:focus,select:focus,button:focus-visible{outline:2px solid #93c5fd;outline-offset:1px}
+button{background:#2563eb;color:white;border:0;border-radius:8px;padding:11px 18px;font:inherit;font-weight:bold;cursor:pointer}button.alt{background:#e8edf6;color:#304763}button:disabled{opacity:.5;cursor:default}
+.row{display:flex;gap:12px;align-items:end;flex-wrap:wrap}.row>div{flex:1;min-width:170px}.row>div.wide{flex:2;min-width:260px}
+.login{max-width:480px}.login button{margin-top:15px}#msg{padding:12px 15px;border-radius:8px;background:#e0f2fe;color:#164e63}.error{background:#fee2e2!important;color:#991b1b!important}
+.result{border:1px solid #dbe4ef;background:white;border-radius:11px;padding:18px;margin-top:12px}.result h2{margin-bottom:6px}
+.tag{display:inline-block;background:#e9effa;color:#304763;border-radius:99px;padding:4px 10px;margin:5px 4px 0 0;font-size:13px}.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px}
+[hidden]{display:none!important}@media(max-width:650px){header{padding:16px}main{margin-top:18px}.row>*{width:100%}.controls{flex-wrap:wrap}}
+</style>
+</head>
+<body><header><strong>Smart Study</strong><a href="/">Tài khoản sinh viên</a></header>
+<main><h1>Tìm kiếm tài liệu học tập</h1>
+<p class="muted">Tìm từ khóa theo tiêu đề, mô tả, môn học, chủ đề và nội dung trích xuất của tài liệu đã duyệt.</p>
+<p id="msg" role="status" aria-live="polite" hidden></p>
+<section class="card login" id="loginPanel"><h2>Đăng nhập</h2><form id="loginForm">
+<label for="login">Email hoặc mã sinh viên</label><input id="login" autocomplete="username" required maxlength="150">
+<label for="password">Mật khẩu</label><input id="password" type="password" autocomplete="current-password" required maxlength="72">
+<button type="submit">Đăng nhập</button></form><p class="muted">Chưa có tài khoản? <a href="/">Đăng ký tại mô-đun #16</a>.</p></section>
+<section id="searchPanel" hidden>
+<div class="controls"><span id="signedUser"></span><button class="alt" id="logout">Đăng xuất</button></div>
+<form id="searchForm" class="card"><label for="q">Từ khóa</label>
+<div class="row"><div class="wide"><input id="q" required maxlength="200" placeholder="Ví dụ: chuẩn hóa, co so du lieu, Python"></div><button id="submitSearch" type="submit">Tìm kiếm</button></div>
+<div class="row"><div><label for="course">Môn học</label><select id="course"><option value="">Tất cả môn học</option></select></div>
+<div><label for="topic">Chủ đề</label><select id="topic"><option value="">Tất cả chủ đề</option></select></div>
+<div><label for="size">Kết quả mỗi trang</label><select id="size"><option>5</option><option selected>10</option><option>20</option></select></div></div></form>
+<p id="engine" class="muted"></p><h2 id="resultHeading" aria-live="polite">Nhập từ khóa để tìm tài liệu.</h2>
+<div id="results"></div><div id="pagination" class="controls" hidden><button id="prev" class="alt">Trang trước</button><span id="pageText"></span><button id="next" class="alt">Trang sau</button></div>
+</section></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id); let token=null, query=null, page=1, total=0, busy=false;
+function notice(s,error=false){$("msg").textContent=s;$("msg").classList.toggle("error",error);$("msg").hidden=false}
+function clearNotice(){$("msg").hidden=true}
+function reset(){token=null;query=null;$("searchPanel").hidden=true;$("loginPanel").hidden=false;$("results").replaceChildren();$("pagination").hidden=true;$("resultHeading").textContent="Nhập từ khóa để tìm tài liệu.";$("searchForm").reset()}
+async function api(path,method="GET",data){
+ const headers={Accept:"application/json"};if(token)headers.Authorization="Bearer "+token;if(data!==undefined)headers["Content-Type"]="application/json";
+ const res=await fetch("/api/v1"+path,{method,headers,body:data===undefined?undefined:JSON.stringify(data)});
+ const json=await res.json();if(!res.ok){if(token&&(res.status===401||res.status===403))reset();throw Error(json.error?.message||"Lỗi máy chủ.")}return json.data;
+}
+function populate(id,list,label){const s=$(id);s.replaceChildren(new Option(label,""));for(const item of list)s.add(new Option(item.name,item.id))}
+$("loginForm").addEventListener("submit",async e=>{e.preventDefault();const button=e.target.querySelector("button");button.disabled=true;
+ try{const r=await api("/auth/login","POST",{login:$("login").value,password:$("password").value});if(r.user.role!=="student")throw Error("Chức năng chỉ dành cho sinh viên.");
+ token=r.access_token;$("password").value="";const f=await api("/search/keyword/facets");populate("course",f.courses,"Tất cả môn học");populate("topic",f.topics,"Tất cả chủ đề");
+ $("engine").textContent=f.engine==="postgresql-fts"?"Nguồn tìm kiếm: PostgreSQL Full-Text Search":"Nguồn tìm kiếm: SQLite (bản chạy thử)";$("signedUser").textContent=r.user.full_name;$("loginPanel").hidden=true;$("searchPanel").hidden=false;clearNotice();
+ }catch(err){reset();notice(err.message,true)}finally{button.disabled=false}});
+function element(tag,text,className){const el=document.createElement(tag);el.textContent=text;if(className)el.className=className;return el}
+async function search(targetPage){
+ if(!query||busy)return;busy=true;$("submitSearch").disabled=true;$("prev").disabled=true;$("next").disabled=true;$("pagination").hidden=true;$("results").replaceChildren();
+ $("resultHeading").textContent="Đang tìm kiếm…";clearNotice();
+ try{const params=new URLSearchParams({...query,page:String(targetPage)});const r=await api("/search/keyword?"+params);page=r.page;total=r.total;
+ $("resultHeading").textContent=r.total? r.total+" tài liệu phù hợp":"Không tìm thấy tài liệu phù hợp.";
+ for(const item of r.items){const article=element("article","","result");article.append(element("h2",item.title),element("p",item.course+" · "+item.file_type.toUpperCase(),"muted"),element("p",item.snippet||"Không có đoạn mô tả."));
+ const tags=element("div","");for(const topic of item.topics)tags.append(element("span",topic,"tag"));tags.append(element("span","Điểm khớp: "+Number(item.score).toFixed(3),"tag"));article.append(tags);$("results").append(article)}
+ const pages=Math.max(1,Math.ceil(total/r.page_size));$("pageText").textContent="Trang "+page+" / "+pages;$("pagination").hidden=!total;$("prev").disabled=page<=1;$("next").disabled=page>=pages;
+ }catch(err){$("resultHeading").textContent="Chưa có kết quả.";notice(err.message||"Không kết nối được máy chủ.",true)}finally{busy=false;$("submitSearch").disabled=false}
+}
+$("searchForm").addEventListener("submit",e=>{e.preventDefault();if(busy)return;const q=$("q").value.trim();if(!q){notice("Vui lòng nhập từ khóa.",true);return}
+ query={q,page_size:$("size").value};if($("course").value)query.course_id=$("course").value;if($("topic").value)query.topic_id=$("topic").value;search(1)});
+$("prev").addEventListener("click",()=>search(page-1));$("next").addEventListener("click",()=>search(page+1));
+$("logout").addEventListener("click",async()=>{try{await api("/auth/logout","POST");reset();notice("Đã đăng xuất.")}catch(err){reset();notice("Đã xóa phiên trên trình duyệt, máy chủ chưa xác nhận.",true)}});
+</script></body></html>

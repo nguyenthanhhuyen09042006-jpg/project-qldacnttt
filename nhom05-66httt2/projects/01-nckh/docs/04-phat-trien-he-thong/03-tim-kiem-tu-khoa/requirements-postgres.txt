@@ -1,0 +1,2 @@
+# Optional: use only when connecting to the actual PostgreSQL document database.
+psycopg2-binary>=2.9,<3
