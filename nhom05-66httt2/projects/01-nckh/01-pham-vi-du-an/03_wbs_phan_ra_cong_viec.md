@@ -119,7 +119,7 @@ Giai đoạn này đảm bảo dự án được định hướng đúng mục t
 - **Sản phẩm bàn giao:** Bảng công việc trên GitHub Projects và bộ tài liệu trong `02-github-projects/` (`01`–`04`).
 - **Tiêu chí nghiệm thu:**
   - [ ] Ánh xạ đủ 34 gói WBS sang Issues `#2`–`#35`, hiển thị đầy đủ `Table`, `Board`, `Roadmap`.
-  - [ ] Có quy chế đồng bộ trạng thái (`Todo` / `In Progress` / `Done`) và cơ chế xử lý chậm tiến độ.
+  - [ ] Có quy chế đồng bộ trạng thái (`Todo` → `In Progress` → `In Review` → `Done`; chỉ Done sau khi có đầu ra và review) và cơ chế xử lý chậm tiến độ.
 
 #### 1.4. Quản lý rủi ro và tổng hợp báo cáo dự án
 
