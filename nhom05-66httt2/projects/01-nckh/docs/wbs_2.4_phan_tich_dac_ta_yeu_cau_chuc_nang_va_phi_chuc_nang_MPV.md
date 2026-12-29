@@ -70,7 +70,7 @@ Từ dữ liệu khảo sát ($N = 8$), thứ tự ưu tiên các nhóm chức n
 ## 5. Đặc tả yêu cầu phi chức năng (Non-Functional Requirements)
 
 - **Tính dễ sử dụng (Usability):** Giao diện rõ ràng, trực quan, thao tác tải lên, phân loại theo môn/chủ đề, tìm kiếm và xem gợi ý ít bước; hiển thị thông báo trạng thái và lỗi dễ hiểu cho cả `Student` và `Admin` trên máy tính lẫn trình duyệt di động.
-- **Hiệu năng & Khả năng đáp ứng (Performance & Responsiveness):** Giao diện phản hồi nhanh khi lọc hoặc chuyển trang; tìm kiếm từ khóa/bộ lọc, tìm kiếm ngữ nghĩa và gợi ý trên tập dữ liệu MVP đáp ứng kịp thời, tránh đứng giao diện khi xử lý tài liệu hoặc truy vấn.
+- **Hiệu năng & Khả năng đáp ứng (Performance & Responsiveness):** Giao diện phản hồi nhanh khi lọc hoặc chuyển trang. Mục tiêu WBS 4.3.3, 4.4.3, 5.3: thời gian phản hồi trung bình tìm kiếm < 500 ms, gợi ý < 100 ms trên tập mẫu MVP 40–60 tài liệu. Đo từ lúc Backend nhận yêu cầu đến lúc trả kết quả; dùng cùng máy, dữ liệu, cấu hình model/chỉ mục đã nạp, 15–20 truy vấn và 3 kịch bản gợi ý. Ghi thời gian từng lượt, trung bình, cấu hình, ngày đo và Pass/Fail tại #31/#38; báo cáo riêng cold start và lỗi. Đây là tiêu chí mục tiêu, chưa phải kết quả đo.
 - **An toàn & Phân quyền truy cập (Security & Access Control):** Xác thực tài khoản an toàn, phân quyền đúng giữa `Student` và `Admin`, kiểm soát quyền sở hữu khi chỉnh sửa/xóa tài liệu, và chỉ đưa tài liệu đã duyệt (`approved`) vào kết quả tìm kiếm/gợi ý công khai.
 - **Khả năng bảo trì & Khả năng mở rộng (Maintainability & Scalability):** Tách biệt rõ các thành phần giao diện, nghiệp vụ/API, lưu trữ dữ liệu và xử lý tìm kiếm/gợi ý để dễ bảo trì, nâng cấp hoặc mở rộng về sau.
 
