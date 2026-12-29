@@ -71,7 +71,7 @@ SPOF (Single Point of Failure) là điểm phụ thuộc vào một cá nhân ho
 ### Ngưỡng cần xem xét lại kế hoạch
 
 - Một WBS có giờ thực tế vượt ước lượng M hoặc có nguy cơ vượt P: đánh giá nguyên nhân và cập nhật dự báo.
-- Một thành viên có nguy cơ vượt 100 giờ khả dụng: điều chuyển công việc hoặc điều chỉnh phạm vi.
+- Một thành viên có dự báo (E + phần dự phòng được phân bổ) vượt **69,2142857h** khả dụng trong 34 ngày, hoặc vượt 14,25h/tuần hiệu dụng (tuần cuối 6 ngày: tối đa 12h theo mô hình Gantt): cảnh báo PM, điều chuyển công việc hoặc điều chỉnh phạm vi qua Change Request; cập nhật đồng thời PERT, Gantt, Estimate và BAC. Không dùng ngưỡng 100h/người của phương án capacity 400h cũ.
 - Người chính của Backend/NLP không thể tiếp tục: kích hoạt phương án Backup và ưu tiên MVP tối thiểu.
 - Phát sinh chi phí tiền mặt: cập nhật dự toán, xin ý kiến nhóm trước khi sử dụng.
 - Nếu tổng nỗ lực dự báo vượt 180 giờ cơ bản hoặc dự phòng 27 giờ có nguy cơ không đủ: cập nhật File 02, File 03 và File 04 đồng thời.
