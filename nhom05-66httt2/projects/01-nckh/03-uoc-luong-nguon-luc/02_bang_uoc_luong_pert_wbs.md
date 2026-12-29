@@ -17,7 +17,7 @@
 
 ## 2.1. Phương pháp và quy ước ước lượng PERT
 
-Áp dụng phương pháp Bottom-Up kết hợp PERT 3 điểm cho 34 gói WBS cấp 3 (từ `1.1` đến `6.3`) và 02 công việc ẩn (`HID-01`, `HID-02`). Tổng cộng 36 dòng ước lượng.
+Áp dụng phương pháp Bottom-Up kết hợp PERT 3 điểm cho 34 gói lá WBS (19 gói cấp 2 và 15 gói cấp 3, từ `1.1` đến `6.3`) và 02 công việc ẩn (`HID-01`, `HID-02`). Tổng cộng 36 dòng ước lượng.
 
 | Ký hiệu | Ý nghĩa |
 |---|---|
