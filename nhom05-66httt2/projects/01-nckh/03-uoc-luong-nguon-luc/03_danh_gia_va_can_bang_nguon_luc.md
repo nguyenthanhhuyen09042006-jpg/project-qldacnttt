@@ -62,7 +62,7 @@ SPOF (Single Point of Failure) là điểm phụ thuộc vào một cá nhân ho
 | Nội dung theo dõi | Cách thực hiện | Tần suất | Người chịu trách nhiệm |
 |---|---|---|---|
 | Giờ kế hoạch và giờ thực tế | Cập nhật Estimate/Actual hoặc ghi nhận thời gian trong GitHub Projects/Issue | Sau mỗi phiên làm việc | Từng thành viên; Huyền tổng hợp |
-| Tiến độ WBS | Cập nhật trạng thái To do / In progress / Done, liên kết Issue và PR | Ít nhất 2 lần/tuần | Huyền |
+| Tiến độ WBS | Cập nhật Todo → In Progress → In Review → Done, liên kết Issue và commit/PR; chỉ Done sau review và nghiệm thu. Theo dõi lịch CPM/Gantt mô hình riêng với mốc Project thực tế; cập nhật mốc dự báo sau Change Request, giữ lịch sử gốc | Ít nhất 2 lần/tuần | Huyền |
 | Skill Gap | Kiểm tra tác vụ thực hành và cập nhật mức kỹ năng | Sau mỗi buổi đào tạo hoặc khi đổi nhiệm vụ | Người hướng dẫn và người học |
 | SPOF/Backup | Kiểm tra người dự phòng có thể chạy lại quy trình | Sau mỗi lần chuyển giao | Hưng, Khải và Huyền |
 | Thiết bị | Hoàn tất kiểm kê cấu hình 3 máy còn lại | Trước khi triển khai/tích hợp | Chủ sở hữu thiết bị |
