@@ -136,3 +136,27 @@ P/I thang 1–5; mức cao đề xuất ≥15; giữ nhãn risk:high và Issue m
 - [ ] Khải kiểm tra lịch/FS, #32 và đầu vào HSMT; PM đánh giá lại residual score và nghiệm thu #43.
 
 **Điều kiện Done:** các cổng trên đạt, có review độc lập và link commit thật; dùng Refs #43 khi bàn giao, Closes #43 khi nghiệm thu. Tại thời điểm kiểm tra Project có đủ 10 thẻ FINAL-01..10, các mốc và assignee; 3 thẻ risk:high #43–45; #43 đã In Progress. Không chụp ảnh final thay cho minh chứng cuối kỳ.
+
+
+## 7. Nhật ký khắc phục bổ sung, kiểm tra lại ngày 29/12/2026
+
+Phạm vi: kế thừa Task 01–04, thao tác trên nhánh nhóm, không sửa main/template. Kết quả đối chiếu tài liệu có trợ lý AI hỗ trợ; không thay thế xác nhận của thành viên hoặc GVHD.
+
+| Hạng mục | Trước sửa | Sau sửa | Commit SHA thật |
+|---|---|---|---|
+| Task 01 / WBS | Luồng thiếu In Review | 4 trạng thái, có review trước Done | [2af12e9](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/2af12e9fa347594ec3fc21aa981b5116802dee67) |
+| Task 01 / SRS | NFR chung chung | Mục tiêu trung bình tìm kiếm <500ms, gợi ý <100ms; quy định test | [0289267](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/028926752913640d08e2a7ee58b51d446b462261) |
+| Task 01 / Wireframe | Link giữ chỗ, 5 ảnh chưa render, thiếu admin | Liên kết repo; 3 admin low-fidelity, chờ xác nhận thiết kế gốc | [a9ee576](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/a9ee576d9ddd8542144f6d3c85226920e4798777) |
+| Task 02 / Cấu hình | 12 Priority lệch label, Boar và View 6 | Đồng bộ theo label, Board và BTL - Roadmap | [fc851f1](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/fc851f1a07a7c2472286c404fa8ec911097e887b) |
+| Task 02 / Bảng ánh xạ | 15 cạnh FS lệch kế hoạch; Issue status chưa nhất quán | Bảo toàn snapshot, bảng CR-FINAL-01 và trạng thái mới | [6711d55](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/6711d55459ba123db914ebdf81c553c1a888c522) |
+| Task 03 / 01 | 193h dư, Focus Factor có thể tính trùng họp | 69,86h, tách HID-01 | [7ccf40d](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/7ccf40d106f2b116a288aea282c0339a4b660d1f) |
+| Task 03 / 02 | 4.5.2 thiếu σ, tiêu đề WBS cấp 3 | σ=0,33 và 34 gói lá đến cấp 3 | [ec87d34](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/ec87d340f8ee8bd7d1285020dce721c5d5a3e8c9) |
+| Task 03 / 03 | Luồng thiếu In Review | Thêm review, theo dõi baseline và CR | [42bf3ea](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/42bf3ea084bcc9edb194b029b5f1db5cd3206049) |
+| Task 03 / 04 | 5 mục checklist dùng nội dung/số cũ | Sửa 15,23,25,27,29; 11/35 đạt đối chiếu tài liệu; 24 chưa xác nhận | [d3dfb86](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/d3dfb8677b8198bb580b72adaa55227717af69e4) |
+| Task 04 / 03 | HID-01 chưa có slot | 5h phân theo ngày, không đè slot; giữ CPM 29,50d, lịch 32,4375d | [40b10ed](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/commit/40b10ed251c16a09792a62bcd3bc475fce3b370a) |
+
+**Issue và Project thực tế:** #5 cập nhật Depends on #3; #12 mở lại In Review (wireframe); #15 mở lại In Progress (prototype localStorage, RACI Huyền R, chưa có CSDL); #32 mở lại Todo (chưa có chứng cứ QA). Không xóa lịch sử hay hạ điều kiện hoàn thành. 34 WBS: 9 Done, 3 In Review, 4 In Progress, 18 Todo; 9 Closed, 25 Open. Tổng estimate 170h và PERT 180h; capacity 276,86h, 207h gồm dự phòng 15%, còn 69,86h. 12 Priority đồng bộ label hiện có, Boar → Board, View 6 → BTL - Roadmap.
+
+**Phần phải xác nhận tiếp:** 15 cạnh FS lịch cũ lệch mạng theo CR-FINAL-01 (Task02 File 02), chưa tự gán lại kế hoạch khi không có actual/công việc còn lại. Khải đối chiếu, PM duyệt trước cập nhật ngày dự báo; Hưng xác nhận BAC=(180×r+C_hạ tầng)×1,10 và PV; Thủy/Hưng nghiệm thu wireframe, Huyền/Hưng kiểm tra tích hợp hồ sơ, Khải/Hưng báo cáo QA. Giữ #36/#43 In Review sau bàn giao (không Closes và không dùng ảnh final trước nghiệm thu). R01 còn cao (đề xuất P×I=4×5=20); mục tiêu 2×5=10 sau đủ chứng cứ.
+
+Một số commit web bị gợi ý tự động ghi đè tiêu đề [final] trong lúc lưu; các SHA ở bảng là commit thực, không sửa lại lịch sử Git. Commit bản cập nhật nhật ký và bảng ánh xạ có [final], Refs #36/#43.
