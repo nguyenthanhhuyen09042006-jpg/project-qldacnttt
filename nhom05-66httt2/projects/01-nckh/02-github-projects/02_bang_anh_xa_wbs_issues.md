@@ -42,3 +42,28 @@ Ngày Start/Target là mốc lịch sử theo Task 02, không phải ngày thự
 | [#35](https://github.com/nguyenthanhhuyen09042006-jpg/project-qldacnttt/issues/35) | 6.3 | Chuẩn bị báo cáo tổng kết, slide và demo nghiệm thu | Khải, Hưng, Huyền, Thủy | Huyền | 01/01/2027 | 02/01/2027 | 01/01/2027 | 02/01/2027 | 24 | 5 | #34, #4, #5 | GĐ6 - Triển khai MVP và Bàn giao | open / Todo |
 
 34 Issues, tổng Estimate cũ 232h, 30/34 khác PERT, đã sửa thực tế 30/30 ô trên Project ngày 28/12/2026, kiểm tra lại đủ 34 dòng và tổng 170h. Chuẩn PERT: 170h + 10h HID = 180h. #31 trước thiếu milestone, đã gán GĐ5 và kiểm chứng trên Project; #32 Issue closed nhưng Project Todo, cần QA nghiệm thu lại. Cột Estimate cũ là ảnh chụp số liệu trước sửa, không đổi lịch sử để khớp báo cáo. Ngày kế hoạch FS mới xem Gantt Task04.
+
+
+## Rà soát trạng thái và kế hoạch ngày 29/12/2026 (Refs #36 #43)
+
+Bảng trên bảo toàn snapshot trước rà soát, không dùng các ngày kế hoạch cũ làm actual. Các thay đổi thật: #12 closed/Done → open/In Review (wireframe đã bổ sung, chờ review); #15 closed/Done → open/In Progress (prototype, chưa tích hợp CSDL; RACI đã sửa); #32 closed/Todo → open/Todo (chưa đủ báo cáo QA); #5 mô tả đã sửa Depends on #3. Giữ nguyên assignee, estimate, milestone. 34 WBS: 170h; tổng PERT 180h gồm 2 HID.
+
+| Cạnh FS | Target tiền nhiệm cũ | Start kế nhiệm cũ |
+|---|---|---|
+| #2 → #3 | 01/12/2026 | 30/11/2026 |
+| #6 → #7 | 06/12/2026 | 05/12/2026 |
+| #10 → #11 | 11/12/2026 | 08/12/2026 |
+| #10 → #13 | 11/12/2026 | 10/12/2026 |
+| #14 → #15 | 15/12/2026 | 13/12/2026 |
+| #14 → #17 | 15/12/2026 | 12/12/2026 |
+| #17 → #18 | 13/12/2026 | 12/12/2026 |
+| #29 → #18 | 27/12/2026 | 12/12/2026 |
+| #27 → #20 | 24/12/2026 | 18/12/2026 |
+| #20 → #21 | 20/12/2026 | 14/12/2026 |
+| #29 → #30 | 27/12/2026 | 26/12/2026 |
+| #30 → #32 | 29/12/2026 | 28/12/2026 |
+| #31 → #32 | 29/12/2026 | 28/12/2026 |
+| #33 → #34 | 01/01/2027 | 30/12/2026 |
+| #34 → #35 | 02/01/2027 | 01/01/2027 |
+
+**CR-FINAL-01 (đề xuất, chưa triển khai):** 15 cạnh có Start kế nhiệm sớm hơn Target tiền nhiệm. Mạng FS và lịch cân bằng đã hiệu chỉnh ở [Task04 File 01](../04-lich-bieu-va-duong-gang/01_quan_he_phu_thuoc_va_thoi_luong.md) và [Task04 File 03](../04-lich-bieu-va-duong-gang/03_bieu_do_gantt_va_toi_uu_tien_do.md); đó là lịch mô hình 30/11–02/01, không phải dự báo đã xác nhận tại ngày 29/12. Khải đối chiếu công việc còn lại, actual và nguồn lực; PM phê duyệt ngày dự báo hợp lệ rồi cập nhật Start/Target đang mở, giữ snapshot trước/sau. Không gán ngày quá khứ làm ngày thực hiện; không tự gia hạn MVP hoặc thay mốc BTL (khóa 14/01, thi 15/01).
