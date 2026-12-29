@@ -37,7 +37,7 @@ Dự án tập trung thực hiện hai khối công việc chính gồm **phạm
    - Quản lý thông tin tài khoản sinh viên (trạng thái hoạt động, đổi mật khẩu) và phân quyền cơ bản giữa **Sinh viên** và **Quản trị viên**.
 
 2. **Nhóm chức năng 2 – Quản lý tài liệu (`WBS 4.2`):**
-   - Tải lên tài liệu học tập thuộc các định dạng phổ biến (`PDF`, `DOCX`, `PPTX`...) kèm thông tin mô tả cơ bản.
+   - Tải lên tài liệu học tập thuộc các định dạng phổ biến (`PDF`, `DOCX`, `PPTX` có lớp văn bản, tối đa 20 MB/tệp theo đặc tả MVP) kèm thông tin mô tả cơ bản.
    - Gắn nhãn và phân loại tài liệu theo **môn học**, **chủ đề** và **định dạng**.
    - Xem chi tiết/xem trước, tải xuống, cập nhật thông tin và xóa tài liệu thuộc quyền quản lý.
 
@@ -58,9 +58,12 @@ Dự án tập trung thực hiện hai khối công việc chính gồm **phạm
 
 ### 2.3.2. Phạm vi hoạt động dự án theo giai đoạn
 
+Phạm vi công việc có 34 gói lá WBS (19 gói cấp 2, 15 gói cấp 3 thuộc GĐ4); 7 nhóm loại trừ tại mục 2.4 không đưa vào WBS.
+
 - **Quản lý dự án (`WBS 1.0`):** Lập bộ hồ sơ khởi tạo và phạm vi (Tổng quan & Mục tiêu, Tuyên bố phạm vi, WBS, RACI & Kiểm soát phạm vi), theo dõi tiến độ trên GitHub Projects, quản lý rủi ro và tổng hợp báo cáo.
 - **Nghiên cứu và phân tích yêu cầu (`WBS 2.0`):** Khảo sát nhu cầu sinh viên, nghiên cứu giải pháp NLP/Embedding/Semantic Search và phương pháp gợi ý tài liệu, đặc tả yêu cầu chức năng – phi chức năng cho MVP.
 - **Thiết kế hệ thống và dữ liệu (`WBS 3.0`):** Thiết kế kiến trúc tổng thể, lược đồ CSDL quan hệ và cấu trúc lưu vector ngữ nghĩa, giao diện (Wireframe) và đặc tả API/luồng xử lý.
+- **Phát triển MVP (`WBS 4.0`):** 15 gói cấp 3 thuộc 5 nhóm chức năng tại mục 2.3.1.
 - **Kiểm thử và đánh giá (`WBS 5.0`):** Chuẩn bị bộ dữ liệu tài liệu mẫu (thuộc một số môn học CNTT/HTTT), kiểm thử chức năng cho 5 nhóm chức năng, đánh giá thử nghiệm chất lượng tìm kiếm ngữ nghĩa và gợi ý, khắc phục lỗi.
 - **Đóng gói và bàn giao (`WBS 6.0`):** Đóng gói phiên bản MVP chạy ổn định trên môi trường demo, hoàn thiện tài liệu hướng dẫn sử dụng, báo cáo tổng kết và slide trình bày.
 
@@ -122,9 +125,9 @@ Mỗi sản phẩm bàn giao chỉ được coi là hoàn thành và đạt yêu
 - **Về môi trường demo:** Khi báo cáo nghiệm thu, thiết bị trình diễn có kết nối Internet ổn định (nếu cần tải model hoặc truy cập kho mã nguồn/dịch vụ liên quan).
 
 ### 2.7.2. Các ràng buộc (Constraints)
-- **Ràng buộc thời gian:** Dự án phải hoàn thành các mốc bàn giao đúng theo lịch học phần Quản Lý Dự Án CNTT và tiến độ nghiên cứu của nhóm trong học kỳ.
+- **Ràng buộc thời gian:** Mốc kế hoạch MVP 30/11/2026–02/01/2027 (34 ngày lịch); hoàn thiện hồ sơ BTL 28/12/2026–14/01/2027; thi 15/01/2027.
 - **Ràng buộc nhân lực:** Đội ngũ gồm 04 sinh viên kiêm nhiệm nhiều vai trò (PM, BA, Dev, Data/QA) và đồng thời học các môn học khác nên khối lượng tính năng phải giới hạn ở mức MVP.
-- **Ràng buộc chi phí & hạ tầng:** Dự án không có ngân sách thương mại; ưu tiên sử dụng các công cụ, thư viện mã nguồn mở và gói miễn phí (ReactJS, Python/FastAPI, PostgreSQL/MySQL, GitHub, Draw.io...). Lưu ý các lựa chọn công nghệ hiện là định hướng ban đầu và sẽ được nhóm đánh giá, chốt chính thức ở giai đoạn thiết kế.
+- **Ràng buộc chi phí & hạ tầng:** Dự án không có ngân sách thương mại; chi phí BAC là chi phí quy đổi, không phải tiền thực chi; ưu tiên sử dụng các công cụ, thư viện mã nguồn mở và gói miễn phí (ReactJS, Python/FastAPI, PostgreSQL, FAISS, GitHub, Draw.io...). Lưu ý các lựa chọn công nghệ hiện là định hướng ban đầu và sẽ được nhóm đánh giá, chốt chính thức ở giai đoạn thiết kế.
 - **Ràng buộc kỹ thuật & quy chuẩn nộp bài:** Toàn bộ tài liệu và mã nguồn phải tuân thủ đúng cấu trúc thư mục `nhom05-66httt2/`, làm việc trên nhánh riêng `nhom05-66httt2`, không chỉnh sửa tệp gốc của kho lưu trữ và không đẩy tệp rác/tệp dung lượng lớn trái quy định.
 
 ---

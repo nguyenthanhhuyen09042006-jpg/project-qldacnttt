@@ -93,3 +93,38 @@ Khi một nhiệm vụ có nguy cơ không hoàn thành đúng hạn, PM thực 
 ## 9. Kết luận
 
 Việc sử dụng GitHub Projects giúp nhóm quản lý công việc tập trung, theo dõi tiến độ và kiểm soát trách nhiệm của từng thành viên. Nguyễn Thanh Huyền với vai trò Project Manager chịu trách nhiệm lập kế hoạch, theo dõi, điều phối và cập nhật tiến độ trong suốt quá trình thực hiện dự án.
+
+## 10. Kế hoạch tiến độ tổng thể (mô hình cân bằng)
+
+> **Rà soát BTL #36 (28/12/2026):** Baseline MVP 30/11/2026–02/01/2027 (34 ngày lịch); BTL 28/12/2026–14/01/2027; thi 15/01/2027. Kế hoạch hiệu chỉnh chờ PM xác nhận, không phải kết quả thực tế.
+
+| Giai đoạn | Gói lá | Khoảng lịch cân bằng dự kiến | E (h) |
+|---|---:|---|---:|
+| GĐ1 | 4 | 30/11/2026 – 03/12/2026 | 16 |
+| GĐ2 | 4 | 02/12/2026 – 08/12/2026 | 32 |
+| GĐ3 | 4 | 08/12/2026 – 12/12/2026 | 17 |
+| GĐ4 | 15 | 12/12/2026 – 22/12/2026 | 66 |
+| GĐ5 | 4 | 08/12/2026 – 28/12/2026 | 24 |
+| GĐ6 | 3 | 28/12/2026 – 01/01/2027 | 15 |
+
+HID-01 theo dõi định kỳ, HID-02 tích hợp sau GĐ4; mỗi việc 5h. Các ngày là kế hoạch mô hình, không phải kết quả đã thực hiện. BTL khóa hồ sơ 14/01/2027, thi 15/01/2027.
+
+## 11. Cập nhật và báo cáo tiến độ định kỳ
+
+- Thành viên chủ động cập nhật trạng thái công việc trên GitHub Projects theo tiến độ thực tế.
+- Thành viên báo cáo khó khăn, vướng mắc hoặc nguy cơ chậm thời hạn cho PM.
+- PM kiểm tra tiến độ các nhiệm vụ, đối chiếu với kế hoạch và thời hạn đã xác định.
+- PM tổng hợp tình hình thực hiện, nhắc nhở các nhiệm vụ sắp đến hạn và điều phối nguồn lực khi cần thiết.
+- Khi có thay đổi về kế hoạch, các thành viên trao đổi và thống nhất trước khi cập nhật.
+
+## 12. Tiêu chí nghiệm thu WBS 1.3
+
+WBS 1.3 được xem xét hoàn thành khi đáp ứng các tiêu chí:
+
+- Bảng công việc được thiết lập trên GitHub Projects.
+- Các công việc được phân chia theo đúng WBS.
+- Các mốc thời gian hoàn thành được xác định.
+- Công việc được phân công phù hợp với ma trận RACI.
+- Trạng thái và tiến độ được cập nhật định kỳ.
+- Có hoạt động theo dõi và điều phối tiến độ nhóm.
+- PM kiểm tra và xác nhận kế hoạch.

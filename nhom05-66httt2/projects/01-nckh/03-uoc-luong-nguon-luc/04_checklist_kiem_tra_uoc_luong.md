@@ -1,168 +1,105 @@
+﻿# 4. CHECKLIST KIỂM TRA ƯỚC LƯỢNG NGUỒN LỰC
 
-# 4. CHECKLIST KIỂM TRA ƯỚC LƯỢNG NGUỒN LỰC DỰ ÁN
+## 4.1. Thông tin chung
 
-## Thông tin chung
+- **Dự án:** Nghiên cứu và phát triển hệ thống quản lý, tìm kiếm ngữ nghĩa và gợi ý tài liệu học tập thông minh cho sinh viên.
+- **Nhóm:** Nhóm 05 – 66HTTT2.
+- **Thời gian:** 30/11/2026 – 02/01/2027.
+- **Tài liệu kiểm tra:** File 01 – Cơ cấu và năng lực nguồn lực; File 02 – Bảng ước lượng PERT; File 03 – Đánh giá và cân bằng nguồn lực.
+- **Mục đích:** Kiểm tra tính đầy đủ, hợp lý, nhất quán và khả năng kiểm chứng của ước lượng nguồn lực.
 
-- **Tên dự án:** Nghiên cứu và phát triển hệ thống quản lý, tìm kiếm ngữ nghĩa và gợi ý tài liệu học tập thông minh cho sinh viên.
-- **Nhóm thực hiện:** Nhóm 05 – 66HTTT2 (`nhom05-66httt2`).
-- **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin.
-- **Nhóm trưởng:** Nguyễn Thanh Huyền.
-- **Khung thời gian kế hoạch:** 30/11/2026 – 25/12/2026.
-- **Tài liệu kiểm tra:** 
-  - `01_co_cau_va_nang_luc_nguon_luc.md`
-  - `02_bang_uoc_luong_pert_wbs.md`
-  - `03_danh_gia_va_can_bang_nguon_luc.md`
-  - `TH2_anh_xa_github_projects.md`
-  - GitHub Projects và GitHub Issues của Nhóm 05.
+> **Quy tắc sử dụng:** Các ô `[x]` là kết quả đối chiếu tính toán/tài liệu ngày 29/12/2026, không thay thế nghiệm thu PM/QA. Giữ `[ ]` với tiêu chí chưa có minh chứng. Không đánh dấu hoàn thành chỉ vì nội dung đã được ghi trong tài liệu. Có thể ghi đường dẫn Issue, PR, biên bản họp hoặc bằng chứng tương ứng ở cột Ghi chú.
 
-**Quy ước:**
-- `[x]`: Đã kiểm tra và có minh chứng.
-- `[ ]`: Chưa hoàn thành hoặc cần kiểm tra, bổ sung minh chứng.
-- Mỗi tiêu chí phải ghi rõ vị trí tài liệu, bảng hoặc Issue dùng để đối chiếu.
+## 4.2. Checklist cấu trúc phân rã nguồn lực (RBS)
 
----
+| STT | Tiêu chí kiểm tra | Trạng thái | Bằng chứng / ghi chú |
+|---:|---|:---:|---|
+| 1 | RBS đã bao quát nhân lực, thiết bị, phần mềm, dữ liệu, ngân sách và dự phòng | [ ] | |
+| 2 | Mỗi nhóm nguồn lực có mô tả, đơn vị đo và mục đích sử dụng | [ ] | |
+| 3 | Vai trò 4 thành viên được mô tả rõ ràng và thống nhất với phân công WBS | [ ] | |
+| 4 | Thiết bị đã được kiểm kê; cấu hình chưa xác nhận được ghi rõ trạng thái chờ | [ ] | |
+| 5 | Phần mềm, framework và dịch vụ có nêu mục đích, trạng thái dự kiến/đang dùng | [ ] | |
+| 6 | Nguồn dữ liệu dự kiến có tiêu chí về định dạng, quy mô và quyền sử dụng | [ ] | |
 
-## NHÓM A — KIỂM TRA PHẠM VI VÀ ĐỘ BAO PHỦ ƯỚC LƯỢNG
+## 4.3. Checklist Skill Matrix, Skill Gap và SPOF
 
-### C01. Bao phủ 100% WBS cấp 3 và GitHub Issues
+| STT | Tiêu chí kiểm tra | Trạng thái | Bằng chứng / ghi chú |
+|---:|---|:---:|---|
+| 7 | Skill Matrix có thang điểm 1–5 và mô tả rõ từng mức | [ ] | |
+| 8 | Điểm kỹ năng đã được từng thành viên rà soát/xác nhận hoặc ghi rõ là đánh giá dự kiến | [ ] | |
+| 9 | Mức kỹ năng yêu cầu được xác định cho từng nhóm kỹ năng trọng yếu | [ ] | |
+| 10 | Skill Gap được xác định bằng cách so sánh năng lực hiện có với mức yêu cầu | [ ] | |
+| 11 | Có biện pháp cụ thể để xử lý từng Skill Gap quan trọng | [ ] | |
+| 12 | SPOF được phân biệt rõ với Skill Gap và chỉ ra các gói công việc phụ thuộc một người | [ ] | |
+| 13 | Các gói có SPOF cao có người dự phòng, kế hoạch Pair Work và tài liệu chuyển giao | [ ] | |
+| 14 | Khả năng Backup được kiểm tra bằng thực hành, không chỉ chỉ định tên người | [ ] | |
 
-- [ ] 100% gói công việc WBS cấp 3 thuộc phạm vi dự án đều có dòng ước lượng nguồn lực.
-- [ ] Các gói công việc có Issue tương ứng trên GitHub Projects.
-- **Minh chứng / Vị trí đối chiếu:** File `02_bang_uoc_luong_pert_wbs.md`, bảng ước lượng PERT gồm 34 gói công việc; đối chiếu cây WBS và danh sách GitHub Issues từ #2 đến #35.
+## 4.4. Checklist ước lượng PERT và WBS
 
-### C02. Tính đủ các công việc ẩn
+| STT | Tiêu chí kiểm tra | Trạng thái | Bằng chứng / ghi chú |
+|---:|---|:---:|---|
+| 15 | Bảng PERT bao phủ 34 gói lá WBS (19 cấp 2 + 15 cấp 3) và HID-01/02 | [x] | Đối chiếu File 02: 36 dòng |
+| 16 | Mỗi dòng có O, M, P và thỏa mãn O ≤ M ≤ P | [x] | Đối chiếu số liệu File 02 |
+| 17 | Công thức E = (O + 4M + P)/6 được áp dụng nhất quán | [x] | 36 dòng E khớp |
+| 18 | Độ lệch chuẩn σ = (P − O)/6 và độ bất định được tính đúng | [x] | Bổ sung σ 4.5.2 = 0,33 |
+| 19 | Basis of Estimates giải thích được cơ sở của các ước lượng quan trọng | [ ] | |
+| 20 | Thời gian nghiên cứu, học kỹ năng, Pair Work và chuyển giao được tính trong WBS liên quan, không bị bỏ sót hoặc tính trùng | [ ] | |
+| 21 | Tổng E của 34 WBS = 170h; HID = 10h; tổng = 180h; thay đổi phải được phê duyệt | [x] | File 02 |
 
-- [ ] Đã tính đến thời gian họp nhóm và đồng bộ tiến độ.
-- [ ] Đã tính đến thu thập, chuẩn hóa và làm sạch dữ liệu.
-- [ ] Đã tính đến tích hợp hệ thống, kiểm thử và sửa lỗi.
-- [ ] Đã tính đến viết báo cáo, hoàn thiện tài liệu và chuẩn bị slide bảo vệ.
-- **Minh chứng / Vị trí đối chiếu:** File `02_bang_uoc_luong_pert_wbs.md`, các dòng HID-01, HID-02 và các gói công việc thuộc WBS 5.1–5.4, 6.1–6.3.
+## 4.5. Checklist Capacity, cân bằng và dự toán
 
-### C03. Không đưa công việc ngoài phạm vi vào ước lượng
+| STT | Tiêu chí kiểm tra | Trạng thái | Bằng chứng / ghi chú |
+|---:|---|:---:|---|
+| 22 | Capacity 276,86 giờ được phân biệt rõ với Demand 180 giờ | [x] | File 01–02 |
+| 23 | Focus Factor 0,75 (giả định mô hình), Available Hours 69,21 giờ/người | [x] | 19 × 34/7 × 0,75; không tính trùng HID-01 |
+| 24 | Phân bổ mô hình sau cân bằng Huyền 44h, Thủy 43h, Hưng 44h, Khải 49h khớp 180h | [x] | 44+43+44+49=180; chưa là giờ thực tế |
+| 25 | Phương án điều chuyển đầu mối E của WBS 5.2 (#30) và 6.2 (#34) cho Thủy thống nhất File 02/03 | [ ] | Chờ PM và thành viên xác nhận, giữ assignee hiện tại |
+| 26 | Dự phòng 15% = 27 giờ; tổng kế hoạch = 207 giờ | [x] | 180 × 15%=27; 180+27=207 |
+| 27 | Năng lực còn lại = 69,86 giờ; utilization cơ bản 65,02%, gồm dự phòng 74,77% | [x] | 276,86−207=69,86; 180/276,857 và 207/276,857 |
+| 28 | Chi phí nhân công quy đổi, dự phòng và chi phí tiền mặt được phân biệt rõ | [ ] | |
+| 29 | Dự toán quy đổi TH3 12.926.000 VNĐ và mục tiêu chi tiền mặt 0 VNĐ khớp File 02 | [x] | 11.240.000 + 1.686.000; BAC BTL tính riêng theo #37 |
 
-- [ ] Các công việc được ước lượng đều thuộc phạm vi In-Scope đã xác định trong TH1.
-- [ ] Không tự ý bổ sung các chức năng thuộc danh sách Out-of-Scope.
-- **Minh chứng / Vị trí đối chiếu:** File `02_tuyen_bo_pham_vi.md`, danh sách In-Scope và Out-of-Scope; đối chiếu với File `03_wbs_phan_ra_cong_viec.md` và bảng PERT.
+## 4.6. Checklist quản lý, theo dõi và tính nhất quán
 
-### C04. Phân loại đầy đủ nguồn lực
+| STT | Tiêu chí kiểm tra | Trạng thái | Bằng chứng / ghi chú |
+|---:|---|:---:|---|
+| 30 | Có người chịu trách nhiệm cập nhật giờ kế hoạch và giờ thực tế | [ ] | |
+| 31 | Có lịch rà soát tiến độ, Skill Gap, SPOF và phương án Backup | [ ] | |
+| 32 | Có ngưỡng cảnh báo khi WBS vượt ước lượng hoặc thành viên gần hết Capacity | [ ] | |
+| 33 | Các thay đổi về PERT, phân công, dự phòng và ngân sách được cập nhật đồng bộ cả 4 file | [ ] | |
+| 34 | Tài liệu đã được kiểm tra lỗi chính tả, định dạng Markdown, bảng và đường dẫn | [ ] | |
+| 35 | Có bằng chứng commit/push đúng nhánh `nhom05-66httt2` và người phụ trách đã rà soát | [ ] | |
 
-- [ ] Đã xác định nguồn lực nhân sự của cả 4 thành viên.
-- [ ] Đã xác định nguồn lực hạ tầng, thiết bị và tài nguyên tính toán.
-- [ ] Đã xác định phần mềm, công cụ và dữ liệu phục vụ dự án.
-- [ ] Đã xác định ngân sách và khoản dự phòng rủi ro.
-- **Minh chứng / Vị trí đối chiếu:** File `01_co_cau_va_nang_luc_nguon_luc.md`, mục RBS; File `02_bang_uoc_luong_pert_wbs.md`, mục dự toán nguồn lực.
+## 4.7. Bảng tổng hợp kết quả kiểm tra
 
----
+| Nhóm tiêu chí | Số tiêu chí | Đã kiểm tra đạt | Chưa đạt / cần bổ sung |
+|---|---:|---:|---:|
+| RBS và nguồn lực | 6 | Chưa tổng hợp | Chưa tổng hợp |
+| Skill Matrix, Skill Gap, SPOF | 8 | Chưa tổng hợp | Chưa tổng hợp |
+| PERT và WBS | 7 | 5 | 2 |
+| Capacity, cân bằng và dự toán | 8 | 6 | 2 |
+| Quản lý và tính nhất quán | 6 | Chưa tổng hợp | Chưa tổng hợp |
+| **Tổng** | **35** | **11 đạt đối chiếu tài liệu** | **24 chưa xác nhận** |
 
-## NHÓM B — KIỂM TRA PHƯƠNG PHÁP VÀ ĐỘ TIN CẬY SỐ LIỆU
+**Cách tổng hợp:** Sau khi nhóm kiểm tra từng dòng, cập nhật số lượng đạt/chưa đạt và ghi đường dẫn bằng chứng. Không tự động coi tất cả tiêu chí là đạt.
 
-### C05. Kiểm tra công thức PERT
+## 4.8. Các vấn đề cần xác nhận trước khi nghiệm thu
 
-- [x] Các gói công việc có đủ ba giá trị O, M, P.
-- [x] Các giá trị thỏa mãn điều kiện O ≤ M ≤ P.
-- [x] Giá trị kỳ vọng E được tính theo công thức E = (O + 4M + P) / 6.
-- [x] Độ lệch chuẩn sigma được tính theo công thức sigma = (P - O) / 6.
-- **Minh chứng / Vị trí đối chiếu:** File `02_bang_uoc_luong_pert_wbs.md`, bảng PERT 34 gói công việc và phần công thức tính toán.
+1. Bốn thành viên xác nhận điểm Skill Matrix; nếu chưa xác nhận, giữ nhãn “đánh giá dự kiến”.
+2. Kiểm kê cấu hình máy tính của Thủy, Hưng và Khải; không tự điền cấu hình chưa có bằng chứng.
+3. Kiểm tra các hoạt động Pair Work/Upskilling đã được thực hiện và ghi nhận giờ thực tế.
+4. Kiểm tra Khải có thể thực hiện lại các bước Backup Backend/NLP cơ bản theo hướng dẫn hay chưa.
+5. Đối chiếu tổng E 180 giờ, dự phòng 27 giờ, tổng kế hoạch 207 giờ và phân bổ nhân sự 44–43–44–49.
+6. Kiểm tra quyền sử dụng của bộ tài liệu mẫu trước khi đưa vào hệ thống.
+7. Rà soát toàn bộ 4 file sau khi chỉnh sửa để bảo đảm không còn dùng 26 ngày, 400 giờ hoặc 27,45 giờ/tuần làm baseline; thống nhất 34 ngày, 276,86 giờ, 19 giờ/tuần.
 
-### C06. Cảnh báo các gói công việc có độ bất định cao
+## 4.9. Kết luận kiểm tra
 
-- [ ] Đã xác định các gói công việc có sigma lớn hoặc khoảng chênh lệch P - O lớn.
-- [ ] Đã ghi nhận rủi ro tiến độ và phương án xử lý tương ứng.
-- **Minh chứng / Vị trí đối chiếu:** File `02_bang_uoc_luong_pert_wbs.md`, cột sigma và phần phân tích rủi ro; ưu tiên rà soát WBS 2.2 có sigma = 1,33 giờ.
+Rà soát #36 đã tính 34 WBS + 2 HID, O/M/P=119/180/241. Ô xác nhận thực tế giữ chưa đánh dấu nếu chưa có minh chứng. PM/đồng đội kiểm tra trước nghiệm thu.
 
-### C07. Có cơ sở ước lượng (Basis of Estimates)
+Checklist này là công cụ kiểm tra chất lượng hồ sơ ước lượng nguồn lực. Trạng thái hoàn thành chỉ được cập nhật sau khi có người kiểm tra và bằng chứng phù hợp. Nhóm cần đặc biệt xác nhận Skill Matrix, khả năng Backup, cơ sở ước lượng thời gian đào tạo/chuyển giao, cấu hình thiết bị và tính nhất quán giữa 4 file.
 
-- [ ] Các giá trị O, M, P có cơ sở giải thích cụ thể.
-- [ ] Cơ sở ước lượng gắn với khối lượng công việc, độ phức tạp kỹ thuật và năng lực thành viên.
-- [ ] Không sử dụng số liệu tùy ý mà không có giải thích.
-- **Minh chứng / Vị trí đối chiếu:** File `02_bang_uoc_luong_pert_wbs.md`, mục cơ sở ước lượng và bảng PERT.
-
-### C08. Kiểm tra Focus Factor và Contingency Reserve
-
-- [x] Đã sử dụng Focus Factor = 0,75, nằm trong khoảng 0,70–0,80.
-- [x] Đã tách riêng khoản dự phòng rủi ro 15%, nằm trong khoảng 10%–20%.
-- [x] Đã phân biệt nhu cầu nguồn lực cơ sở và nhu cầu sau khi cộng dự phòng.
-- **Minh chứng / Vị trí đối chiếu:** File `01_co_cau_va_nang_luc_nguon_luc.md`, mục quỹ giờ khả dụng; File `02_bang_uoc_luong_pert_wbs.md`, phần tổng hợp 180 giờ và dự phòng 27 giờ.
-
----
-
-## NHÓM C — KIỂM TRA CAPACITY VÀ TÍNH KHẢ THI
-
-### C09. Kiểm tra quỹ giờ khả dụng
-
-- [ ] Đã xác nhận thời gian rảnh thực tế của từng thành viên.
-- [ ] Đã trừ lịch học chính khóa, lịch thi và công việc cá nhân.
-- [ ] Đã thống nhất quỹ giờ khả dụng trước khi phân công công việc.
-- **Minh chứng / Vị trí đối chiếu:** File `01_co_cau_va_nang_luc_nguon_luc.md`, bảng Available Hours; cần bổ sung xác nhận lịch rảnh thực tế của Nguyễn Thanh Huyền, Vũ Thu Thủy, Trần Viết Hưng và Bùi Đình Quang Khải.
-
-### C10. Kiểm tra cân bằng tải nguồn lực
-
-- [x] Đã tính Utilization (%) cho từng thành viên.
-- [x] Không có thành viên vượt quá 100% công suất khả dụng theo số liệu kế hoạch.
-- [x] Đã so sánh mức sử dụng nguồn lực trước và sau cân bằng.
-- [x] Chênh lệch Utilization giữa thành viên cao nhất và thấp nhất sau cân bằng không vượt quá 20 điểm phần trăm.
-- **Minh chứng / Vị trí đối chiếu:** File `03_danh_gia_va_can_bang_nguon_luc.md`, bảng so sánh trước – sau cân bằng; mức sử dụng sau cân bằng lần lượt là Huyền 91,43%, Thủy 81,90%, Hưng 91,43%, Khải 78,10%.
-
-### C11. Kiểm tra kỹ năng, Skill Gap và SPOF
-
-- [ ] Đã xây dựng Skill Matrix cho các thành viên theo thang điểm 1–5.
-- [ ] Đã xác định các kỹ năng còn thiếu hoặc chưa đáp ứng yêu cầu công việc.
-- [ ] Đã nhận diện các vị trí có nguy cơ phụ thuộc vào một thành viên (SPOF).
-- [ ] Đã đề xuất phương án đào tạo, hỗ trợ chéo hoặc người dự phòng.
-- **Minh chứng / Vị trí đối chiếu:** File `01_co_cau_va_nang_luc_nguon_luc.md`, bảng Skill Matrix; File `03_danh_gia_va_can_bang_nguon_luc.md`, mục Skill Gap và SPOF. Cần xác nhận lại mức kỹ năng với từng thành viên.
-
-### C12. Kiểm tra tính khả thi của dữ liệu, hạ tầng và ngân sách
-
-- [ ] Đã xác định nguồn dữ liệu phục vụ nghiên cứu và thử nghiệm.
-- [ ] Đã đánh giá khả năng đáp ứng của máy tính và tài nguyên tính toán.
-- [ ] Đã có phương án sử dụng công cụ hoặc nền tảng miễn phí khi cần thiết.
-- [ ] Đã dự toán chi phí và xác định khoản dự phòng.
-- **Minh chứng / Vị trí đối chiếu:** File `01_co_cau_va_nang_luc_nguon_luc.md`, mục nguồn lực phi nhân sự; File `02_bang_uoc_luong_pert_wbs.md`, mục dự toán ngân sách và chi phí dự phòng.
-
----
-
-## NHÓM D — KIỂM TRA GITHUB PROJECTS VÀ KỶ LUẬT GIT
-
-### C13. Đồng bộ Estimate và thời gian trên GitHub Projects
-
-- [ ] Đã cập nhật Estimate của các Issue theo giá trị E trong bảng PERT.
-- [ ] Đã cập nhật Start Date và Target Date phù hợp với kế hoạch sau cân bằng tải.
-- [ ] Đã kiểm tra Assignee trên GitHub Projects khớp với phân công trong tài liệu.
-- [ ] Các thay đổi phân công hoặc kế hoạch đã có ghi chú giải thích trên Issue khi cần thiết.
-- **Minh chứng / Vị trí đối chiếu:** GitHub Projects của Nhóm 05, các Issue #2–#35; đối chiếu File `02_bang_uoc_luong_pert_wbs.md` và File `03_danh_gia_va_can_bang_nguon_luc.md`.
-
-### C14. Kiểm tra sự tham gia và commit của các thành viên
-
-- [ ] Nguyễn Thanh Huyền đã có ít nhất 01 commit `[task03]` bằng tài khoản GitHub cá nhân.
-- [ ] Vũ Thu Thủy đã có ít nhất 01 commit `[task03]` bằng tài khoản GitHub cá nhân.
-- [ ] Trần Viết Hưng đã có ít nhất 01 commit `[task03]` bằng tài khoản GitHub cá nhân.
-- [ ] Bùi Đình Quang Khải đã có ít nhất 01 commit `[task03]` bằng tài khoản GitHub cá nhân.
-- **Minh chứng / Vị trí đối chiếu:** Lịch sử Commits trên nhánh `nhom05-66httt2`; đối chiếu tên tác giả, thông điệp commit và phần việc của từng thành viên.
-
-### C15. Kiểm tra quy định về nhánh và tệp nộp bài
-
-- [x] Các thay đổi TH3 được thực hiện trên nhánh `nhom05-66httt2`, không commit trực tiếp vào `main`.
-- [ ] Không chỉnh sửa các tệp gốc không thuộc phạm vi bài thực hành.
-- [ ] Không đưa tệp rác, tệp tạm, thư mục `node_modules/` hoặc tệp không liên quan lên kho GitHub.
-- **Minh chứng / Vị trí đối chiếu:** Lịch sử commit trên GitHub; lệnh `git status`; kiểm tra cấu trúc thư mục `03-uoc-luong-nguon-luc/`.
-
----
-
-## TỔNG HỢP KẾT QUẢ TỰ KIỂM TRA
-
-| Nhóm tiêu chí | Số tiêu chí | Trạng thái |
-|---|---:|---|
-| Nhóm A – Phạm vi và độ bao phủ | 4 | Cần rà soát minh chứng |
-| Nhóm B – Phương pháp và độ tin cậy | 4 | Đã kiểm tra một phần |
-| Nhóm C – Capacity và tính khả thi | 4 | Cần xác nhận thực tế |
-| Nhóm D – GitHub Projects và Git | 3 | Cần kiểm tra trên GitHub |
-| **Tổng cộng** | **15** | **Chưa kết luận hoàn thành** |
-
-## KẾT LUẬN
-
-Checklist C01–C15 được sử dụng để rà soát tính đầy đủ, chính xác và nhất quán của hồ sơ ước lượng nguồn lực dự án Nhóm 05.
-
-Nhóm chỉ xác nhận hoàn thành một tiêu chí khi đã kiểm tra và có minh chứng cụ thể. Các mục còn để trống cần được bổ sung hoặc xác nhận trước khi nộp bài TH3.
-
-**Người tổng hợp:** Nguyễn Thanh Huyền – Project Manager  
-**Nhóm:** Nhóm 05 – 66HTTT2
+**Người kiểm tra:** ................................................  
+**Ngày kiểm tra:** ....../....../2026  
+**Kết quả:** ☐ Đạt  ☐ Đạt có điều kiện  ☐ Cần chỉnh sửa  
+**Ý kiến:** ........................................................................
