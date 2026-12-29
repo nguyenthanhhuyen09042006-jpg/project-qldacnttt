@@ -130,7 +130,7 @@ Dùng số chưa làm tròn: 19 × 34/7 × 0,75 = 69,2142857 giờ/người; 4 n
 
 - Thời gian dự án: 34 ngày, khoảng 4,86 tuần.
 - Năng lực thời gian thô bình quân dùng để lập kế hoạch: khoảng 19 giờ/tuần/người (4 thành viên đã xác nhận).
-- Focus Factor: `0,75`, phản ánh hao hụt do lịch học, họp, chuyển đổi công việc, thiết lập môi trường và gián đoạn.
+- Focus Factor: `0,75`, phản ánh hao hụt do lịch học, hoạt động ngoài dự án và gián đoạn/chuyển đổi không thuộc công việc dự án. Họp nhóm và đồng bộ thuộc dự án đã dự trù trong HID-01 (5 giờ công); thiết lập, tích hợp thuộc WBS/HID tương ứng, không trừ thêm vào Focus Factor.
 
 ```text
 Gross Hours = Số tuần thực hiện × Số giờ có thể bố trí mỗi tuần
@@ -154,7 +154,7 @@ Available Hours = Gross Hours × Focus Factor
 - Quỹ giờ khả dụng dự kiến: **276,86 person-hours**, tương đương khoảng **69,21 giờ/người**.
 - Khối lượng công việc cơ bản theo PERT ở File 02: **180 giờ**.
 - Dự phòng 15%: **27 giờ**; tổng kế hoạch gồm dự phòng: **207 giờ**.
-- Năng lực còn lại sau khi tính kế hoạch và dự phòng: khoảng **193 giờ**. Đây là khoảng đệm năng lực, không phải giờ công bắt buộc phải sử dụng.
+- Năng lực còn lại sau khi tính kế hoạch và dự phòng: **69,86 giờ** (276,86 − 207). Đây là khoảng đệm năng lực, không phải giờ công bắt buộc phải sử dụng.
 - Nhóm cần theo dõi giờ thực tế và cập nhật nếu lịch học, tiến độ hoặc độ khó kỹ thuật thay đổi.
 
 ---
