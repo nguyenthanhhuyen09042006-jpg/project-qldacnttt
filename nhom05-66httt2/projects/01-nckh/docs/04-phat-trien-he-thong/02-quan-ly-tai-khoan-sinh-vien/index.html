@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tài khoản sinh viên | Smart Study</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 Arial,sans-serif;color:#21324a;background:#f3f6fb}
+header{background:linear-gradient(120deg,#2563eb,#1e40af);color:white;padding:22px max(5%,calc((100% - 960px)/2))}
+header strong{display:block;font-size:24px}header span{font-size:14px;opacity:.9}
+main{max-width:960px;margin:32px auto;padding:0 18px}h1{font-size:26px;color:#1e3a8a;margin:0 0 6px}
+h2{font-size:19px;color:#1e40af;margin:0 0 18px}p{margin:8px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.card{padding:23px;background:white;border:1px solid #e0e7f2;border-radius:13px;box-shadow:0 4px 16px #183b7010}
+label{display:block;font-weight:bold;margin:13px 0 5px}input{display:block;width:100%;border:1px solid #b8c6d8;border-radius:8px;padding:11px;color:inherit;font:inherit}
+input:focus{outline:2px solid #93c5fd;outline-offset:1px}input[readonly]{background:#f1f5f9}
+button{margin-top:18px;border:0;border-radius:8px;background:#2563eb;padding:11px 17px;color:white;font:inherit;font-weight:bold;cursor:pointer}
+button:hover{background:#1d4ed8}button.secondary{background:#e8edf6;color:#304763}button:disabled{opacity:.6;cursor:wait}
+.info{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:15px 0;gap:10px}
+.status{padding:5px 12px;border-radius:99px;background:#dcfce7;color:#166534;font-weight:bold}.muted{color:#60738a}
+#message{padding:12px 15px;border-radius:9px;margin:18px 0;background:#e0f2fe;color:#164e63}
+#message.error{background:#fee2e2;color:#991b1b}[hidden]{display:none!important}
+footer{padding:22px;text-align:center;color:#64748b}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.card{padding:18px}main{margin-top:22px}}
+</style>
+</head>
+<body>
+<header><strong>Smart Study</strong><span>Hệ thống quản lý và gợi ý tài liệu học tập thông minh</span></header>
+<main>
+<h1>Quản lý tài khoản sinh viên</h1>
+<p class="muted">Đăng nhập để xem và cập nhật tài khoản của bạn.</p>
+<p id="message" role="status" aria-live="polite" hidden></p>
+<div id="auth" class="grid">
+<section class="card"><h2>Đăng nhập</h2>
+<form id="login"><label for="loginId">Email hoặc mã sinh viên</label><input id="loginId" name="login" autocomplete="username" required maxlength="150">
+<label for="loginPassword">Mật khẩu</label><input type="password" id="loginPassword" name="password" autocomplete="current-password" required maxlength="72">
+<button type="submit">Đăng nhập</button></form></section>
+<section class="card"><h2>Tạo tài khoản thử nghiệm</h2>
+<form id="register">
+<label for="regName">Họ và tên</label><input id="regName" name="full_name" required maxlength="120">
+<label for="regCode">Mã sinh viên</label><input id="regCode" name="student_code" required maxlength="20" pattern="[A-Za-z0-9-]+">
+<label for="regClass">Lớp</label><input id="regClass" name="class_name" required maxlength="30">
+<label for="regEmail">Email</label><input id="regEmail" name="email" type="email" required maxlength="150" autocomplete="email">
+<label for="regPassword">Mật khẩu (ít nhất 8 ký tự)</label><input id="regPassword" name="password" type="password" required minlength="8" maxlength="72" autocomplete="new-password">
+<button type="submit">Đăng ký</button></form>
+</section>
+</div>
+<div id="account" hidden>
+<div class="info"><span id="accountStatus" class="status"></span><span id="accountCreated" class="muted"></span><button id="logout" class="secondary" type="button">Đăng xuất</button></div>
+<div class="grid">
+<section class="card"><h2>Thông tin tài khoản</h2>
+<form id="profile"><label for="fullName">Họ và tên</label><input id="fullName" name="full_name" maxlength="120" required>
+<label for="studentCode">Mã sinh viên</label><input id="studentCode" name="student_code" maxlength="20" required pattern="[A-Za-z0-9-]+">
+<label for="className">Lớp</label><input id="className" name="class_name" maxlength="30" required>
+<label for="email">Email đăng nhập (chỉ đọc)</label><input id="email" readonly type="email">
+<button type="submit">Lưu thay đổi</button></form></section>
+<section class="card"><h2>Đổi mật khẩu</h2>
+<form id="password"><label for="oldPassword">Mật khẩu hiện tại</label><input type="password" id="oldPassword" name="old_password" autocomplete="current-password" required maxlength="72">
+<label for="newPassword">Mật khẩu mới</label><input type="password" id="newPassword" name="new_password" autocomplete="new-password" required minlength="8" maxlength="72">
+<label for="confirmPassword">Nhập lại mật khẩu mới</label><input type="password" id="confirmPassword" required minlength="8" maxlength="72" autocomplete="new-password">
+<button type="submit">Đổi mật khẩu</button></form><p class="muted">Sau khi đổi mật khẩu, bạn cần đăng nhập lại.</p>
+</section></div></div>
+</main><footer>Smart Study · Nhóm 05 – 66HTTT2</footer>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+let accessToken = null;
+const values = form => Object.fromEntries(new FormData(form));
+function message(text, error=false) { $("message").textContent=text; $("message").classList.toggle("error",error); $("message").hidden=false; }
+function signedOut(){accessToken=null;$("account").hidden=true;$("auth").hidden=false;$("profile").reset();$("password").reset();}
+async function api(path, method="GET", data){
+ const headers={"Accept":"application/json"};
+ if(data!==undefined) headers["Content-Type"]="application/json";
+ if(accessToken) headers.Authorization="Bearer "+accessToken;
+ const response=await fetch("/api/v1"+path,{method,headers,body:data===undefined?undefined:JSON.stringify(data)});
+ const result=await response.json();
+ if(!response.ok){if(accessToken&&(response.status===401||response.status===403))signedOut();throw Error(result.error?.message||"Không thực hiện được.");}
+ return result;
+}
+function render(user){
+ $("fullName").value=user.full_name;$("studentCode").value=user.student_code;$("className").value=user.class_name;$("email").value=user.email;
+ $("accountStatus").textContent=user.is_active?"Đang hoạt động":"Bị khóa";
+ $("accountCreated").textContent="Ngày tạo: "+new Date(user.created_at).toLocaleString("vi-VN");
+ $("auth").hidden=true;$("account").hidden=false;
+}
+function handle(form, action){
+ form.addEventListener("submit",async event=>{event.preventDefault();const button=form.querySelector("button[type=submit]");button.disabled=true;
+ try{await action()}catch(err){message(err.message||"Lỗi kết nối.",true)}finally{button.disabled=false}});
+}
+handle($("register"),async()=>{const data=values($("register"));const result=await api("/auth/register","POST",data);$("register").reset();$("loginId").value=data.student_code;message(result.message+" Hãy đăng nhập.");});
+handle($("login"),async()=>{const result=await api("/auth/login","POST",values($("login")));$("loginPassword").value="";
+ if(result.data.user.role!=="student"){message("Giao diện này dành cho sinh viên.",true);return}
+ accessToken=result.data.access_token;render((await api("/users/me")).data);message(result.message);});
+handle($("profile"),async()=>{const result=await api("/users/me","PUT",values($("profile")));render(result.data);message(result.message);});
+handle($("password"),async()=>{const data=values($("password"));if(data.new_password!==$("confirmPassword").value){message("Hai mật khẩu mới không khớp.",true);return}
+ const result=await api("/users/me/password","PUT",data);signedOut();message(result.message);});
+$("logout").addEventListener("click",async()=>{try{const result=await api("/auth/logout","POST");signedOut();message(result.message)}catch(err){signedOut();message("Đã xóa phiên trên trình duyệt; máy chủ chưa xác nhận thu hồi.",true)}});
+</script>
+</body>
+</html>
