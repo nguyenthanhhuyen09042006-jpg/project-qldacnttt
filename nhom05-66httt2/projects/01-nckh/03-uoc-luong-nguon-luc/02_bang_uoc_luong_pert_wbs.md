@@ -1,4 +1,4 @@
-# 2. BẢNG ƯỚC LƯỢNG NGUỒN LỰC PERT THEO WBS CẤP 3 VÀ DỰ TOÁN
+# 2. BẢNG ƯỚC LƯỢNG NGUỒN LỰC PERT THEO GÓI LÁ WBS (ĐẾN CẤP 3) VÀ DỰ TOÁN
 
 ## Thông tin chung
 
@@ -85,7 +85,7 @@ Thời gian hướng dẫn, tự học có mục tiêu, Pair Work, thực hành 
 | 4.4.2 | Gợi ý theo chủ đề quan tâm | Thủy | 2 | 3 | 4 | 3,0 | 0,33 | Thấp | Ghép chủ đề trong hồ sơ với nhãn chủ đề tài liệu đã duyệt. |
 | 4.4.3 | Gợi ý dựa trên lịch sử tìm kiếm | Khải | 4 | 6 | 8 | 6,0 | 0,67 | Trung bình | Tổng hợp lịch sử truy vấn gần nhất để đề xuất tài liệu liên quan. |
 | 4.5.1 | Quản lý tài khoản (Quản trị hệ thống) | Huyền | 2 | 3 | 4 | 3,0 | 0,33 | Thấp | Giao diện/API xem danh sách, khóa/mở và phân quyền tài khoản. |
-| 4.5.2 | Kiểm duyệt tài liệu | Huyền | 2 | 3 | 4 | 3,0 | Thấp | Luồng duyệt/từ chối tài liệu tải lên, kiểm tra trùng lặp và chất lượng. |
+| 4.5.2 | Kiểm duyệt tài liệu | Huyền | 2 | 3 | 4 | 3,0 | 0,33 | Thấp | Luồng duyệt/từ chối tài liệu tải lên, kiểm tra trùng lặp và chất lượng. |
 | 4.5.3 | Quản lý danh mục tài liệu | Huyền | 3 | 4 | 5 | 4,0 | 0,33 | Thấp | CRUD danh mục môn học và chủ đề chuẩn hóa. |
 | 5.1 | Thu thập, chuẩn hóa và phân loại bộ tài liệu mẫu | Khải | 4 | 6 | 8 | 6,0 | 0,67 | Trung bình | Thu thập 40–60 tệp có quyền sử dụng, chuẩn hóa metadata và phân loại. |
 | 5.2 | Kiểm thử chức năng cho 5 nhóm chức năng | Thủy | 6 | 8 | 10 | 8,0 | 0,67 | Trung bình | Thiết kế khoảng 30–40 Test Case cho vai trò Sinh viên và Quản trị viên. |
