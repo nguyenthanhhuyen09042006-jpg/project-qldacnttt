@@ -83,3 +83,13 @@ Mô tả chi tiết nội dung công việc cần thực hiện, mục tiêu và
 
 > **Rà soát BTL #36 (28/12/2026):** Baseline MVP 30/11/2026–02/01/2027 (34 ngày lịch); BTL 28/12/2026–14/01/2027; thi 15/01/2027. Kế hoạch hiệu chỉnh chờ PM xác nhận, không phải kết quả thực tế.
 Milestone M_FINAL; Issues #36–45; labels final-project, risk:high, quality-gate; 3 risk #43–45. BTL - Table, BTL - Board, BTL - Roadmap. Todo → In Progress → In Review → Done theo minh chứng, commit Refs #36; Closes chỉ sau nghiệm thu.
+
+
+## Rà soát bổ sung ngày 29/12/2026 (Refs #36 #43)
+
+- Đã đổi tên khung nhìn Boar → Board và View 6 → BTL - Roadmap, giữ nguyên lọc final-project trên BTL Roadmap.
+- Chuẩn hóa trường Priority theo label hiện có của từng Issue, bảo toàn các label và assignee. Không suy diễn mức ưu tiên từ việc nằm trên đường găng.
+- 10 thay đổi High → Medium: #2, #15, #18, #23, #24, #29, #30, #31, #32, #34; 2 thay đổi Medium → High: #8, #22.
+- Sử dụng Assignees để hiển thị người thực hiện; đầu mối E chi tiết tại bảng ánh xạ WBS–Issue và PERT (không giả định có trường Phụ Trách riêng).
+- Project có đủ 10 Issue cuối kỳ #36–45, M_FINAL, Start/Target và assignee, 3 risk:high. #36/#43 chuyển In Review → In Progress khi sửa bổ sung, quay lại In Review sau bàn giao thực; các nhãn và milestone được giữ nguyên.
+- Chưa dùng Closes #36/#43 hoặc ảnh final để giả lập hoàn thành; cần review, duyệt baseline và BAC, rồi mới Done.
